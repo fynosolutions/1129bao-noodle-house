@@ -1,0 +1,37 @@
+{
+  "bao": {
+    "src": "/assets/picks/bao.webp",
+    "alt": "Soup dumplings in a bamboo steamer",
+    "width": 1200,
+    "height": 900,
+    "source": "Xiao Long Bao(5).png"
+  },
+  "noodles": {
+    "src": "/assets/picks/noodles.webp",
+    "alt": "Spicy beef noodle soup with egg and greens",
+    "width": 1200,
+    "height": 900,
+    "source": "Spicy Beef Bone Noodle Soup.jpg"
+  },
+  "skewers": {
+    "src": "/assets/picks/skewers.webp",
+    "alt": "Three chicken skewers on Bao Noodle House paper",
+    "width": 1200,
+    "height": 900,
+    "source": "Chicken Skewers(3).png"
+  },
+  "dessert": {
+    "src": "/assets/picks/dessert.webp",
+    "alt": "Mango dessert with colorful toppings in a clear bowl",
+    "width": 1200,
+    "height": 900,
+    "source": "Mango Pomelo Sago w.Taro Balls.jpg"
+  },
+  "drinks": {
+    "src": "/assets/picks/drinks.webp",
+    "alt": "Pink iced pearl drink with a black lid and red stopper",
+    "width": 1200,
+    "height": 900,
+    "source": "_25A0274.JPG"
+  }
+}

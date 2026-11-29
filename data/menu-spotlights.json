@@ -1,0 +1,83 @@
+[
+  {
+    "key": "pork-buns",
+    "itemId": "signature-dishes-pan-fried-buns-pork-or-chicken",
+    "alt": "Pan-Fried Buns (Pork or Chicken)",
+    "src": "/assets/menu-square/pork-buns.webp",
+    "width": 1200,
+    "height": 1200,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/pork-buns.png"
+  },
+  {
+    "key": "soup-dumplings",
+    "itemId": "signature-dishes-soup-dumplings-6",
+    "alt": "Soup Dumplings (6)",
+    "src": "/assets/menu-square/soup-dumplings.webp",
+    "width": 1200,
+    "height": 1200,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/soup-dumplings.png"
+  },
+  {
+    "key": "peanut-noodles",
+    "itemId": "signature-dishes-noodles-with-peanut-sauce",
+    "alt": "Noodles with Peanut Sauce",
+    "src": "/assets/menu-square/peanut-noodles.webp",
+    "width": 1200,
+    "height": 1200,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/public/assets/menu/peanut-noodles.jpg"
+  },
+  {
+    "key": "rainbow-dumplings",
+    "itemId": "signature-dishes-rainbow-dumplings-6",
+    "alt": "RainBow Dumplings (6)",
+    "src": "/assets/menu-square/rainbow-dumplings.webp",
+    "width": 1200,
+    "height": 1200,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/rainbow-dumplings.png"
+  },
+  {
+    "key": "braised-pork-noodles",
+    "itemId": "signature-dishes-braised-pork-noodles-zha-jiang-mian",
+    "alt": "Braised Pork Noodles (Zha Jiang Mian)",
+    "src": "/assets/menu-square/braised-pork-noodles.webp",
+    "width": 1200,
+    "height": 1200,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/braised-pork-noodles.png"
+  },
+  {
+    "key": "lamb-skewers",
+    "itemId": "signature-dishes-spiced-lamb-skewers-3",
+    "alt": "Spiced Lamb Skewers (3)",
+    "src": "/assets/menu-square/lamb-skewers.webp",
+    "width": 1200,
+    "height": 1200,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/lamb-skewers.png"
+  },
+  {
+    "key": "beef-noodle-soup",
+    "itemId": "noodle-soup-spicy-beef-bone-noodle-soup",
+    "alt": "Spicy Beef Bone Noodle Soup",
+    "src": "/assets/menu-square/beef-noodle-soup.webp",
+    "width": 1200,
+    "height": 1200,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/noodles.png"
+  },
+  {
+    "key": "chicken-skewers",
+    "itemId": "skewers-chicken-skewers-3",
+    "alt": "Chicken Skewers (3)",
+    "src": "/assets/menu-square/chicken-skewers.webp",
+    "width": 1200,
+    "height": 1200,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/skewers.png"
+  },
+  {
+    "key": "mango-sago",
+    "itemId": "dessert-mango-pomelo-sago-with-taro-balls",
+    "alt": "Mango Pomelo Sago with Taro Balls",
+    "src": "/assets/menu-square/mango-sago.webp",
+    "width": 1200,
+    "height": 1200,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/dessert.png"
+  }
+]

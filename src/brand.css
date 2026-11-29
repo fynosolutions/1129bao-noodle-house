@@ -1,0 +1,135 @@
+/* Logo, ordering and shared footer. Original site palette restored. */
+
+
+.site-header{gap:26px;border:1px solid #2c1a0e26}
+.site-header.over-hero:not(.scrolled),.site-header.nav-active{background:var(--paper)!important;color:var(--ink)!important}
+.picks-section{background:var(--orange)}
+.brand-logo{width:clamp(230px,22vw,310px);height:auto;max-width:none;max-height:none}
+.desktop-nav{gap:24px}
+.order-actions{display:inline-flex;gap:10px;flex-wrap:wrap;align-items:center}
+.order-actions.header-order{flex-shrink:0;background:transparent!important;padding:0}
+.header-order .button{padding:12px 18px;font-size:.8rem;min-height:46px}
+
+
+
+
+
+
+
+
+
+.food-tile .media{aspect-ratio:4/3;border-radius:16px}
+.food-tile{width:320px}
+.visit-media img{object-position:50% 50%;filter:none}
+.visit-media:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#1c120c66,#1c120c55 40%,#1c120cb3)}
+.visit-content{position:relative;z-index:1}
+
+
+
+
+
+.gallery-note{outline:1px solid #2c1a0e26}
+
+.online-section{padding-bottom:65px;margin-bottom:55px;border-bottom:1px solid #fdebd040}
+.online-section h2{font-size:clamp(2.4rem,5vw,4.8rem);margin-bottom:42px}
+.online-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.online-columns h3{font-size:1rem;letter-spacing:0;margin-bottom:14px}
+.online-columns a{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:44px;max-width:270px;border-bottom:1px solid #fdebd033;font-size:.9375rem}
+.online-columns a:hover{text-decoration:underline;text-underline-offset:5px}
+.footer-top{grid-template-columns:minmax(260px,1.4fr) 1fr .6fr 1fr;gap:30px}
+.footer-brand .brand-logo{width:100%;max-width:330px}
+
+.footer-social a{overflow-wrap:anywhere}
+body.delivery-open{overflow:hidden}
+#delivery-dialog{border:1px solid #2c1a0e40;border-radius:18px;background:var(--paper);color:var(--ink);padding:52px 40px 40px;width:min(560px,calc(100% - 32px));max-height:calc(100svh - 48px);box-shadow:0 24px 80px #0004;overscroll-behavior:contain}
+#delivery-dialog::backdrop{background:#1c120c99;backdrop-filter:blur(4px)}
+#delivery-dialog h2{font-size:clamp(2rem,5vw,3rem)}
+#delivery-dialog .eyebrow{margin-bottom:16px}
+.dialog-close{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:50%;background:transparent;font-size:30px}
+.dialog-close:hover{background:#2c1a0e12}
+.delivery-platforms{display:grid;gap:12px;margin-top:30px}
+.delivery-platforms a{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--ink);border-radius:8px;padding:16px 20px;font-weight:700}
+.delivery-platforms a:hover{background:var(--ink);color:var(--paper)}
+.page-transition{position:fixed;inset:0;z-index:1200;display:grid;place-items:center;background:var(--paper);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .24s ease,visibility 0s .24s}
+.page-transition .brand-logo{width:min(70vw,700px);max-width:none}
+.route-entering .page-transition,.route-leaving .page-transition{opacity:1;visibility:visible;pointer-events:auto;transition-delay:0s}
+@media(max-width:1200px){.site-header{gap:18px}.desktop-nav{gap:18px}.site-header .brand-logo{width:240px}.header-order .button{padding:10px 13px}.footer-top{grid-template-columns:1fr 1fr}}
+@media(min-width:768px) and (max-width:1050px){.site-header>.header-order{display:none}}
+@media(max-width:767px){
+ .site-header>.header-order{display:none}.site-header .brand-logo{width:min(66vw,290px)}.menu-toggle{margin-left:auto}
+ .mobile-nav .order-actions{margin-top:25px}.mobile-nav .order-actions .button{margin-top:0}
+ .food-tile{width:240px}
+ .visit-media img{object-position:47% 52%}
+ .intro-bottom>.order-actions{margin-top:25px}
+
+
+ .online-section{padding-bottom:40px;margin-bottom:40px}.online-section h2{margin-bottom:28px}
+ .online-columns{grid-template-columns:1fr;gap:28px}.online-columns a{max-width:none}
+ .footer-top{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}.footer-brand .brand-logo{width:min(100%,330px)}
+ .mobile-order{padding:10px 5vw max(10px,env(safe-area-inset-bottom))}
+ .mobile-order .order-actions{display:flex;width:100%;flex-wrap:nowrap;gap:10px}
+ .mobile-order .button{padding:10px 12px;font-size:.75rem;flex:1}
+ #delivery-dialog{padding:52px 26px 30px}
+}
+@media(prefers-reduced-motion:reduce){.page-transition{display:none;transition:none}}
+
+.footer-brand{background:var(--paper);padding:10px 12px;border-radius:6px}
+.footer-brand{align-self:start;max-width:354px}
+
+/* Zen-inspired menu: category directory, square photo grid, then complete price lists. */
+.menu-content{min-width:0}
+.menu-recommendations{padding-bottom:60px;scroll-margin-top:120px}
+.recommendations-count{margin-left:auto;font-size:.75rem;white-space:nowrap;color:var(--muted)}
+.menu-spotlights{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 22px;padding:28px 0 0}
+.menu-spotlights .spotlight{min-width:0}
+.menu-spotlights .media{aspect-ratio:1/1;background:#f5e9d6;border-radius:4px}
+.menu-spotlights .media img{object-fit:contain;background:#f5e9d6;transition:transform .35s ease}
+.spotlight:hover .media img{transform:scale(1.025)}
+.spotlight-caption{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.spotlight-caption h3{font-size:.875rem;line-height:1.45;letter-spacing:0;font-weight:800}
+.spotlight:hover h3{text-decoration:underline;text-underline-offset:3px}
+.spotlight-caption .prices{margin:0;justify-content:flex-end;text-align:right;gap:10px;flex-shrink:0}
+.spotlight-caption .prices strong{font-size:.875rem}
+.spotlight-caption .prices small{font-size:.6875rem}
+.spotlight-caption:has(.prices>span:nth-child(2)){flex-wrap:wrap}
+.spotlight-caption:has(.prices>span:nth-child(2)) .prices{width:100%;justify-content:flex-start;text-align:left}
+@media(max-width:1000px){.spotlight-caption{flex-direction:column;gap:8px}.spotlight-caption .prices{text-align:left;justify-content:flex-start}}
+@media(max-width:767px){
+ .menu-spotlights{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
+ .menu-spotlights .spotlight:last-child{grid-column:auto;display:block}
+ .menu-recommendations{padding-bottom:45px;scroll-margin-top:170px}
+ .recommendations-count{display:none}
+ .spotlight-caption h3,.spotlight-caption .prices strong{font-size:.8125rem}
+}
+@media(max-width:360px){.menu-spotlights{grid-template-columns:1fr}.spotlight-caption{flex-direction:row}}
+@media(prefers-reduced-motion:reduce){.spotlight:hover .media img{transform:none}.menu-spotlights .media img{transition:none}}
+
+/* Shared footer follows the supplied Zen screenshot: logo / location / two link columns. */
+.site-footer{background:#171816;color:#fff;padding-top:52px}
+.footer-layout{display:grid;grid-template-columns:1fr 1fr minmax(350px,1.1fr);gap:60px;align-items:start;padding-bottom:56px}
+.footer-layout .footer-brand{background:none;padding:0;border-radius:0;grid-column:auto;max-width:340px;margin-top:6px}
+.footer-layout .footer-brand .brand-logo{width:100%;max-width:340px;filter:brightness(0) invert(1)}
+.footer-location h2{font-size:.8125rem;line-height:1.4;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c2c3ba;margin:0 0 25px}
+.footer-location address{font-style:normal;font-size:.875rem;line-height:1.6}
+.footer-location address a{display:block;margin-bottom:8px;overflow-wrap:anywhere}
+.footer-location address a>span[aria-hidden]{display:none}
+.footer-jump-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;min-width:0}
+.footer-jump-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;padding:10px 0;border-bottom:1px solid #ffffff29;font-size:.8125rem;line-height:1.4}
+.footer-jump-links a>span[aria-hidden]{flex-shrink:0}
+.footer-jump-links a:hover,.footer-location a:hover{text-decoration:underline;text-underline-offset:4px}
+.site-footer a:focus-visible{outline-color:#fff}
+.site-footer .footer-bottom{border-color:#ffffff29;color:#c2c3ba}
+.contact-store .media{aspect-ratio:3/2}
+.contact-store .media img{object-fit:cover;object-position:50% 50%}
+@media(min-width:768px) and (max-width:1100px){
+ .footer-layout{grid-template-columns:1fr 1fr;gap:40px}
+ .footer-jump-links{grid-column:1/-1;max-width:680px;width:100%}
+}
+@media(max-width:767px){
+ .footer-layout{grid-template-columns:1fr;gap:36px;padding-bottom:40px}
+ .footer-layout .footer-brand{max-width:330px;margin-top:0}
+ .footer-location h2{margin-bottom:16px}
+ .footer-jump-links{gap:24px}
+ .footer-jump-links a{font-size:.8125rem;min-height:48px}
+ .contact-store .media{width:100%;aspect-ratio:3/2}
+}

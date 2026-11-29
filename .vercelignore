@@ -1,0 +1,11 @@
+.git/
+.tools/
+.analysis/
+.qa/
+.preview/
+assets-source/
+node_modules/
+dist/
+*.log
+QA.md
+DESIGN.md

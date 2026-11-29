@@ -1,0 +1,68 @@
+{
+  "mode": "Built-in image_gen.imagegen",
+  "images": [
+    {
+      "key": "pork-buns",
+      "path": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/pork-buns.png",
+      "itemId": "signature-dishes-pan-fried-buns-pork-or-chicken",
+      "prompt": "Edit target: attached real restaurant food photograph. Create ONE high-resolution SQUARE 1:1 menu photograph (1536x1536 ideal). Preserve exactly the original dish, ingredients, quantity, plate/bowl/steamer, printed paper, camera angle, arrangement, and any existing hand/chopsticks. Do not change the recipe or invent garnish. Reframe by extending the background, NOT cropping the food: entire vessel and skewer tips comfortably inside frame. Center dish occupying about 78 percent of square width, consistent catalog scale. Replace backdrop with uniform very pale warm cream matte tabletop #F5E9D6; no orange cast, vignette, horizon, props or text. Natural upper-left large softbox with gentle right fill, realistic soft contact shadows. Restore fine food texture and clean clarity without plastic/CGI look. Match a cohesive series of nine menu images. Keep original branding intact, do not generate new lettering.",
+      "generatedPath": "C:\\Users\\WZ\\.codex\\generated_images\\01a222f4-7fb2-7e92-a07e-f9107383ebb1\\exec-74c7e334-80dd-41be-ba47-10b045ed9616.png"
+    },
+    {
+      "key": "soup-dumplings",
+      "path": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/soup-dumplings.png",
+      "itemId": "signature-dishes-soup-dumplings-6",
+      "prompt": "Edit target: attached real restaurant food photograph. Create ONE high-resolution SQUARE 1:1 menu photograph (1536x1536 ideal). Preserve exactly the original dish, ingredients, quantity, plate/bowl/steamer, printed paper, camera angle, arrangement, and any existing hand/chopsticks. Do not change the recipe or invent garnish. Reframe by extending the background, NOT cropping the food: entire vessel and skewer tips comfortably inside frame. Center dish occupying about 78 percent of square width, consistent catalog scale. Replace backdrop with uniform very pale warm cream matte tabletop #F5E9D6; no orange cast, vignette, horizon, props or text. Natural upper-left large softbox with gentle right fill, realistic soft contact shadows. Restore fine food texture and clean clarity without plastic/CGI look. Match a cohesive series of nine menu images. Keep original branding intact, do not generate new lettering.",
+      "generatedPath": "C:\\Users\\WZ\\.codex\\generated_images\\01a222f4-7fb2-7e92-a07e-f9107383ebb1\\exec-e4172ccb-8aef-4784-9122-e33e475089ee.png"
+    },
+    {
+      "key": "peanut-noodles",
+      "path": "C:/Users/WZ/Desktop/baonoodle/public/assets/menu/peanut-noodles.jpg",
+      "itemId": "signature-dishes-noodles-with-peanut-sauce",
+      "prompt": "Edit target: attached real restaurant food photograph. Create ONE high-resolution SQUARE 1:1 menu photograph (1536x1536 ideal). Preserve exactly the original dish, ingredients, quantity, plate/bowl/steamer, printed paper, camera angle, arrangement, and any existing hand/chopsticks. Do not change the recipe or invent garnish. Reframe by extending the background, NOT cropping the food: entire vessel and skewer tips comfortably inside frame. Center dish occupying about 78 percent of square width, consistent catalog scale. Replace backdrop with uniform very pale warm cream matte tabletop #F5E9D6; no orange cast, vignette, horizon, props or text. Natural upper-left large softbox with gentle right fill, realistic soft contact shadows. Restore fine food texture and clean clarity without plastic/CGI look. Match a cohesive series of nine menu images. Keep original branding intact, do not generate new lettering.",
+      "generatedPath": "C:\\Users\\WZ\\.codex\\generated_images\\01a222f4-7fb2-7e92-a07e-f9107383ebb1\\exec-a8b4edea-56bb-4022-87c2-9a0c98be8540.png"
+    },
+    {
+      "key": "rainbow-dumplings",
+      "path": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/rainbow-dumplings.png",
+      "itemId": "signature-dishes-rainbow-dumplings-6",
+      "prompt": "Edit target: attached real restaurant food photograph. Create ONE high-resolution SQUARE 1:1 menu photograph (1536x1536 ideal). Preserve exactly the original dish, ingredients, quantity, plate/bowl/steamer, printed paper, camera angle, arrangement, and any existing hand/chopsticks. Do not change the recipe or invent garnish. Reframe by extending the background, NOT cropping the food: entire vessel and skewer tips comfortably inside frame. Center dish occupying about 78 percent of square width, consistent catalog scale. Replace backdrop with uniform very pale warm cream matte tabletop #F5E9D6; no orange cast, vignette, horizon, props or text. Natural upper-left large softbox with gentle right fill, realistic soft contact shadows. Restore fine food texture and clean clarity without plastic/CGI look. Match a cohesive series of nine menu images. Keep original branding intact, do not generate new lettering.",
+      "generatedPath": "C:\\Users\\WZ\\.codex\\generated_images\\01a222f4-7fb2-7e92-a07e-f9107383ebb1\\exec-7aded20c-7ae8-48fd-8793-f6a0e9f040d0.png"
+    },
+    {
+      "key": "braised-pork-noodles",
+      "path": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/braised-pork-noodles.png",
+      "itemId": "signature-dishes-braised-pork-noodles-zha-jiang-mian",
+      "prompt": "Edit target: attached real restaurant food photograph. Create ONE high-resolution SQUARE 1:1 menu photograph (1536x1536 ideal). Preserve exactly the original dish, ingredients, quantity, plate/bowl/steamer, printed paper, camera angle, arrangement, and any existing hand/chopsticks. Do not change the recipe or invent garnish. Reframe by extending the background, NOT cropping the food: entire vessel and skewer tips comfortably inside frame. Center dish occupying about 78 percent of square width, consistent catalog scale. Replace backdrop with uniform very pale warm cream matte tabletop #F5E9D6; no orange cast, vignette, horizon, props or text. Natural upper-left large softbox with gentle right fill, realistic soft contact shadows. Restore fine food texture and clean clarity without plastic/CGI look. Match a cohesive series of nine menu images. Keep original branding intact, do not generate new lettering.",
+      "generatedPath": "C:\\Users\\WZ\\.codex\\generated_images\\01a222f4-7fb2-7e92-a07e-f9107383ebb1\\exec-22d0e811-8b12-4c0c-a5a8-e42ed0c171e4.png"
+    },
+    {
+      "key": "lamb-skewers",
+      "path": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/lamb-skewers.png",
+      "itemId": "signature-dishes-spiced-lamb-skewers-3",
+      "prompt": "Edit target: attached real restaurant food photograph. Create ONE high-resolution SQUARE 1:1 menu photograph (1536x1536 ideal). Preserve exactly the original dish, ingredients, quantity, plate/bowl/steamer, printed paper, camera angle, arrangement, and any existing hand/chopsticks. Do not change the recipe or invent garnish. Reframe by extending the background, NOT cropping the food: entire vessel and skewer tips comfortably inside frame. Center dish occupying about 78 percent of square width, consistent catalog scale. Replace backdrop with uniform very pale warm cream matte tabletop #F5E9D6; no orange cast, vignette, horizon, props or text. Natural upper-left large softbox with gentle right fill, realistic soft contact shadows. Restore fine food texture and clean clarity without plastic/CGI look. Match a cohesive series of nine menu images. Keep original branding intact, do not generate new lettering.",
+      "generatedPath": "C:\\Users\\WZ\\.codex\\generated_images\\01a222f4-7fb2-7e92-a07e-f9107383ebb1\\exec-d1bc7884-a0c9-42e8-ba56-951462360978.png"
+    },
+    {
+      "key": "beef-noodle-soup",
+      "path": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/noodles.png",
+      "itemId": "noodle-soup-spicy-beef-bone-noodle-soup",
+      "prompt": "Edit target: attached real restaurant food photograph. Create ONE high-resolution SQUARE 1:1 menu photograph (1536x1536 ideal). Preserve exactly the original dish, ingredients, quantity, plate/bowl/steamer, printed paper, camera angle, arrangement, and any existing hand/chopsticks. Do not change the recipe or invent garnish. Reframe by extending the background, NOT cropping the food: entire vessel and skewer tips comfortably inside frame. Center dish occupying about 78 percent of square width, consistent catalog scale. Replace backdrop with uniform very pale warm cream matte tabletop #F5E9D6; no orange cast, vignette, horizon, props or text. Natural upper-left large softbox with gentle right fill, realistic soft contact shadows. Restore fine food texture and clean clarity without plastic/CGI look. Match a cohesive series of nine menu images. Keep original branding intact, do not generate new lettering.",
+      "generatedPath": "C:\\Users\\WZ\\.codex\\generated_images\\01a222f4-7fb2-7e92-a07e-f9107383ebb1\\exec-cc420295-31dc-470d-9f66-8e00a10b9ab5.png"
+    },
+    {
+      "key": "chicken-skewers",
+      "path": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/skewers.png",
+      "itemId": "skewers-chicken-skewers-3",
+      "prompt": "Edit target: attached real restaurant food photograph. Create ONE high-resolution SQUARE 1:1 menu photograph (1536x1536 ideal). Preserve exactly the original dish, ingredients, quantity, plate/bowl/steamer, printed paper, camera angle, arrangement, and any existing hand/chopsticks. Do not change the recipe or invent garnish. Reframe by extending the background, NOT cropping the food: entire vessel and skewer tips comfortably inside frame. Center dish occupying about 78 percent of square width, consistent catalog scale. Replace backdrop with uniform very pale warm cream matte tabletop #F5E9D6; no orange cast, vignette, horizon, props or text. Natural upper-left large softbox with gentle right fill, realistic soft contact shadows. Restore fine food texture and clean clarity without plastic/CGI look. Match a cohesive series of nine menu images. Keep original branding intact, do not generate new lettering.",
+      "generatedPath": "C:\\Users\\WZ\\.codex\\generated_images\\01a222f4-7fb2-7e92-a07e-f9107383ebb1\\exec-c10c1ea2-83b8-490c-82f4-8920ed99efd8.png"
+    },
+    {
+      "key": "mango-sago",
+      "path": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/dessert.png",
+      "itemId": "dessert-mango-pomelo-sago-with-taro-balls",
+      "prompt": "Edit target: attached real restaurant food photograph. Create ONE high-resolution SQUARE 1:1 menu photograph (1536x1536 ideal). Preserve exactly the original dish, ingredients, quantity, plate/bowl/steamer, printed paper, camera angle, arrangement, and any existing hand/chopsticks. Do not change the recipe or invent garnish. Reframe by extending the background, NOT cropping the food: entire vessel and skewer tips comfortably inside frame. Center dish occupying about 78 percent of square width, consistent catalog scale. Replace backdrop with uniform very pale warm cream matte tabletop #F5E9D6; no orange cast, vignette, horizon, props or text. Natural upper-left large softbox with gentle right fill, realistic soft contact shadows. Restore fine food texture and clean clarity without plastic/CGI look. Match a cohesive series of nine menu images. Keep original branding intact, do not generate new lettering.",
+      "generatedPath": "C:\\Users\\WZ\\.codex\\generated_images\\01a222f4-7fb2-7e92-a07e-f9107383ebb1\\exec-88a67651-6d76-4354-b662-86bb2363623b.png"
+    }
+  ]
+}

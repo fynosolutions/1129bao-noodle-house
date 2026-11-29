@@ -1,0 +1,32 @@
+{
+  "name": "Bao Noodle House",
+  "nameZh": "包之面",
+  "phone": "646-856-2496",
+  "telephone": "tel:+16468562496",
+  "address": "110 Bowery, New York, NY 10013, United States",
+  "timezone": "America/New_York",
+  "orderUrl": "https://order.mealkeyway.com/customer/release/index?mid=5234425971433854753242394c724e7044364f416e673d3d#/main",
+  "mapsUrl": "https://maps.app.goo.gl/tFMaLtBLpMWtmCtH6",
+  "mapsEmbedUrl": "https://www.google.com/maps?q=Bao%20Noodle%20House%2C%20110%20Bowery%2C%20New%20York%2C%20NY%2010013&z=16&hl=en&output=embed",
+  "instagram": "https://www.instagram.com/baonoodlehouse/",
+  "facebook": "https://www.facebook.com/profile.php?id=61582983545604",
+  "delivery": [
+    {"name":"DoorDash","url":"https://www.doordash.com/store/bao-noodle-house---110-bowery-41738379/"},
+    {"name":"Uber Eats","url":"https://www.ubereats.com/store/bao-noodle-house-110-bowery/S5WSp93WVi2wCFP2H-mHUA"}
+  ],
+  "hours": [
+    {"day":"Monday","open":"10:30","close":"21:30"},
+    {"day":"Tuesday","open":"10:30","close":"21:30"},
+    {"day":"Wednesday","open":null,"close":null},
+    {"day":"Thursday","open":"10:30","close":"21:30"},
+    {"day":"Friday","open":"10:30","close":"22:00"},
+    {"day":"Saturday","open":"10:30","close":"22:00"},
+    {"day":"Sunday","open":"10:30","close":"21:30"}
+  ],
+  "about": "Welcome to Bao Noodle House, a Chinese restaurant specializing in bao buns and noodles at 110 Bowery in New York. We focus on crafting authentic, high-quality bao buns and noodles, using fresh ingredients and time-honored recipes to highlight the pure flavors of each dish.",
+  "reviews": [
+    "Their beef noodle is also a must-try: tender beef, chewy noodles, and a rich broth that’s so comforting. Such a gem in NYC for authentic, affordable Chinese eats!",
+    "Bao Noodle House has become my go-to lunch spot! The vegetable pork dumplings are juicy and fresh, and I love that they have combo options with soups.",
+    "Can’t get enough of Bao Noodle House’s shrimp potstickers—crispy on the outside, packed with plump shrimp inside."
+  ]
+}

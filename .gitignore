@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.analysis/
+.qa/
+.preview/
+*.log
+.tools/
+.vercel/
+.env
+.env.*
+!.env.example

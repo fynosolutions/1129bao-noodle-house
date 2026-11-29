@@ -1,0 +1,65 @@
+{
+  "logo": {
+    "src": "/assets/brand/bao-logo.png",
+    "alt": "Bao Noodle House"
+  },
+  "hero": {
+    "src": null,
+    "alt": "Bao buns and noodles",
+    "video": "/assets/hero-food.mp4",
+    "mobileVideo": "/assets/hero-food-mobile.mp4",
+    "poster": "/assets/hero-poster.jpg",
+    "mobilePoster": "/assets/hero-poster-mobile.jpg",
+    "source": "004-包之面混剪1-0831.mp4"
+  },
+  "bao": {
+    "src": null,
+    "alt": "Pan-Fried Buns"
+  },
+  "cheese-bao": {
+    "src": null,
+    "alt": "Pan-Fried Cheese Buns (Pork)"
+  },
+  "dumplings": {
+    "src": null,
+    "alt": "Dumplings"
+  },
+  "noodles": {
+    "src": null,
+    "alt": "Noodles"
+  },
+  "ingredients": {
+    "src": null,
+    "alt": "Ingredients at Bao Noodle House"
+  },
+  "skewers": {
+    "src": null,
+    "alt": "Skewers"
+  },
+  "dessert": {
+    "src": null,
+    "alt": "Dessert"
+  },
+  "drinks": {
+    "src": null,
+    "alt": "Drinks"
+  },
+  "store": {
+    "src": "/assets/brand/open-kitchen-contact.webp",
+    "alt": "Bao Noodle House open kitchen with chefs at work, menu boards and warm lantern lighting",
+    "width": 2400,
+    "height": 1600,
+    "source": "室内环境_开放厨房2.jpg"
+  },
+  "map": {
+    "src": null,
+    "alt": "Location, 110 Bowery, New York, NY 10013, United States",
+    "originalSource": "https://website-cdn.menusifu.com/wp-content/uploads/baonoodlehouse.com/2025/11/screenshot-20251130-141814.png"
+  },
+  "visit": {
+    "src": "/assets/brand/interior.webp",
+    "alt": "Open kitchen and dining room at Bao Noodle House on Bowery",
+    "width": 2400,
+    "height": 1600
+  }
+}

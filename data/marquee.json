@@ -1,0 +1,52 @@
+[
+  {
+    "key": "pork-buns",
+    "title": "Pan-Fried Pork Buns",
+    "src": "/assets/marquee/pork-buns.webp",
+    "alt": "Pan-Fried Pork Buns",
+    "width": 1200,
+    "height": 900,
+    "menuItemId": "signature-dishes-pan-fried-buns-pork-or-chicken",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/s_20260927132548124dzAw.jpg"
+  },
+  {
+    "key": "rainbow-dumplings",
+    "title": "Rainbow Dumplings",
+    "src": "/assets/marquee/rainbow-dumplings.webp",
+    "alt": "Rainbow Dumplings",
+    "width": 1200,
+    "height": 900,
+    "menuItemId": "signature-dishes-rainbow-dumplings-6",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/s_202607011328065308idu.jpg"
+  },
+  {
+    "key": "braised-pork-noodles",
+    "title": "Braised Pork Noodles",
+    "src": "/assets/marquee/braised-pork-noodles.webp",
+    "alt": "Braised Pork Noodles",
+    "width": 1200,
+    "height": 900,
+    "menuItemId": "signature-dishes-braised-pork-noodles-zha-jiang-mian",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/s_20260701132353735K3BP.jpg"
+  },
+  {
+    "key": "soup-dumplings",
+    "title": "Soup Dumplings",
+    "src": "/assets/marquee/soup-dumplings.webp",
+    "alt": "Soup Dumplings",
+    "width": 1200,
+    "height": 900,
+    "menuItemId": "signature-dishes-soup-dumplings-6",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/s_20260923132457394tntU.jpg"
+  },
+  {
+    "key": "lamb-skewers",
+    "title": "Spiced Lamb Skewers",
+    "src": "/assets/marquee/lamb-skewers.webp",
+    "alt": "Spiced Lamb Skewers",
+    "width": 1200,
+    "height": 900,
+    "menuItemId": "signature-dishes-spiced-lamb-skewers-3",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/o_lamb_skewers_3_.jpg"
+  }
+]
