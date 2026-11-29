@@ -21,7 +21,7 @@ npm run check
 npm run preview
 ```
 
-`dist/` 是完整静态网站。Vercel 使用 `npm ci` 安装依赖，执行 `npm run build && npm run check`，发布 `dist/`。配置在 `vercel.json`，保留 `/menu/`、`/gallery/`、`/contact-us/` 页面路径。
+`dist/` 是完整静态网站。Vercel 使用 `npm ci` 安装依赖，执行 `npm run build && npm run check`，发布 `dist/`。配置在 `vercel.json`，保留 `/menu/`、`/contact-us/` 页面；Gallery 位于首页 `/#gallery`，旧 `/gallery/` 自动跳转到该区域。
 
 ## 已确认内容
 

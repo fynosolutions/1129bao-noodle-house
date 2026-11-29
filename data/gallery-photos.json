@@ -1,0 +1,34 @@
+[
+  {
+    "src": "/assets/gallery/pan-fried-bao.webp",
+    "source": "D:/Users/WZ/Downloads/煎包.jpg",
+    "alt": "Golden pan-fried bao buns on a black plate",
+    "width": 1067,
+    "height": 1600,
+    "position": "50% 65%"
+  },
+  {
+    "src": "/assets/gallery/wonton-soup.webp",
+    "source": "D:/Users/WZ/Downloads/菜品_鲜肉云吞汤.jpg",
+    "alt": "Pork wonton soup with scallions and a wonton on a spoon",
+    "width": 1067,
+    "height": 1600,
+    "position": "50% 65%"
+  },
+  {
+    "src": "/assets/gallery/savory-tofu.webp",
+    "source": "D:/Users/WZ/Downloads/咸豆花.jpg",
+    "alt": "Savory tofu pudding with peanuts, cilantro and chili oil",
+    "width": 1600,
+    "height": 1341,
+    "position": "50% 50%"
+  },
+  {
+    "src": "/assets/gallery/table-spread.webp",
+    "source": "D:/Users/WZ/Downloads/全家福照片.jpg",
+    "alt": "A table of noodle soups, bao buns and side dishes at Bao Noodle House",
+    "width": 1600,
+    "height": 1067,
+    "position": "50% 50%"
+  }
+]

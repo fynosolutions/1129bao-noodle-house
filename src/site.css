@@ -93,23 +93,5 @@ html.lenis{scroll-behavior:auto!important}
 .map-live iframe{display:block;width:100%;height:370px;border:0;background:var(--apricot)}
 .map-live .map-caption{position:relative}
 @media(max-width:767px){.map-live iframe{height:320px}}
-/* Seven orange paper notes, each framing a supplied portrait film. */
-.gallery-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:64px 42px;align-items:start;padding-top:25px;padding-bottom:120px;max-width:1500px;margin:auto;overflow:clip}
-.gallery-note{position:relative;background:var(--orange);padding:22px 18px 24px;border-radius:2px 2px 14px 2px;box-shadow:4px 12px 22px #2c1a0e26;transform:rotate(-1.6deg);transform-origin:50% 20%}
-.gallery-note:before{content:'';position:absolute;top:0;left:0;right:0;height:14px;background:#fff2}
-.gallery-note:after{content:'';position:absolute;right:0;bottom:0;width:20px;height:20px;background:linear-gradient(135deg,#0000 50%,#9e431c33 51%);border-radius:0 0 12px 0;pointer-events:none}
-.gallery-note:nth-child(3n+2){transform:translateY(30px) rotate(1.4deg)}
-.gallery-note:nth-child(3n){transform:rotate(-.6deg)}
-.gallery-note:last-child{grid-column:2}
-.note-film{aspect-ratio:9/16;background:#2c1a0e;overflow:hidden;border-radius:2px}
-.note-film video{display:block;width:100%;height:100%;object-fit:contain;background:#2c1a0e}
-.gallery-note figcaption{padding-top:20px}
-.gallery-note h2{font-size:clamp(1.2rem,1.65vw,1.55rem);line-height:1.15;letter-spacing:-.025em;font-weight:800}
-.gallery-note figcaption p{font-size:.875rem;line-height:1.55;margin-top:10px;max-width:34ch}
-.note-play{background:transparent;padding:8px 0;min-height:44px;margin-top:8px;font-size:.8125rem;font-weight:700;text-decoration:underline;text-underline-offset:5px}
-.note-play:hover{color:var(--ink);text-decoration-thickness:2px}
 .menu-spotlights .media{aspect-ratio:16/9}
 .menu-spotlights .media img{object-fit:contain;background:#f9b868}
-@media(max-width:1100px) and (min-width:768px){.gallery-notes{grid-template-columns:repeat(2,minmax(0,1fr));gap:52px 34px}.gallery-note:nth-child(n){transform:rotate(-1.2deg)}.gallery-note:nth-child(even){transform:translateY(22px) rotate(1.2deg)}.gallery-note:last-child{grid-column:auto}}
-@media(max-width:767px){.gallery-notes{grid-template-columns:minmax(0,1fr);gap:42px;padding-top:15px;padding-bottom:85px}.gallery-note:nth-child(n){width:100%;max-width:400px;justify-self:center;grid-column:auto;transform:rotate(-1deg);padding:18px 14px 20px}.gallery-note:nth-child(even){transform:rotate(1deg)}.gallery-note h2{font-size:1.4rem}}
-@media(prefers-reduced-motion:reduce){.gallery-note:nth-child(n){transform:none}}

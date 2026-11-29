@@ -133,3 +133,14 @@ body.delivery-open{overflow:hidden}
  .footer-jump-links a{font-size:.8125rem;min-height:48px}
  .contact-store .media{width:100%;aspect-ratio:3/2}
 }
+
+/* Homepage Gallery: Good Coconut's featured tile and four-column wall. */
+.home-gallery{scroll-margin-top:110px;max-width:1500px;margin-inline:auto}
+.home-gallery h2{font-size:clamp(2.8rem,5vw,5rem);letter-spacing:-.04em;margin-bottom:32px}
+.gallery-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.gallery-tile{position:relative;margin:0;min-width:0;aspect-ratio:4/5;overflow:hidden;border-radius:18px;background:var(--ink)}
+.gallery-featured{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.gallery-tile video,.gallery-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.gallery-photo{display:grid;place-items:center;background:var(--apricot);color:var(--ink)}
+@media(max-width:800px){.gallery-wall{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-featured{grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.gallery-wall{gap:10px}.home-gallery{scroll-margin-top:90px}.home-gallery h2{margin-bottom:24px}}

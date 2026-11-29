@@ -64,3 +64,28 @@ Reference: https://zenramensushiny.com/menu/ plus the user's supplied ZEN layout
 - Route transition background now matches the navigation cream #FFFAF3; timing and supplied logo unchanged.
 - Follow your appetite background uses #E8693A, exactly matching Good things come together, per the latest user instruction.
 - Verification: build/check passed. Browser measured matching top/scrolled header and transition colors; picks and feature colors both rgb(232,105,58). Desktop/mobile have no horizontal overflow; screenshots inspected; no browser errors.
+
+## 2026-11-29 — Four Instagram films at the start of Gallery
+User confirmed 1B/2A/3A/4A through grilling: prepend the four downloaded reels in supplied link order, retain Gallery's existing inline autoplay and native controls, make all four additions silent, and add an English title plus one-sentence description to each. The new cards are A Table to Share, Noodles, Bao & Tea, Dumplings Up Close, and Bowls & Bites. Captions describe visible food and dining content without repeating in-video promotional offers.
+
+Gallery now has eleven cards, retaining the original seven entries and their order. Existing orange paper styling and desktop three / tablet two / phone one-column layouts remain. Original downloads are preserved; new H.264 fast-start files and chosen posters live in public/assets/gallery, with source links and poster times in data/gallery.json. Audio is removed from all four web copies; the full video streams are retained, capped at 720px wide without upscaling the 360px source.
+
+Validation: build/check passed; all new videos decoded without errors and have no audio streams; original seven data entries match HEAD. Desktop 1440px and phone 390px checks confirm ordering, controls, muted looping autoplay, pause/resume, offscreen pause, and no horizontal overflow. Rendered desktop/mobile layouts inspected.
+
+
+## 2026-11-29 — Homepage Gallery (supersedes standalone paper notes)
+User confirmed the Good Coconut layout through grilling: Gallery now appears after SEE YOU AT BAO and before contact/map. It contains the first five entries of data/gallery.json, interleaved with four explicitly labeled photo placeholders (nine tiles total); remaining source entries are retained for later use. Bao colors and Montserrat remain. Individual captions and tilted paper treatments are removed.
+Desktop uses four columns, a first tile spanning two columns and two rows, 4:5 small tiles, 18px corners and 16px gaps. At <=800px it becomes two columns with a 4:3 full-width first tile; <=560px gaps become 10px. Source videos use centered cover crops as approved. Visible videos autoplay muted with a simple accessible Play/Pause control, pause offscreen, and respect reduced motion. No lightbox or media navigation is added.
+Header, mobile and footer Gallery links use /#gallery. Same-page clicks scroll smoothly with the existing scroll system; cross-page links land on the homepage section. /gallery/ is a redirect-only static fallback, with permanent redirects configured for Vercel. Reference layout verified from https://goodcoconutusa.com/brand.css.
+Validation: build/check passed; rendered 1440px and 390px layouts inspected, 768px breakpoint measured. No horizontal overflow at these widths. Cross-page mobile navigation, legacy redirect, autoplay, manual pause/resume, and reduced-motion pause verified in Edge. Four photo placeholders remain intentionally pending supplied photos.
+
+
+## 2026-11-29 — Supplied Gallery photographs
+Replaced all four Gallery photo placeholders in attachment order: 煎包.jpg, 菜品_鲜肉云吞汤.jpg, 咸豆花.jpg, 全家福照片.jpg. Original photographs are used without generative edits; delivery WebP copies are capped at 1600px on the long edge. Source paths, accessible English descriptions, dimensions and focal positions are in data/gallery-photos.json. Portrait bao/wonton frames favor the lower food subjects (65% vertical position); tofu and the table spread use centered cover crops. The approved nine-tile layout, five videos and navigation remain unchanged.
+
+Follow-up: user requested removal of Gallery Play/Pause buttons. Gallery videos now autoplay silently without visible controls; offscreen, hidden-tab and overlay pauses remain. Reduced-motion and blocked-autoplay visitors see the original posters. Hero and other sections retain their existing controls.
+
+
+## 2026-11-29 — Home / Gallery scroll correction
+Reproduced Home reloading the homepage from /#gallery: the old anchor handler required a hash, so the Home link fell through to native page navigation. Home and the logo now scroll to the top in the existing document; Gallery scrolls to its section without invoking a route overlay. Same-document anchors are handled before page transitions, and cross-page Gallery links bypass the branded transition. Initial font/load hash alignment is limited to the original incoming hash and stops once the visitor navigates or interacts. Browser Back to the hashless homepage restores the top. Long anchor journeys use a distance-based 0.8–2.2 second ease-in/out instead of the wheel easing's fast initial leap.
+Validation: npm build/check passed. Desktop 1440x1000 and mobile 390x844 Home → Gallery retain the document, never show the transition overlay, close mobile navigation and land below the fixed header. Desktop sampled scroll positions showed no directional reversals; rapid Gallery → Home → Gallery clicks, browser Back and reduced-motion anchors passed. No browser errors.

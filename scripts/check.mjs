@@ -7,7 +7,7 @@ const marquee=JSON.parse(await fs.readFile('data/marquee.json','utf8'));
 assert.equal(marquee.length,5);
 const menuIds=new Set(menu.categories.flatMap(c=>c.items.map(i=>i.id)));
 for(const item of marquee){assert(menuIds.has(item.menuItemId));assert((await fs.stat(path.join('public',item.src))).size>1000);}
-const routes=['/','/menu/','/gallery/','/contact-us/'];
+const routes=['/','/menu/','/contact-us/'];
 const pages=new Map();
 for(const route of routes)pages.set(route,await fs.readFile(path.join('dist',route,'index.html'),'utf8'));
 const decode=s=>s.replaceAll('&amp;','&').replaceAll('&quot;','"');
@@ -30,6 +30,13 @@ for(const [route,html] of pages){
 }
 const renderedMenu=pages.get('/menu/');
 const home=pages.get('/');
+const redirect=await fs.readFile('dist/gallery/index.html','utf8');
+assert(redirect.includes('url=/#gallery')&&!redirect.includes('<video'),'Legacy Gallery must redirect, not render a separate gallery');
+assert(home.includes('id="gallery"'),'Gallery belongs on the homepage');
+assert.equal((home.match(/id="gallery-video-/g)||[]).length,5);
+assert.equal((home.match(/class="gallery-tile gallery-photo"/g)||[]).length,4);
+for(const html of pages.values())assert(html.includes('href="/#gallery"')&&!html.includes('href="/gallery/"'));
+
 assert.equal((home.match(/class="feature-card card-/g)||[]).length,3);
 assert(!home.includes('Our kitchen'));
 for(const key of ['bao','dumplings','noodles']){
@@ -57,4 +64,4 @@ for(const route of ['/','/contact-us/']){
   const html=pages.get(route);assert(html.includes('<dt>Wednesday</dt><dd>Closed</dd>'));
   assert(html.includes('<dt>Friday</dt><dd>10:30 AM – 10:00 PM</dd>'));
 }
-console.log('PASS: 4 routes, all internal anchors, consistent ordering/telephone links, 11 categories, 58 items, 63 current prices, and opening hours.');
+console.log('PASS: 3 pages, Gallery redirect, 5 homepage videos + 4 photos, all internal anchors, consistent ordering/telephone links, 11 categories, 58 items, 63 current prices, and opening hours.');

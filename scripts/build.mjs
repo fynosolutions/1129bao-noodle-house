@@ -8,6 +8,7 @@ const marquee = JSON.parse(await fs.readFile('data/marquee.json','utf8'));
 const hero = assets.hero;
 const menuSpotlights = JSON.parse(await fs.readFile('data/menu-spotlights.json','utf8'));
 const galleryClips = JSON.parse(await fs.readFile('data/gallery.json','utf8'));
+const galleryPhotos = JSON.parse(await fs.readFile('data/gallery-photos.json','utf8'));
 const pickImages = JSON.parse(await fs.readFile('data/picks.json','utf8'));
 function pickMedia(key){
   const image=pickImages[key];
@@ -26,7 +27,7 @@ const externalLink = (name,url) => `<a href="${esc(url)}" target="_blank" rel="n
 const deliveryLinks = () => site.delivery.map(p=>externalLink(p.name,p.url)).join('');
 
 const directions = (cls='') => `<a class="button ${cls}" href="${site.mapsUrl}" target="_blank" rel="noopener noreferrer">Get directions<span class="sr-only"> (opens in a new tab)</span></a>`;
-const nav = [['/','Home'],['/menu/','Menu'],['/gallery/','Gallery'],['/contact-us/','Contact']];
+const nav = [['/','Home'],['/menu/','Menu'],['/#gallery','Gallery'],['/contact-us/','Contact']];
 function header(current) {
   return `<a class="skip-link" href="#main">Skip to content</a><header class="site-header ${current==='/'?'over-hero':''}"><a class="brand" href="/" aria-label="Bao Noodle House home">${brand()}</a><nav class="desktop-nav" aria-label="Main navigation">${nav.map(([url,label])=>`<a href="${url}" ${current===url?'aria-current="page"':''}>${label}</a>`).join('')}</nav>${order('Order online','header-order')}<button class="menu-toggle" aria-expanded="false" aria-controls="mobile-navigation" aria-label="Open navigation"><span></span><span></span></button></header><nav id="mobile-navigation" class="mobile-nav" aria-label="Mobile navigation" hidden>${nav.map(([url,label])=>`<a href="${url}" ${current===url?'aria-current="page"':''}>${label}</a>`).join('')}${order()}</nav>`;
 }
@@ -66,7 +67,7 @@ function home() {
   <section class="feature-section" aria-labelledby="feature-heading"><div class="feature-inner"><div class="section-heading"><h2 id="feature-heading">Good things<br>come together.</h2><div class="feature-tools"><p>Tap a card. Get to know us.</p><button id="feature-video-toggle" class="plain-button" aria-controls="feature-video-bao feature-video-dumplings feature-video-noodles" hidden>Pause videos</button></div></div><div class="feature-cards">${features.map(([key,title,zh,copy],i)=>`<button class="feature-card card-${i}" aria-expanded="false" aria-label="${title}: show details"><span class="card-inner"><span class="card-front">${featureMedia(key)}<span class="card-symbol" aria-hidden="true">${zh}</span><span class="card-title">${title}<span class="card-action" aria-hidden="true">+</span></span></span><span class="card-back" aria-hidden="true"><span class="card-symbol" aria-hidden="true">${zh}</span><span><strong>${title}</strong><span class="card-description">${copy}</span></span><span class="card-close">Tap to close <span aria-hidden="true">−</span></span></span></span></button>`).join('')}</div></div></section>
   <section class="reviews section" aria-labelledby="reviews-heading"><p class="eyebrow" id="reviews-heading">Kind words from our guests</p><span class="quote-mark" aria-hidden="true">“</span><div class="review-slides" aria-live="off">${site.reviews.map((r,i)=>`<blockquote class="review ${i===0?'active':''}" ${i?'hidden':''}><p>“${r}”</p><footer>Guest review excerpt from our original website</footer></blockquote>`).join('')}</div><div class="review-controls"><button class="round-button" id="review-prev" aria-label="Previous review">‹</button><span id="review-count">1 / ${site.reviews.length}</span><button class="round-button" id="review-next" aria-label="Next review">›</button><button class="plain-button" id="review-pause" aria-pressed="false">Pause</button></div></section>
   <section class="picks-section" aria-labelledby="picks-heading"><div class="picks-inner"><div class="picks-heading"><div><p class="eyebrow">Find your next favorite</p><h2 id="picks-heading">Follow your<br>appetite.</h2></div><a class="button outline" href="/menu/">See the full menu</a></div><div class="picks-viewport"><div class="picks-track">${picks.map(([key,title,copy,term],i)=>`<a class="pick-card pick-${i}" href="${categoryUrl(term)}">${pickMedia(key)}<div><span class="eyebrow">On the menu</span><h3>${title}</h3><p>${copy}</p><span class="text-link">Explore ${title.toLowerCase()}</span></div></a>`).join('')}</div></div></div></section>
-  <section class="visit" aria-labelledby="visit-heading">${media('visit','visit-media')}<div class="visit-content"><p class="eyebrow">Your table is on Bowery</p><h2 id="visit-heading">SEE YOU<br>AT BAO.</h2><div class="visit-bottom"><p>110 Bowery, New York.<br>Bao buns, noodles, and a warm welcome.</p><div class="button-row">${directions('light')}${order('Order online','glass')}</div></div></div></section>${contact(true)}`;
+  <section class="visit" aria-labelledby="visit-heading">${media('visit','visit-media')}<div class="visit-content"><p class="eyebrow">Your table is on Bowery</p><h2 id="visit-heading">SEE YOU<br>AT BAO.</h2><div class="visit-bottom"><p>110 Bowery, New York.<br>Bao buns, noodles, and a warm welcome.</p><div class="button-row">${directions('light')}${order('Order online','glass')}</div></div></div></section>${gallery()}${contact(true)}`;
 }
 function prices(item) {return `<div class="prices">${item.variants.map(v=>`<span>${v.label?`<small>${esc(v.label)}</small>`:''}<strong>${money(v.price)}</strong></span>`).join('')}</div>`;}
 function menuRecommendations(){
@@ -78,10 +79,17 @@ function menuPage() {
 }
 function cta(){return `<section class="cta section"><div><p class="eyebrow">Bao Noodle House · 110 Bowery</p><h2>Hungry?<br>We thought so.</h2></div><div class="button-row">${order('Order online','light')}<a class="button glass" href="${site.telephone}">Call us</a></div></section>`;}
 function gallery(){
-  return `<section class="page-intro section"><h1>A feast<br>for the eyes.</h1><div class="intro-bottom"><p>Little moments from our kitchen and our home on Bowery.<br>Press play, take a look around.</p><a class="button outline" href="/menu/">Explore the menu</a></div></section><section class="gallery-notes section" aria-label="Videos from Bao Noodle House">${galleryClips.map((clip,i)=>`<figure class="gallery-note note-${i}"><div class="note-film"><video id="gallery-video-${clip.key}" data-src="/assets/gallery/${clip.key}.mp4" poster="/assets/gallery/${clip.key}.jpg" width="720" height="1280" muted loop playsinline controls preload="none" aria-label="${esc(clip.title)} video"></video></div><figcaption><h2>${esc(clip.title)}</h2><p>${esc(clip.caption)}</p><button class="note-play" data-video="gallery-video-${clip.key}" aria-controls="gallery-video-${clip.key}" aria-label="Play ${esc(clip.title)}" hidden>Play video</button><span class="note-status sr-only" role="status"></span></figcaption></figure>`).join('')}</section>${cta()}`;
+  const clips=galleryClips.slice(0,5);
+  const tiles=clips.flatMap((clip,i)=>{
+    const video=`<figure class="gallery-tile${i===0?' gallery-featured':''}"><video id="gallery-video-${clip.key}" data-src="/assets/gallery/${clip.key}.mp4" poster="/assets/gallery/${clip.key}.jpg" width="720" height="1280" muted loop playsinline disablepictureinpicture preload="none" aria-label="${esc(clip.title)} video"></video><span class="gallery-status sr-only" role="status"></span></figure>`;
+    const image=galleryPhotos[i];
+    const photo=image?`<figure class="gallery-tile gallery-photo"><img src="${esc(image.src)}" alt="${esc(image.alt)}" width="${image.width}" height="${image.height}" style="object-position:${esc(image.position)}" loading="lazy" decoding="async"></figure>`:'';
+    return i<clips.length-1?[video,photo]:[video];
+  });
+  return `<section id="gallery" class="home-gallery section" aria-labelledby="gallery-heading"><h2 id="gallery-heading">Gallery.</h2><div class="gallery-wall">${tiles.join('')}</div></section>`;
 }
 function contactPage(){return `<section class="page-intro contact-page-intro section"><p class="eyebrow">Bao Noodle House · New York</p><h1>Meet us<br>on Bowery.</h1><div class="intro-bottom"><p>Bao buns and flavorful noodles.<br>We look forward to welcoming you.</p>${order()}</div></section>${contact()}<section class="contact-store section">${media('store')}<div><h2>A little Bao.<br>A lot to love.</h2><p>${site.about}</p><a class="button outline" href="/menu/">Explore the menu</a></div></section>`;}
-const pages=[['/','Bao Noodle House | Bao Buns & Noodles in New York',home],['/menu/','Menu | Bao Noodle House',menuPage],['/gallery/','Gallery | Bao Noodle House',gallery],['/contact-us/','Hours & Location | Bao Noodle House',contactPage]];
+const pages=[['/','Bao Noodle House | Bao Buns & Noodles in New York',home],['/menu/','Menu | Bao Noodle House',menuPage],['/contact-us/','Hours & Location | Bao Noodle House',contactPage]];
 const schema={'@context':'https://schema.org','@type':'Restaurant',name:site.name,telephone:'+16468562496',address:{'@type':'PostalAddress',streetAddress:'110 Bowery',addressLocality:'New York',addressRegion:'NY',postalCode:'10013',addressCountry:'US'},servesCuisine:'Chinese',hasMenu:'https://www.baonoodlehouse.com/menu/',sameAs:[site.instagram,site.facebook],openingHoursSpecification:site.hours.filter(h=>h.open).map(h=>({'@type':'OpeningHoursSpecification',dayOfWeek:h.day,opens:h.open,closes:h.close}))};
 await fs.mkdir('dist/assets/vendor',{recursive:true});
 await fs.mkdir('dist/assets/fonts',{recursive:true});
@@ -101,3 +109,7 @@ for (const [url,title,render] of pages){
 }
 await fs.writeFile('dist/404.html','<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | Bao Noodle House</title><link rel="stylesheet" href="/assets/site.css"><main class="section page-intro"><h1>Lost your way?</h1><p>Let’s get you back to Bao.</p><a class="button" href="/">Back to home</a></main></html>');
 console.log(`Built ${pages.length} static pages and ${categories.length} menu categories.`);
+
+// Static-host fallback; Vercel performs the same redirect at the HTTP layer.
+await fs.mkdir('dist/gallery',{recursive:true});
+await fs.writeFile('dist/gallery/index.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=/#gallery"><meta name="robots" content="noindex"><title>Gallery | Bao Noodle House</title><link rel="canonical" href="/#gallery"><script>location.replace("/#gallery")</script></head><body><a href="/#gallery">View Gallery on our homepage</a></body></html>');
