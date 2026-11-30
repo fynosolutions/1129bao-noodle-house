@@ -57,11 +57,23 @@ for(const category of menu.categories)for(const item of category.items){
 }
 assert.equal(menu.categories.find(c=>c.slug==='noodle-combo').items[0].variants[0].price,19.95);
 assert.equal(menu.categories.find(c=>c.slug==='appetizer-combo').items[0].variants[0].price,14.95);
-assert.equal(site.hours.find(h=>h.day==='Wednesday').open,null);
-assert.equal(site.hours.find(h=>h.day==='Friday').close,'22:00');
-assert.equal(site.hours.find(h=>h.day==='Saturday').close,'22:00');
+const expectedHours=[
+  ['Monday','22:30','10:30 PM'],['Tuesday','22:30','10:30 PM'],
+  ['Wednesday','22:30','10:30 PM'],['Thursday','22:30','10:30 PM'],
+  ['Friday','23:30','11:30 PM'],['Saturday','23:30','11:30 PM'],
+  ['Sunday','22:00','10:00 PM']
+];
+assert.deepEqual(site.hours,expectedHours.map(([day,close])=>({day,open:'11:00',close})));
 for(const route of ['/','/contact-us/']){
-  const html=pages.get(route);assert(html.includes('<dt>Wednesday</dt><dd>Closed</dd>'));
-  assert(html.includes('<dt>Friday</dt><dd>10:30 AM – 10:00 PM</dd>'));
+  const html=pages.get(route);
+  for(const [day,,close] of expectedHours)assert(html.includes(`<dt>${day}</dt><dd>11:00 AM – ${close}</dd>`));
+}
+for(const html of pages.values()){
+  const schema=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
+  assert.equal(schema.address.streetAddress,'110 Bowery');
+  assert.equal(schema.address.addressLocality,'New York');
+  assert.equal(schema.address.addressRegion,'NY');
+  assert.equal(schema.address.postalCode,'10013');
+  assert.deepEqual(schema.openingHoursSpecification.map(({dayOfWeek,opens,closes})=>[dayOfWeek,opens,closes]),expectedHours.map(([day,close])=>[day,'11:00',close]));
 }
 console.log('PASS: 3 pages, Gallery redirect, 5 homepage videos + 4 photos, all internal anchors, consistent ordering/telephone links, 11 categories, 58 items, 63 current prices, and opening hours.');

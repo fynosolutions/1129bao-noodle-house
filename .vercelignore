@@ -4,6 +4,8 @@
 .qa/
 .preview/
 assets-source/
+downloads/
+.env*
 node_modules/
 dist/
 *.log

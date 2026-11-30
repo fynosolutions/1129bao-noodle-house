@@ -15,13 +15,13 @@
     {"name":"Uber Eats","url":"https://www.ubereats.com/store/bao-noodle-house-110-bowery/S5WSp93WVi2wCFP2H-mHUA"}
   ],
   "hours": [
-    {"day":"Monday","open":"10:30","close":"21:30"},
-    {"day":"Tuesday","open":"10:30","close":"21:30"},
-    {"day":"Wednesday","open":null,"close":null},
-    {"day":"Thursday","open":"10:30","close":"21:30"},
-    {"day":"Friday","open":"10:30","close":"22:00"},
-    {"day":"Saturday","open":"10:30","close":"22:00"},
-    {"day":"Sunday","open":"10:30","close":"21:30"}
+    {"day":"Monday","open":"11:00","close":"22:30"},
+    {"day":"Tuesday","open":"11:00","close":"22:30"},
+    {"day":"Wednesday","open":"11:00","close":"22:30"},
+    {"day":"Thursday","open":"11:00","close":"22:30"},
+    {"day":"Friday","open":"11:00","close":"23:30"},
+    {"day":"Saturday","open":"11:00","close":"23:30"},
+    {"day":"Sunday","open":"11:00","close":"22:00"}
   ],
   "about": "Welcome to Bao Noodle House, a Chinese restaurant specializing in bao buns and noodles at 110 Bowery in New York. We focus on crafting authentic, high-quality bao buns and noodles, using fresh ingredients and time-honored recipes to highlight the pure flavors of each dish.",
   "reviews": [
