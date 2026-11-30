@@ -4,7 +4,7 @@ import path from 'node:path';
 const site=JSON.parse(await fs.readFile('data/site.json','utf8'));
 const menu=JSON.parse(await fs.readFile('data/menu.json','utf8'));
 const marquee=JSON.parse(await fs.readFile('data/marquee.json','utf8'));
-assert.equal(marquee.length,5);
+assert.equal(marquee.length,7);
 const menuIds=new Set(menu.categories.flatMap(c=>c.items.map(i=>i.id)));
 for(const item of marquee){assert(menuIds.has(item.menuItemId));assert((await fs.stat(path.join('public',item.src))).size>1000);}
 const routes=['/','/menu/','/contact-us/'];

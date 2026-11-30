@@ -48,5 +48,25 @@
     "height": 900,
     "menuItemId": "signature-dishes-spiced-lamb-skewers-3",
     "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/o_lamb_skewers_3_.jpg"
+  },
+  {
+    "key": "special-wonton-soup",
+    "title": "Special Wonton Soup",
+    "src": "/assets/marquee/special-wonton-soup.webp",
+    "alt": "Special Wonton Soup",
+    "width": 1200,
+    "height": 900,
+    "menuItemId": "soup-special-wonton-soup",
+    "sourceFilename": "Special Wonton Soup (1).png"
+  },
+  {
+    "key": "hot-and-sour-soup",
+    "title": "Hot & Sour Soup",
+    "src": "/assets/marquee/hot-and-sour-soup.webp",
+    "alt": "Hot & Sour Soup",
+    "width": 1200,
+    "height": 900,
+    "menuItemId": "soup-hot-and-sour-soup",
+    "sourceFilename": "Hot & Sour Soup.png"
   }
 ]
