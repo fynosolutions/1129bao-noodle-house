@@ -40,7 +40,7 @@ html.lenis{scroll-behavior:auto!important}
 .food-tile .media{aspect-ratio:344/193;border-radius:18px;background:#f5eee3!important;transform:none!important;overflow:hidden}
 .food-tile .media img{object-fit:contain;transition:transform .7s cubic-bezier(.22,.61,.36,1);width:100%;height:100%}
 .food-tile:hover .media img{transform:scale(1.06)}
-.food-tile>span{font-size:.875rem}
+.food-tile>span{font-size:.875rem;user-select:text;-webkit-user-select:text;cursor:text}
 .marquee-group{gap:32px;padding-right:32px}
 .review-slides.review-enhanced{display:grid;align-items:center;justify-items:center}
 .review-enhanced .review{grid-area:1/1;width:100%;will-change:opacity}

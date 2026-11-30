@@ -1,0 +1,90 @@
+[
+  {
+    "id": "gallery-bao-dumplings",
+    "title": "Bao & Dumplings",
+    "description": "Pan-fried bao, soup dumplings and steamed buns, made for sharing.",
+    "media": [
+      {
+        "type": "video",
+        "src": "/assets/gallery/bao-steamers.mp4",
+        "poster": "/assets/gallery/bao-steamers.jpg",
+        "alt": "Fresh bao buns being prepared in metal steamers",
+        "width": 720,
+        "height": 1280,
+        "position": "50% 65%"
+      },
+      {
+        "src": "/assets/gallery/chicken-pan-fried-buns-enhanced.webp",
+        "alt": "Chicken pan-fried buns with golden crispy bottoms",
+        "width": 1536,
+        "height": 1024,
+        "position": "52% 50%"
+      },
+      {
+        "src": "/assets/gallery/soup-dumplings-enhanced.webp",
+        "alt": "A soup dumpling lifted with chopsticks above a spoon",
+        "width": 1448,
+        "height": 1086,
+        "position": "48% 50%"
+      }
+    ]
+  },
+  {
+    "id": "gallery-noodles-soup",
+    "title": "Noodles & Soup",
+    "description": "From a comforting bowl of noodle soup to noodles tossed with your favorite sauce.",
+    "media": [
+      {
+        "src": "/assets/gallery/pork-chop-noodle-soup-enhanced.webp",
+        "alt": "Pan-fried pork chop noodle soup with egg and greens",
+        "width": 1536,
+        "height": 1024,
+        "position": "50% 50%"
+      },
+      {
+        "src": "/assets/gallery/pork-chop-potato-noodle-soup-enhanced.webp",
+        "alt": "Pan-fried pork chop potato noodle soup",
+        "width": 1448,
+        "height": 1086,
+        "position": "55% 50%"
+      },
+      {
+        "src": "/assets/gallery/shrimp-potato-noodle-soup-enhanced.webp",
+        "alt": "Jumbo shrimp potato noodle soup with egg and greens",
+        "width": 1448,
+        "height": 1086,
+        "position": "60% 50%"
+      }
+    ]
+  },
+  {
+    "id": "gallery-skewers-sides",
+    "title": "Skewers & Sides",
+    "description": "Lamb skewers, chicken skewers and small bites to round out the table.",
+    "media": [
+      {
+        "type": "video",
+        "src": "/assets/gallery/grilled-skewers.mp4",
+        "poster": "/assets/gallery/grilled-skewers.jpg",
+        "alt": "Freshly cooked skewers being coated with seasoning",
+        "width": 720,
+        "height": 1280,
+        "position": "50% 55%"
+      },
+      {
+        "src": "/assets/gallery/fried-wings-enhanced.webp",
+        "alt": "Four golden fried chicken wings in a basket",
+        "width": 1536,
+        "height": 1024,
+        "position": "50% 50%"
+      },
+      {
+        "src": "/assets/gallery/crispy-chicken-enhanced.webp",
+        "alt": "Golden crispy chicken bites in a white serving bowl",
+        "width": 1448,
+        "height": 1086,
+        "position": "58% 50%"
+      }
+    ]
+  }
+]
