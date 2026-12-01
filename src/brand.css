@@ -105,17 +105,20 @@ body.delivery-open{overflow:hidden}
 @media(max-width:360px){.menu-spotlights{grid-template-columns:1fr}.spotlight-caption{flex-direction:row}}
 @media(prefers-reduced-motion:reduce){.spotlight:hover .media img{transform:none}.menu-spotlights .media img{transition:none}}
 
-/* Shared footer follows the supplied Zen screenshot: logo / location / two link columns. */
+/* Shared footer: location below the logo, with two aligned link columns alongside. */
 .site-footer{background:#171816;color:#fff;padding-top:52px}
-.footer-layout{display:grid;grid-template-columns:1fr 1fr minmax(350px,1.1fr);gap:60px;align-items:start;padding-bottom:56px}
-.footer-layout .footer-brand{background:none;padding:0;border-radius:0;grid-column:auto;max-width:340px;margin-top:6px}
-.footer-layout .footer-brand .brand-logo{width:100%;max-width:340px;filter:brightness(0) invert(1)}
+.footer-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,.75fr);gap:clamp(28px,4vw,60px);align-items:start;padding-bottom:56px}
+.footer-identity{display:grid;gap:28px;width:100%;max-width:450px;min-width:0}
+.footer-layout .footer-brand{background:none;padding:0;border-radius:0;grid-column:auto;width:100%;max-width:450px;margin:0}
+.footer-layout .footer-brand .brand-logo{display:block;width:100%;max-width:none;height:auto;filter:brightness(0) invert(1)}
 .footer-location h2{font-size:.8125rem;line-height:1.4;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c2c3ba;margin:0 0 25px}
 .footer-location address{font-style:normal;font-size:.875rem;line-height:1.6}
 .footer-location address a{display:block;margin-bottom:8px;overflow-wrap:anywhere}
 .footer-location address a>span[aria-hidden]{display:none}
-.footer-jump-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;min-width:0}
-.footer-jump-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;padding:10px 0;border-bottom:1px solid #ffffff29;font-size:.8125rem;line-height:1.4}
+.footer-jump-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(44px,auto) repeat(5,minmax(52px,auto));column-gap:24px;min-width:0}
+.footer-jump-links>div{display:grid;grid-row:span 6;grid-template-rows:subgrid;min-width:0}
+.footer-jump-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:14px 0;border-bottom:1px solid #ffffff29;font-size:.8125rem;line-height:1.4}
+.footer-jump-links>div>a:first-child{align-items:flex-start;padding-top:0}
 .footer-jump-links a>span[aria-hidden]{flex-shrink:0}
 .footer-jump-links a:hover,.footer-location a:hover{text-decoration:underline;text-underline-offset:4px}
 .site-footer a:focus-visible{outline-color:#fff}
@@ -125,14 +128,14 @@ body.delivery-open{overflow:hidden}
 .contact-store .media{aspect-ratio:3/2}
 .contact-store .media img{object-fit:cover;object-position:50% 50%}
 @media(min-width:768px) and (max-width:1100px){
- .footer-layout{grid-template-columns:1fr 1fr;gap:40px}
- .footer-jump-links{grid-column:1/-1;max-width:680px;width:100%}
+ .footer-layout{grid-template-columns:minmax(0,1fr) minmax(320px,1fr);gap:40px}
 }
 @media(max-width:767px){
- .footer-layout{grid-template-columns:1fr;gap:36px;padding-bottom:40px}
- .footer-layout .footer-brand{max-width:330px;margin-top:0}
+ .footer-layout{grid-template-columns:minmax(0,1fr);gap:36px;padding-bottom:40px}
+ .footer-identity{max-width:none}
+ .footer-layout .footer-brand{max-width:none}
  .footer-location h2{margin-bottom:16px}
- .footer-jump-links{gap:24px}
+ .footer-jump-links{column-gap:24px}
  .footer-jump-links a{font-size:.8125rem;min-height:48px}
  .contact-store .media{width:100%;aspect-ratio:3/2}
 }
