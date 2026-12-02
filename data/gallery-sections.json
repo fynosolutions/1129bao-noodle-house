@@ -35,11 +35,15 @@
     "description": "From a comforting bowl of noodle soup to noodles tossed with your favorite sauce.",
     "media": [
       {
-        "src": "/assets/gallery/pork-chop-noodle-soup-enhanced.webp",
-        "alt": "Pan-fried pork chop noodle soup with egg and greens",
-        "width": 1536,
-        "height": 1024,
-        "position": "50% 50%"
+        "type": "video",
+        "src": "/assets/gallery/noodle-assembly-2x.mp4",
+        "poster": "/assets/gallery/noodle-assembly-2x.jpg",
+        "alt": "Preparing a bowl of noodle soup, shown at twice the original speed",
+        "width": 720,
+        "height": 1280,
+        "position": "50% 50%",
+        "source": "D:/Users/WZ/Downloads/組裝過程.mov",
+        "encodedSpeed": 2
       },
       {
         "src": "/assets/gallery/pork-chop-potato-noodle-soup-enhanced.webp",

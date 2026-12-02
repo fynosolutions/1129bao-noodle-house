@@ -1,14 +1,5 @@
 [
   {
-    "key": "pork-buns",
-    "itemId": "signature-dishes-pan-fried-buns-pork-or-chicken",
-    "alt": "Pan-Fried Buns (Pork or Chicken)",
-    "src": "/assets/menu-square/pork-buns.webp",
-    "width": 1200,
-    "height": 1200,
-    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/pork-buns.png"
-  },
-  {
     "key": "soup-dumplings",
     "itemId": "signature-dishes-soup-dumplings-6",
     "alt": "Soup Dumplings (6)",

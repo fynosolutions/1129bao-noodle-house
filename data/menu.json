@@ -192,9 +192,9 @@
       "title": "Noodle Combo",
       "titleZh": "随心配拉面套餐",
       "notes": [
-        "Choose One Noodle + Choose One Fried Item",
-        "Choose 1: Beef / Spicy Beef / Pork Chop / Shrimp Noodles (Regular or Spicy)",
-        "Choose 1: Crispy Pork / Fried Chicken / Wings"
+        "Noodle + Fried Item",
+        "Braised Beef Noodle Soup / Pan-Fried Pork Chop Noodle Soup / Jumbo Shrimp Noodle Soup / Dan Dan Noodles / Chicken Cutlet Noodle Soup / Vegetable Noodle Soup / Spicy Beef Bone Noodle Soup / Yuan Yang Bowl",
+        "Crispy Pork / Fried Chicken / Chicken Wings (4)"
       ],
       "sourceRows": [
         14,
@@ -223,6 +223,112 @@
             18
           ]
         }
+      ],
+      "additionalOptions": [
+        {
+          "id": "noodle-combo-dan-dan-noodles",
+          "name": "Dan Dan Noodles",
+          "nameZh": "担担面"
+        },
+        {
+          "id": "noodle-combo-chicken-cutlet-noodle-soup",
+          "name": "Chicken Cutlet Noodle Soup",
+          "nameZh": "鸡排拉面"
+        },
+        {
+          "id": "noodle-combo-yuan-yang-bowl",
+          "name": "Yuan Yang Bowl",
+          "nameZh": "鸳鸯碗"
+        }
+      ],
+      "choiceGroups": [
+        {
+          "label": "Noodle",
+          "options": [
+            {
+              "id": "beef",
+              "menuItemId": "noodle-soup-braised-beef-noodle-soup",
+              "name": "Braised Beef Noodle Soup",
+              "nameZh": "原味牛肉面",
+              "image": "/assets/combos/beef.webp"
+            },
+            {
+              "id": "pork-chop",
+              "menuItemId": "noodle-soup-pan-fried-pork-chop-noodle-soup",
+              "name": "Pan-Fried Pork Chop Noodle Soup",
+              "nameZh": "香煎猪扒面/土豆粉",
+              "image": "/assets/combos/pork-chop.webp"
+            },
+            {
+              "id": "shrimp",
+              "menuItemId": "noodle-soup-jumbo-shrimp-noodle-soup",
+              "name": "Jumbo Shrimp Noodle Soup",
+              "nameZh": "大虾高汤拉面/土豆粉",
+              "image": "/assets/combos/shrimp.webp"
+            },
+            {
+              "id": "dan-dan",
+              "menuItemId": "noodle-combo-dan-dan-noodles",
+              "name": "Dan Dan Noodles",
+              "nameZh": "担担面",
+              "image": "/assets/combos/dan-dan.webp"
+            },
+            {
+              "id": "chicken-cutlet",
+              "menuItemId": "noodle-combo-chicken-cutlet-noodle-soup",
+              "name": "Chicken Cutlet Noodle Soup",
+              "nameZh": "鸡排拉面",
+              "image": "/assets/combos/chicken-cutlet.webp"
+            },
+            {
+              "id": "vegetable",
+              "menuItemId": "noodle-soup-vegetable-noodle-soup",
+              "name": "Vegetable Noodle Soup",
+              "nameZh": "素食清汤拉面/土豆粉",
+              "image": "/assets/combos/vegetable.webp"
+            },
+            {
+              "id": "spicy-beef",
+              "menuItemId": "noodle-soup-spicy-beef-bone-noodle-soup",
+              "name": "Spicy Beef Bone Noodle Soup",
+              "nameZh": "香辣牛肉面",
+              "image": "/assets/combos/spicy-beef.webp"
+            },
+            {
+              "id": "yuan-yang",
+              "menuItemId": "noodle-combo-yuan-yang-bowl",
+              "name": "Yuan Yang Bowl",
+              "nameZh": "鸳鸯碗",
+              "image": "/assets/combos/yuan-yang.webp"
+            }
+          ]
+        },
+        {
+          "label": "Fried item",
+          "options": [
+            {
+              "id": "crispy-pork",
+              "menuItemId": "dumplings-buns-crispy-pork-or-chicken",
+              "name": "Crispy Pork",
+              "nameZh": "酥肉",
+              "image": "/assets/combos/crispy-pork.webp"
+            },
+            {
+              "id": "fried-chicken",
+              "menuItemId": "dumplings-buns-crispy-pork-or-chicken",
+              "name": "Fried Chicken",
+              "nameZh": "盐酥鸡",
+              "image": "/assets/combos/fried-chicken.webp"
+            },
+            {
+              "id": "wings",
+              "menuItemId": "dumplings-buns-chicken-wings-4",
+              "name": "Chicken Wings (4)",
+              "nameZh": "鸡翅（4）",
+              "image": "/assets/combos/wings.webp"
+            }
+          ]
+        }
       ]
     },
     {
@@ -230,9 +336,9 @@
       "title": "Appetizer Combo",
       "titleZh": "随心配小吃套餐",
       "notes": [
-        "Choose One Appetizer + Choose One Side / Drink",
-        "Choose 1: Pan-Fried Buns · Xiao Long Bao · Soup Dumplings · Potstickers · Braised Pork Noodles (Flavors vary by item)",
-        "Choose 1: Wonton Soup · Hot & Sour Soup · Pork Bone Soup · Peanut Sauce Noodles · Drink"
+        "Appetizer + Side / Drink",
+        "Pan-Fried Pork Buns / Soup Dumplings (6) / Pan-Fried Chicken Dumpling (6) / Pan-Fried Chicken Buns / Pan-Fried Beef Dumpling (6) / Rainbow Dumpling (6) / Pan-Fried Shrimp Dumpling (6) / Braised Pork Noodles (Zha Jiang Mian) / Pan-Fried Cheese Buns (Pork or Chicken) / Pan-Fried Pork Dumplings / Xiao Long Bao (5) (Pork or Chicken)",
+        "Passionfruit Jasmine Tea / Thai Tea Latte / Strawberry Tea Latte / Pork Bone w. Corn and Carrots / Noodles with Peanut Sauce / Special Wonton Soup / Brown Sugar Tea Latte / Lemon Green Tea / Mango Tea Latte / Matcha Latte"
       ],
       "sourceRows": [
         20,
@@ -259,6 +365,172 @@
           ],
           "sourceRows": [
             24
+          ]
+        }
+      ],
+      "choiceGroups": [
+        {
+          "label": "Appetizer",
+          "options": [
+            {
+              "id": "pork-buns",
+              "menuItemId": "dumplings-buns-pan-fried-buns-pork-or-chicken",
+              "name": "Pan-Fried Pork Buns",
+              "nameZh": "猪肉水煎包",
+              "image": "/assets/combos/pork-buns.webp"
+            },
+            {
+              "id": "soup-dumplings",
+              "menuItemId": "dumplings-buns-soup-dumplings-6",
+              "name": "Soup Dumplings (6)",
+              "nameZh": "灌汤包（6）",
+              "image": "/assets/combos/soup-dumplings.webp"
+            },
+            {
+              "id": "chicken-potstickers",
+              "menuItemId": "steamed-pan-fried-dumplings-pan-fried-chicken-dumpling-6",
+              "name": "Pan-Fried Chicken Dumpling (6)",
+              "nameZh": "鸡肉锅贴 (6)",
+              "image": "/assets/combos/chicken-potstickers.webp"
+            },
+            {
+              "id": "chicken-buns",
+              "menuItemId": "dumplings-buns-pan-fried-buns-pork-or-chicken",
+              "name": "Pan-Fried Chicken Buns",
+              "nameZh": "鸡肉水煎包",
+              "image": "/assets/combos/chicken-buns.webp"
+            },
+            {
+              "id": "beef-potstickers",
+              "menuItemId": "steamed-pan-fried-dumplings-pan-fried-beef-dumpling-6",
+              "name": "Pan-Fried Beef Dumpling (6)",
+              "nameZh": "牛肉锅贴 (6)",
+              "image": "/assets/combos/beef-potstickers.webp"
+            },
+            {
+              "id": "rainbow",
+              "menuItemId": "steamed-pan-fried-dumplings-rainbow-dumpling-6",
+              "name": "Rainbow Dumpling (6)",
+              "nameZh": "五彩水饺 (6)",
+              "image": "/assets/combos/rainbow.webp"
+            },
+            {
+              "id": "shrimp-potstickers",
+              "menuItemId": "steamed-pan-fried-dumplings-pan-fried-shrimp-dumpling-6",
+              "name": "Pan-Fried Shrimp Dumpling (6)",
+              "nameZh": "鲜虾锅贴 (6)",
+              "image": "/assets/combos/shrimp-potstickers.webp"
+            },
+            {
+              "id": "zha-jiang",
+              "menuItemId": "signature-dishes-braised-pork-noodles-zha-jiang-mian",
+              "name": "Braised Pork Noodles (Zha Jiang Mian)",
+              "nameZh": "炸酱面",
+              "image": "/assets/combos/zha-jiang.webp"
+            },
+            {
+              "id": "cheese-buns",
+              "menuItemId": "dumplings-buns-pan-fried-cheese-buns-pork-or-chicken",
+              "name": "Pan-Fried Cheese Buns (Pork or Chicken)",
+              "nameZh": "芝士水煎包（猪肉/鸡肉）",
+              "image": "/assets/combos/cheese-buns.webp"
+            },
+            {
+              "id": "pork-potstickers",
+              "menuItemId": "steamed-pan-fried-dumplings-steamed-pork-dumpling-6",
+              "name": "Pan-Fried Pork Dumplings",
+              "nameZh": "猪肉锅贴",
+              "image": "/assets/combos/pork-potstickers.webp"
+            },
+            {
+              "id": "xiao-long-bao",
+              "menuItemId": "dumplings-buns-xiao-long-bao-5-pork-or-chicken",
+              "name": "Xiao Long Bao (5) (Pork or Chicken)",
+              "nameZh": "小笼包（5）（猪肉/鸡肉）",
+              "image": "/assets/combos/xiao-long-bao.webp"
+            }
+          ]
+        },
+        {
+          "label": "Side or drink",
+          "options": [
+            {
+              "id": "passionfruit",
+              "menuItemId": "drinks-passionfruit-jasmine-tea",
+              "name": "Passionfruit Jasmine Tea",
+              "nameZh": "百香果茉莉花茶",
+              "image": "/assets/combos/passionfruit.webp",
+              "displayLanguage": "en"
+            },
+            {
+              "id": "thai-tea",
+              "menuItemId": "drinks-thai-tea-latte",
+              "name": "Thai Tea Latte",
+              "nameZh": "泰式奶茶",
+              "image": "/assets/combos/thai-tea.webp",
+              "displayLanguage": "en"
+            },
+            {
+              "id": "strawberry",
+              "menuItemId": "drinks-strawberry-tea-latte",
+              "name": "Strawberry Tea Latte",
+              "nameZh": "草莓奶茶",
+              "image": "/assets/combos/strawberry.webp",
+              "displayLanguage": "en"
+            },
+            {
+              "id": "bone-soup",
+              "menuItemId": "soup-pork-bone-w-corn-and-carrots",
+              "name": "Pork Bone w. Corn and Carrots",
+              "nameZh": "龙骨玉米萝卜汤",
+              "image": "/assets/combos/bone-soup.webp"
+            },
+            {
+              "id": "peanut-noodles",
+              "menuItemId": "signature-dishes-noodles-with-peanut-sauce",
+              "name": "Noodles with Peanut Sauce",
+              "nameZh": "飘香拌面",
+              "image": "/assets/combos/peanut-noodles.webp"
+            },
+            {
+              "id": "wonton",
+              "menuItemId": "soup-special-wonton-soup",
+              "name": "Special Wonton Soup",
+              "nameZh": "肉燕汤",
+              "image": "/assets/combos/wonton.webp"
+            },
+            {
+              "id": "brown-sugar",
+              "menuItemId": "drinks-brown-sugar-tea-latte",
+              "name": "Brown Sugar Tea Latte",
+              "nameZh": "焦糖奶茶",
+              "image": "/assets/combos/brown-sugar.webp",
+              "displayLanguage": "en"
+            },
+            {
+              "id": "lemon",
+              "menuItemId": "drinks-lemon-green-tea",
+              "name": "Lemon Green Tea",
+              "nameZh": "柠檬绿茶",
+              "image": "/assets/combos/lemon.webp",
+              "displayLanguage": "en"
+            },
+            {
+              "id": "mango",
+              "menuItemId": "drinks-mango-tea-latte",
+              "name": "Mango Tea Latte",
+              "nameZh": "芒果奶茶",
+              "image": "/assets/combos/mango.webp",
+              "displayLanguage": "en"
+            },
+            {
+              "id": "matcha",
+              "menuItemId": "drinks-matcha-latte",
+              "name": "Matcha Latte",
+              "nameZh": "抹茶奶茶",
+              "image": "/assets/combos/matcha.webp",
+              "displayLanguage": "en"
+            }
           ]
         }
       ]
@@ -599,7 +871,7 @@
           "variants": [
             {
               "label": "",
-              "price": 2.0,
+              "price": 2,
               "sourceRows": [
                 46
               ]
@@ -1267,7 +1539,7 @@
           "variants": [
             {
               "label": "",
-              "price": 2.0,
+              "price": 2,
               "sourceRows": [
                 85
               ]
@@ -1285,7 +1557,7 @@
           "variants": [
             {
               "label": "",
-              "price": 2.0,
+              "price": 2,
               "sourceRows": [
                 86
               ]

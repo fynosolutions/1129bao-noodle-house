@@ -61,5 +61,12 @@
     "alt": "Open kitchen and dining room at Bao Noodle House on Bowery",
     "width": 2400,
     "height": 1600
+  },
+  "storefront": {
+    "src": "/assets/brand/storefront-clean.webp",
+    "alt": "Bao Noodle House storefront with its Bao Noodle House and 包之面 sign, entrance and lucky cat on Bowery",
+    "width": 1254,
+    "height": 1254,
+    "source": "室外环境_门头3.jpg — cropped and color graded"
   }
 }

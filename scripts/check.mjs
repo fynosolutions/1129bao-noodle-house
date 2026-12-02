@@ -30,18 +30,30 @@ for(const [route,html] of pages){
 }
 const renderedMenu=pages.get('/menu/');
 const home=pages.get('/');
+// Combo membership, labels and assets follow the user's menu data.
+const comboCategories=['noodle-combo','appetizer-combo'].map(slug=>menu.categories.find(c=>c.slug===slug));
+assert.deepEqual(comboCategories.flatMap(c=>c.choiceGroups.map(g=>g.options.length)),[8,3,11,10]);
+assert.equal((home.match(/class="combo-wheel"/g)||[]).length,4);
+const comboOptions=comboCategories.flatMap(c=>c.choiceGroups.flatMap(g=>g.options));
+assert.equal(new Set(comboOptions.map(o=>o.id)).size,32);
+for(const option of comboOptions){
+  assert(home.includes(option.displayLanguage==='zh'?option.nameZh:option.name));
+  assert((await fs.stat(path.join('dist',option.image))).size>1000);
+}
+assert(comboOptions.filter(o=>o.menuItemId.startsWith('drinks-')).every(o=>o.displayLanguage==='en'));
 const redirect=await fs.readFile('dist/gallery/index.html','utf8');
 assert(redirect.includes('url=/#gallery')&&!redirect.includes('<video'),'Legacy Gallery must redirect, not render a separate gallery');
 assert(home.includes('id="gallery"'),'Gallery belongs on the homepage');
 assert.equal((home.match(/id="gallery-video-/g)||[]).length,5);
-assert.equal((home.match(/class="gallery-tile gallery-photo"/g)||[]).length,4);
+assert.equal((home.match(/class="gallery-tile gallery-photo(?: gallery-featured)?"/g)||[]).length,4);
 for(const html of pages.values())assert(html.includes('href="/#gallery"')&&!html.includes('href="/gallery/"'));
 
 assert.equal((home.match(/class="feature-card card-/g)||[]).length,3);
 assert(!home.includes('Our kitchen'));
 for(const key of ['bao','dumplings','noodles']){
-  assert(home.includes(`data-src="/assets/features/${key}.mp4"`));
-  for(const extension of ['mp4','jpg'])assert((await fs.stat(`dist/assets/features/${key}.${extension}`)).size>1000);
+  const assetKey=key==='dumplings'?'dumplings-20261202':key;
+  assert(home.includes(`data-src="/assets/features/${assetKey}.mp4"`));
+  for(const extension of ['mp4','jpg'])assert((await fs.stat(`dist/assets/features/${assetKey}.${extension}`)).size>1000);
 }
 assert(home.includes('id="hero-video"')&&home.includes('playsinline')&&home.includes('muted loop'));
 assert(home.includes('/assets/hero-food-mobile.mp4')&&home.includes('/assets/hero-poster-mobile.jpg'));
@@ -77,3 +89,28 @@ for(const html of pages.values()){
   assert.deepEqual(schema.openingHoursSpecification.map(({dayOfWeek,opens,closes})=>[dayOfWeek,opens,closes]),expectedHours.map(([day,close])=>[day,'11:00',close]));
 }
 console.log('PASS: 3 pages, Gallery redirect, 5 homepage videos + 4 photos, all internal anchors, consistent ordering/telephone links, 11 categories, 58 items, 63 current prices, and opening hours.');
+
+// Search metadata and media budgets must survive future builds.
+const descriptions=new Set();
+for(const [route,html] of pages){
+ assert(html.includes(`rel="canonical" href="${site.url}${route}"`));
+ descriptions.add(html.match(/<meta name="description" content="([^"]+)"/)[1]);
+ assert(html.includes(`${site.url}/assets/brand/share-preview.jpg`));
+ const footer=html.match(/<footer class="site-footer">([\s\S]*?)<\/footer>/)[1];
+ assert(!/DoorDash|Uber Eats|Guest review excerpt/.test(footer));
+ assert(!html.includes('Guest review excerpt from our original website'));
+}
+assert.equal(descriptions.size,3);
+assert((await fs.readFile('dist/robots.txt','utf8')).includes(`${site.url}/sitemap.xml`));
+const sitemap=await fs.readFile('dist/sitemap.xml','utf8');
+for(const route of routes)assert(sitemap.includes(`<loc>${site.url}${route}</loc>`));
+assert((await fs.stat('dist/assets/brand/share-preview.jpg')).size>1000);
+async function checkVideoBudget(dir){
+ for(const entry of await fs.readdir(dir,{withFileTypes:true})){
+  const file=path.join(dir,entry.name);
+  if(entry.isDirectory())await checkVideoBudget(file);
+  else if(entry.name.endsWith('.mp4'))assert((await fs.stat(file)).size<=3000000,`${file}: exceeds 3 MB video budget`);
+ }
+}
+await checkVideoBudget('dist/assets');
+console.log('PASS: unique page descriptions, canonical/share metadata, sitemap, robots, simplified footer and every video <= 3 MB.');

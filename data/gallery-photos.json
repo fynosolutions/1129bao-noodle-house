@@ -24,11 +24,10 @@
     "position": "50% 50%"
   },
   {
-    "src": "/assets/gallery/table-spread.webp",
-    "source": "D:/Users/WZ/Downloads/全家福照片.jpg",
-    "alt": "A table of noodle soups, bao buns and side dishes at Bao Noodle House",
-    "width": 1600,
-    "height": 1067,
+    "src": "/assets/gallery/noodles-and-soup-screenshot.webp",
+    "alt": "Close-up of noodles with pork sauce, cucumber and scallions above a bowl of wonton soup",
+    "width": 950,
+    "height": 1182,
     "position": "50% 50%"
   }
 ]
