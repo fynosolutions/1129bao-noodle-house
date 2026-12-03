@@ -3,72 +3,88 @@
     "key": "soup-dumplings",
     "itemId": "signature-dishes-soup-dumplings-6",
     "alt": "Soup Dumplings (6)",
-    "src": "/assets/menu-square/soup-dumplings.webp",
-    "width": 1200,
-    "height": 1200,
-    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/soup-dumplings.png"
+    "src": "/assets/menu-lit/2084.webp",
+    "width": 960,
+    "height": 640,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/soup-dumplings.png",
+    "previousSrc": "/assets/menu-square/soup-dumplings.webp",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
   },
   {
     "key": "peanut-noodles",
     "itemId": "signature-dishes-noodles-with-peanut-sauce",
     "alt": "Noodles with Peanut Sauce",
-    "src": "/assets/menu-square/peanut-noodles.webp",
-    "width": 1200,
-    "height": 1200,
-    "editSource": "C:/Users/WZ/Desktop/baonoodle/public/assets/menu/peanut-noodles.jpg"
+    "src": "/assets/menu-lit/2085.webp",
+    "width": 960,
+    "height": 640,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/public/assets/menu/peanut-noodles.jpg",
+    "previousSrc": "/assets/menu-square/peanut-noodles.webp",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
   },
   {
     "key": "rainbow-dumplings",
     "itemId": "signature-dishes-rainbow-dumplings-6",
     "alt": "RainBow Dumplings (6)",
-    "src": "/assets/menu-square/rainbow-dumplings.webp",
-    "width": 1200,
-    "height": 1200,
-    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/rainbow-dumplings.png"
+    "src": "/assets/menu-lit/2082.webp",
+    "width": 960,
+    "height": 640,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/rainbow-dumplings.png",
+    "previousSrc": "/assets/menu-square/rainbow-dumplings.webp",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
   },
   {
     "key": "braised-pork-noodles",
     "itemId": "signature-dishes-braised-pork-noodles-zha-jiang-mian",
     "alt": "Braised Pork Noodles (Zha Jiang Mian)",
-    "src": "/assets/menu-square/braised-pork-noodles.webp",
-    "width": 1200,
-    "height": 1200,
-    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/braised-pork-noodles.png"
+    "src": "/assets/menu-lit/2083.webp",
+    "width": 960,
+    "height": 640,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/braised-pork-noodles.png",
+    "previousSrc": "/assets/menu-square/braised-pork-noodles.webp",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
   },
   {
     "key": "lamb-skewers",
     "itemId": "signature-dishes-spiced-lamb-skewers-3",
     "alt": "Spiced Lamb Skewers (3)",
-    "src": "/assets/menu-square/lamb-skewers.webp",
-    "width": 1200,
-    "height": 1200,
-    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/lamb-skewers.png"
+    "src": "/assets/menu-lit/2969.webp",
+    "width": 960,
+    "height": 640,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/brand-refresh/lamb-skewers.png",
+    "previousSrc": "/assets/menu-square/lamb-skewers.webp",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
   },
   {
     "key": "beef-noodle-soup",
     "itemId": "noodle-soup-spicy-beef-bone-noodle-soup",
     "alt": "Spicy Beef Bone Noodle Soup",
-    "src": "/assets/menu-square/beef-noodle-soup.webp",
-    "width": 1200,
-    "height": 1200,
-    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/noodles.png"
+    "src": "/assets/menu-lit/2088.webp",
+    "width": 960,
+    "height": 640,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/noodles.png",
+    "previousSrc": "/assets/menu-square/beef-noodle-soup.webp",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
   },
   {
     "key": "chicken-skewers",
     "itemId": "skewers-chicken-skewers-3",
     "alt": "Chicken Skewers (3)",
-    "src": "/assets/menu-square/chicken-skewers.webp",
-    "width": 1200,
-    "height": 1200,
-    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/skewers.png"
+    "src": "/assets/menu-lit/2122.webp",
+    "width": 960,
+    "height": 640,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/skewers.png",
+    "previousSrc": "/assets/menu-square/chicken-skewers.webp",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
   },
   {
     "key": "mango-sago",
     "itemId": "dessert-mango-pomelo-sago-with-taro-balls",
     "alt": "Mango Pomelo Sago with Taro Balls",
-    "src": "/assets/menu-square/mango-sago.webp",
-    "width": 1200,
-    "height": 1200,
-    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/dessert.png"
+    "src": "/assets/menu-lit/2129.webp",
+    "width": 960,
+    "height": 640,
+    "editSource": "C:/Users/WZ/Desktop/baonoodle/assets-source/picks/dessert.png",
+    "previousSrc": "/assets/menu-square/mango-sago.webp",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
   }
 ]

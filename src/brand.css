@@ -289,3 +289,58 @@ body.delivery-open{overflow:hidden}
 .buns-photo-wrap{position:relative;min-width:0}
 .buns-bestseller{position:absolute;right:-18px;top:26px;z-index:2;display:grid;place-content:center;width:100px;height:100px;border-radius:50%;background:#f6cb77;color:#532b19;border:2px dashed #a8512e;outline:6px solid #f6cb77;box-shadow:0 5px 12px #2c1a0e20;transform:rotate(12deg);text-align:center;font-size:16px;font-weight:800;line-height:1.25;letter-spacing:.04em}
 @media(max-width:767px){.buns-bestseller{right:12px;top:16px;width:78px;height:78px;font-size:13px}}
+
+/* Menu dish photographs preserve the existing category and price rows. */
+.category-sidebar a{display:flex;align-items:center;min-height:44px;min-width:44px;box-sizing:border-box}
+.menu-item-details{display:flex;align-items:center;gap:20px;min-width:0}
+.menu-item-details>div{min-width:0}
+.menu-dish-photo{width:160px;height:120px;flex:0 0 160px;object-fit:contain;background:var(--paper);border-radius:4px}
+.menu-item{align-items:center}
+@media(max-width:767px){.menu-dish-photo{width:104px;height:78px;flex-basis:104px}.menu-item-details{gap:14px}}
+/* Contact: concise contact strip, draft help topics, and an honest inactive form. */
+.contact-page-intro{padding-bottom:0}
+.contact-page-intro h1{font-size:clamp(3.5rem,7vw,6rem);letter-spacing:-.04em}
+.contact-info-bar{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:32px;border-top:1px solid #2c1a0e40;border-bottom:1px solid #2c1a0e40;padding:30px 0;margin-top:48px}
+.contact-info-bar h2{font-size:.875rem;letter-spacing:0;margin-bottom:12px}
+.contact-info-bar p,.contact-info-bar a{font-size:1rem;line-height:1.7;overflow-wrap:anywhere}
+.contact-info-bar a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:5px}
+.contact-info-bar .text-link{margin-top:4px}
+.contact-help{padding-top:64px;padding-bottom:64px}
+.contact-section-heading{margin-bottom:28px}
+.contact-section-heading h2,.contact-message h2{font-size:clamp(2rem,3.3vw,3.25rem);letter-spacing:-.03em;line-height:1.15}
+.contact-section-heading p{margin-top:16px;color:var(--muted);line-height:1.7}
+.contact-help-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.contact-help-card{padding:32px;background:var(--apricot);border-radius:12px}
+.contact-draft-label{font-size:.75rem;font-weight:700;color:var(--ink)}
+.contact-help-card h3{font-size:1.35rem;line-height:1.35;margin:16px 0 12px}
+.contact-help-card p{line-height:1.7;margin-bottom:24px;max-width:44ch}
+.contact-help-card button:disabled{cursor:not-allowed;color:var(--ink);border-color:#2c1a0e70;background:transparent;opacity:.65}
+.contact-message{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:7vw;padding-top:64px;padding-bottom:96px}
+.contact-message-intro p{margin-top:24px;line-height:1.8;max-width:42ch}
+.contact-message-intro a{text-decoration:underline;text-underline-offset:4px}
+.contact-form{min-width:0}
+.contact-form fieldset{border:0;padding:0;margin:0;min-width:0}
+.contact-form label{display:block;font-weight:700;font-size:.875rem;margin-bottom:10px}
+.contact-form label span{font-weight:400}
+.contact-form input,.contact-form textarea{display:block;width:100%;box-sizing:border-box;border:1px solid #2c1a0e60;border-radius:6px;background:#f4eee5;color:var(--ink);font:inherit;min-height:48px;padding:14px;margin-bottom:24px;resize:vertical;opacity:1}
+.contact-form :disabled{cursor:not-allowed}
+.contact-form button:disabled{background:#715c50;color:white;border-color:#715c50;opacity:1;min-height:44px}
+#visit{scroll-margin-top:110px}
+.home-contact .map-slot{grid-column:1/-1;width:100%;min-width:0}
+.home-contact .map-caption{color:var(--ink);background:var(--paper)}
+@media(max-width:767px){.contact-info-bar{grid-template-columns:1fr;gap:24px;margin-top:32px;padding:24px 0}.contact-help{padding-top:40px;padding-bottom:16px}.contact-help-grid,.contact-message{grid-template-columns:1fr}.contact-help-card{padding:24px}.contact-message{gap:32px;padding-top:40px;padding-bottom:64px}.contact-message-intro p{max-width:none}.home-contact .map-slot{grid-column:auto}}
+.contact-help-card{display:flex;flex-direction:column;align-items:flex-start;padding:32px;background:var(--apricot);border-radius:12px}
+.contact-draft-label{font-size:.75rem;font-weight:700;letter-spacing:.04em;margin-bottom:20px;color:#754427}
+.contact-help-card h3{font-size:1.5rem;line-height:1.3;letter-spacing:-.02em}
+.contact-help-card p{line-height:1.7;margin:16px 0 28px;max-width:42ch}
+.contact-help-card .button{margin-top:auto}
+@media(max-width:767px){.contact-help-card{padding:24px}}
+/* Exact shared matte for every menu food photograph, including contain gutters. */
+.menu-dish-photo,.menu-spotlights .media,.menu-spotlights .media img,.buns-menu .buns-main-photo,.buns-menu .buns-main-photo img,.buns-menu .buns-cheese img{background:#FF963D}
+.buns-menu .buns-main-photo img,.buns-menu .buns-cheese img{object-fit:contain}
+/* Show complete studio-lit photographs without flat-color letterbox bands. */
+.menu-spotlights .media{aspect-ratio:3/2}
+.menu-dish-photo{height:auto;aspect-ratio:3/2}
+.buns-menu .buns-main-photo{aspect-ratio:3/2;height:auto;max-height:none}
+.buns-menu .buns-cheese img{height:auto;aspect-ratio:3/2}
+@media(max-width:767px){.menu-dish-photo{height:auto}}

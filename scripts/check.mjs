@@ -76,7 +76,7 @@ const expectedHours=[
   ['Sunday','22:00','10:00 PM']
 ];
 assert.deepEqual(site.hours,expectedHours.map(([day,close])=>({day,open:'11:00',close})));
-for(const route of ['/','/contact-us/']){
+for(const route of ['/']){
   const html=pages.get(route);
   for(const [day,,close] of expectedHours)assert(html.includes(`<dt>${day}</dt><dd>11:00 AM – ${close}</dd>`));
 }
@@ -114,3 +114,9 @@ async function checkVideoBudget(dir){
 }
 await checkVideoBudget('dist/assets');
 console.log('PASS: unique page descriptions, canonical/share metadata, sitemap, robots, simplified footer and every video <= 3 MB.');
+
+const contactPage=pages.get('/contact-us/');
+assert(!contactPage.includes('<iframe')&&!contactPage.includes('<dl class="hours">'),'Contact links to homepage location details');
+assert(contactPage.includes('href="/#visit"')&&home.includes('id="visit"')&&home.includes('<iframe'),'Homepage owns hours and map');
+assert(contactPage.includes('<fieldset disabled>')&&contactPage.includes('Nothing entered here will be sent.'),'Unconfigured form must not accept messages');
+if(process.env.VERCEL==='1'||process.env.NODE_ENV==='production')assert(!contactPage.includes('Category to be confirmed'),'Production must omit draft cards');

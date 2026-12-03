@@ -1,0 +1,842 @@
+{
+  "signature-dishes-pan-fried-buns-pork-or-chicken": {
+    "src": "/assets/menu-lit/2079.webp",
+    "alt": "Pork Pan-Fried Buns",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260927132548124dzAw.jpg",
+    "sourceItemId": 2079,
+    "sourceName": {
+      "en": "Pork Pan-Fried Buns",
+      "zh-cn": "水煎包(猪肉)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2079",
+    "previousSrc": "/assets/menu-dishes/2079.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "signature-dishes-rainbow-dumplings-6": {
+    "src": "/assets/menu-lit/2082.webp",
+    "alt": "Rainbow Dumpling(6)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/202607011328065308idu.jpg",
+    "sourceItemId": 2082,
+    "sourceName": {
+      "en": "Rainbow Dumpling(6)",
+      "zh-cn": "五彩水饺(6)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2082",
+    "previousSrc": "/assets/menu-dishes/2082.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "signature-dishes-braised-pork-noodles-zha-jiang-mian": {
+    "src": "/assets/menu-lit/2083.webp",
+    "alt": "Braised Pork Noodles (Fried Sauce Noodles)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132353735K3BP.jpg",
+    "sourceItemId": 2083,
+    "sourceName": {
+      "en": "Braised Pork Noodles (Fried Sauce Noodles)",
+      "zh-cn": "杂酱面"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2083",
+    "previousSrc": "/assets/menu-dishes/2083.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "signature-dishes-soup-dumplings-6": {
+    "src": "/assets/menu-lit/2084.webp",
+    "alt": "Soup Dumpling(6)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260923132457394tntU.jpg",
+    "sourceItemId": 2084,
+    "sourceName": {
+      "en": "Soup Dumpling(6)",
+      "zh-cn": "灌汤包(6)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2084",
+    "previousSrc": "/assets/menu-dishes/2084.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "signature-dishes-noodles-with-peanut-sauce": {
+    "src": "/assets/menu-lit/2085.webp",
+    "alt": "Soft Noodles w.Peanut Butter Sauce",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132813525q8r0.jpg",
+    "sourceItemId": 2085,
+    "sourceName": {
+      "en": "Soft Noodles w.Peanut Butter Sauce",
+      "zh-cn": "飘香拌面"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2085",
+    "previousSrc": "/assets/menu-dishes/2085.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "signature-dishes-spiced-lamb-skewers-3": {
+    "src": "/assets/menu-lit/2969.webp",
+    "alt": "Spiced Lamb Skewers(3)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/o_lamb_skewers_3_.jpg",
+    "sourceItemId": 2969,
+    "sourceName": {
+      "en": "Spiced Lamb Skewers(3)",
+      "zh-cn": "羊肉串(3)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2969",
+    "previousSrc": "/assets/menu-dishes/2969.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "signature-dishes-summer-fruit-ice-bowl": {
+    "src": "/assets/menu-lit/2087.webp",
+    "alt": "Chinese Ice Rice Dessert Bowl",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132915974Oex7.jpg",
+    "sourceItemId": 2087,
+    "sourceName": {
+      "en": "Chinese Ice Rice Dessert Bowl",
+      "zh-cn": "长乐冰饭"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2087",
+    "previousSrc": "/assets/menu-dishes/2087.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "appetizer-combo-appetizer-combo": {
+    "src": "/assets/menu-lit/2343.webp",
+    "alt": "Appetizer Combo",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/o_appetizer_combo.jpg",
+    "sourceItemId": 2343,
+    "sourceName": {
+      "en": "Appetizer Combo",
+      "zh-cn": "随心配小吃套餐"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2343",
+    "previousSrc": "/assets/menu-dishes/2343.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "noodle-soup-spicy-beef-bone-noodle-soup": {
+    "src": "/assets/menu-lit/2088.webp",
+    "alt": "Spicy Beef Bone Noodle Soup",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132848562tvoj.jpg",
+    "sourceItemId": 2088,
+    "sourceName": {
+      "en": "Spicy Beef Bone Noodle Soup",
+      "zh-cn": "香辣牛肉面"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2088",
+    "previousSrc": "/assets/menu-dishes/2088.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "noodle-soup-braised-beef-noodle-soup": {
+    "src": "/assets/menu-lit/2089.webp",
+    "alt": "Braised Beef Noodles Soup",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/202607011323418331t6O.jpg",
+    "sourceItemId": 2089,
+    "sourceName": {
+      "en": "Braised Beef Noodles Soup",
+      "zh-cn": "原味牛肉面"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2089",
+    "previousSrc": "/assets/menu-dishes/2089.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "noodle-soup-pan-fried-pork-chop-noodle-soup": {
+    "src": "/assets/menu-lit/2090.webp",
+    "alt": "Pan-Fried Pork Chop Noodle Soup",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260923132446727E5M3.jpg",
+    "sourceItemId": 2090,
+    "sourceName": {
+      "en": "Pan-Fried Pork Chop Noodle Soup",
+      "zh-cn": "香煎猪扒拉面"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2090",
+    "previousSrc": "/assets/menu-dishes/2090.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "noodle-soup-jumbo-shrimp-noodle-soup": {
+    "src": "/assets/menu-lit/2091.webp",
+    "alt": "Jumbo Shrimp Noodles Soup",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/2026070113253020Injv.jpg",
+    "sourceItemId": 2091,
+    "sourceName": {
+      "en": "Jumbo Shrimp Noodles Soup",
+      "zh-cn": "大虾拉面"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2091",
+    "previousSrc": "/assets/menu-dishes/2091.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "noodle-soup-vegetable-noodle-soup": {
+    "src": "/assets/menu-lit/2092.webp",
+    "alt": "Vegetable Noodles Soup",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260923132531809iNCj.jpg",
+    "sourceItemId": 2092,
+    "sourceName": {
+      "en": "Vegetable Noodles Soup",
+      "zh-cn": "素食拉面"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2092",
+    "previousSrc": "/assets/menu-dishes/2092.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "noodle-soup-hot-sour-potato-noodles": {
+    "src": "/assets/menu-lit/2171.webp",
+    "alt": "Hot & Sour w.Potato Noodles",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/o_hot___sour_w_potato_noodles.png",
+    "sourceItemId": 2171,
+    "sourceName": {
+      "en": "Hot & Sour w.Potato Noodles",
+      "zh-cn": "酸辣粉"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2171",
+    "previousSrc": "/assets/menu-dishes/2171.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "noodle-soup-chongqing-spicy-noodles": {
+    "src": "/assets/menu-lit/2265.webp",
+    "alt": "Chongqing Spicy Noodles",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260924084119103B0rM.jpg",
+    "sourceItemId": 2265,
+    "sourceName": {
+      "en": "Chongqing Spicy Noodles",
+      "zh-cn": "重庆小面"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2265",
+    "previousSrc": "/assets/menu-dishes/2265.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "noodle-soup-braised-pork-noodles-zha-jiang-mian": {
+    "src": "/assets/menu-lit/2271.webp",
+    "alt": "Braised Pork Noodles",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260627135437529VhfK.jpg",
+    "sourceItemId": 2271,
+    "sourceName": {
+      "en": "Braised Pork Noodles",
+      "zh-cn": "杂酱面"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2271",
+    "previousSrc": "/assets/menu-dishes/2271.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dumplings-buns-pan-fried-buns-pork-or-chicken": {
+    "src": "/assets/menu-lit/2079.webp",
+    "alt": "Pork Pan-Fried Buns",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260927132548124dzAw.jpg",
+    "sourceItemId": 2079,
+    "sourceName": {
+      "en": "Pork Pan-Fried Buns",
+      "zh-cn": "水煎包(猪肉)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2079",
+    "previousSrc": "/assets/menu-dishes/2079.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dumplings-buns-soup-dumplings-6": {
+    "src": "/assets/menu-lit/2084.webp",
+    "alt": "Soup Dumpling(6)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260923132457394tntU.jpg",
+    "sourceItemId": 2084,
+    "sourceName": {
+      "en": "Soup Dumpling(6)",
+      "zh-cn": "灌汤包(6)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2084",
+    "previousSrc": "/assets/menu-dishes/2084.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dumplings-buns-crispy-pork-or-chicken": {
+    "src": "/assets/menu-lit/2099.webp",
+    "alt": "Fried Crispy Pork",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/2026070113250063808xs.jpg",
+    "sourceItemId": 2099,
+    "sourceName": {
+      "en": "Fried Crispy Pork",
+      "zh-cn": "炸酥肉"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2099",
+    "previousSrc": "/assets/menu-dishes/2099.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dumplings-buns-chicken-wings-4": {
+    "src": "/assets/menu-lit/2101.webp",
+    "alt": "Fried Wings(4)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/202607011325073FhbG.jpg",
+    "sourceItemId": 2101,
+    "sourceName": {
+      "en": "Fried Wings(4)",
+      "zh-cn": "鸡翅(4)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2101",
+    "previousSrc": "/assets/menu-dishes/2101.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dumplings-buns-crispy-flatbread-pork": {
+    "src": "/assets/menu-lit/2102.webp",
+    "alt": "Crispy Flatbread",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/202607011324537092yli.jpg",
+    "sourceItemId": 2102,
+    "sourceName": {
+      "en": "Crispy Flatbread",
+      "zh-cn": "烧饼"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2102",
+    "previousSrc": "/assets/menu-dishes/2102.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dumplings-buns-xiao-long-bao-5-pork-or-chicken": {
+    "src": "/assets/menu-lit/2103.webp",
+    "alt": "Xiao Long Bao(5)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260923132551844CDJs.jpg",
+    "sourceItemId": 2103,
+    "sourceName": {
+      "en": "Xiao Long Bao(5)",
+      "zh-cn": "小笼包(5)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2103",
+    "previousSrc": "/assets/menu-dishes/2103.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dumplings-buns-steamed-pork-bun": {
+    "src": "/assets/menu-lit/2104.webp",
+    "alt": "Steamed Pork Bun",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132857565uQwF.jpg",
+    "sourceItemId": 2104,
+    "sourceName": {
+      "en": "Steamed Pork Bun",
+      "zh-cn": "透油大肉包"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2104",
+    "previousSrc": "/assets/menu-dishes/2104.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "steamed-pan-fried-dumplings-rainbow-dumpling-6": {
+    "src": "/assets/menu-lit/2082.webp",
+    "alt": "Rainbow Dumpling(6)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/202607011328065308idu.jpg",
+    "sourceItemId": 2082,
+    "sourceName": {
+      "en": "Rainbow Dumpling(6)",
+      "zh-cn": "五彩水饺(6)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2082",
+    "previousSrc": "/assets/menu-dishes/2082.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "steamed-pan-fried-dumplings-steamed-pork-dumpling-6": {
+    "src": "/assets/menu-lit/2105.webp",
+    "alt": "Pan-Fried Pork Dumpling(8)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260929081352456nsnu.jpg",
+    "sourceItemId": 2105,
+    "sourceName": {
+      "en": "Pan-Fried Pork Dumpling(8)",
+      "zh-cn": "猪肉锅贴(8)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2105",
+    "previousSrc": "/assets/menu-dishes/2105.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "steamed-pan-fried-dumplings-chive-dumpling-8": {
+    "src": "/assets/menu-lit/2106.webp",
+    "alt": "Steamed Pork Chive Dumpling(8)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260929081440641xQEW.jpg",
+    "sourceItemId": 2106,
+    "sourceName": {
+      "en": "Steamed Pork Chive Dumpling(8)",
+      "zh-cn": "韭菜水饺(8)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2106",
+    "previousSrc": "/assets/menu-dishes/2106.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "steamed-pan-fried-dumplings-pan-fried-beef-dumpling-6": {
+    "src": "/assets/menu-lit/2107.webp",
+    "alt": "Pan-Fried Beef Dumpling(6Purple)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/202607011327093756lr1.jpg",
+    "sourceItemId": 2107,
+    "sourceName": {
+      "en": "Pan-Fried Beef Dumpling(6Purple)",
+      "zh-cn": "牛肉锅贴(6紫)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2107",
+    "previousSrc": "/assets/menu-dishes/2107.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "steamed-pan-fried-dumplings-pan-fried-chicken-dumpling-6": {
+    "src": "/assets/menu-lit/2108.webp",
+    "alt": "Pan-Fried Chicken Dumpling(6Yellow)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132720105nQJu.jpg",
+    "sourceItemId": 2108,
+    "sourceName": {
+      "en": "Pan-Fried Chicken Dumpling(6Yellow)",
+      "zh-cn": "鸡肉锅贴(6黄)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2108",
+    "previousSrc": "/assets/menu-dishes/2108.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "side-order-shanghai-spring-rolls": {
+    "src": "/assets/menu-lit/2111.webp",
+    "alt": "Spring Roll",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132853892mI6y.jpg",
+    "sourceItemId": 2111,
+    "sourceName": {
+      "en": "Spring Roll",
+      "zh-cn": "上海卷"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2111",
+    "previousSrc": "/assets/menu-dishes/2111.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "side-order-stir-fried-seasonal-greens": {
+    "src": "/assets/menu-lit/2113.webp",
+    "alt": "Stir-Fried Seasonal Greens",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260729112142914EBZW.jpg",
+    "sourceItemId": 2113,
+    "sourceName": {
+      "en": "Stir-Fried Seasonal Greens",
+      "zh-cn": "青菜小炒"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2113",
+    "previousSrc": "/assets/menu-dishes/2113.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "side-order-soy-braised-rice": {
+    "src": "/assets/menu-lit/2114.webp",
+    "alt": "Soy Braised Rice ",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132835882jsd3.jpg",
+    "sourceItemId": 2114,
+    "sourceName": {
+      "en": "Soy Braised Rice ",
+      "zh-cn": "焖饭"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2114",
+    "previousSrc": "/assets/menu-dishes/2114.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "skewers-spiced-beef-skewers-3": {
+    "src": "/assets/menu-lit/2117.webp",
+    "alt": "Spiced Beef Skewers(3)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132331571SZqE.jpg",
+    "sourceItemId": 2117,
+    "sourceName": {
+      "en": "Spiced Beef Skewers(3)",
+      "zh-cn": "牛肉串(3)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2117",
+    "previousSrc": "/assets/menu-dishes/2117.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "skewers-spiced-lamb-skewers-3": {
+    "src": "/assets/menu-lit/2118.webp",
+    "alt": "Spiced Lamb Skewers(3)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132557967EfTI.jpg",
+    "sourceItemId": 2118,
+    "sourceName": {
+      "en": "Spiced Lamb Skewers(3)",
+      "zh-cn": "羊肉串(3)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2118",
+    "previousSrc": "/assets/menu-dishes/2118.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "skewers-prawn-skewers-3": {
+    "src": "/assets/menu-lit/2120.webp",
+    "alt": "Prawn Skewers(3)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132802733vxG8.jpg",
+    "sourceItemId": 2120,
+    "sourceName": {
+      "en": "Prawn Skewers(3)",
+      "zh-cn": "大虾串(3)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2120",
+    "previousSrc": "/assets/menu-dishes/2120.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "skewers-chicken-wings-skewers-3": {
+    "src": "/assets/menu-lit/2121.webp",
+    "alt": "Chicken Wing Skewers(3)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132442337VOdw.jpg",
+    "sourceItemId": 2121,
+    "sourceName": {
+      "en": "Chicken Wing Skewers(3)",
+      "zh-cn": "鸡翅串(3)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2121",
+    "previousSrc": "/assets/menu-dishes/2121.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "skewers-chicken-skewers-3": {
+    "src": "/assets/menu-lit/2122.webp",
+    "alt": "Chicken Skewers(3)",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132438371wJSs.jpg",
+    "sourceItemId": 2122,
+    "sourceName": {
+      "en": "Chicken Skewers(3)",
+      "zh-cn": "鸡肉串(3)"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2122",
+    "previousSrc": "/assets/menu-dishes/2122.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "soup-special-wonton-soup": {
+    "src": "/assets/menu-lit/2123.webp",
+    "alt": "Special Wonton Soup",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/202607011328438889C5N.jpg",
+    "sourceItemId": 2123,
+    "sourceName": {
+      "en": "Special Wonton Soup",
+      "zh-cn": "肉燕汤"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2123",
+    "previousSrc": "/assets/menu-dishes/2123.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "soup-hot-and-sour-soup": {
+    "src": "/assets/menu-lit/2124.webp",
+    "alt": "Hot & Sour Soup",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132514450irzH.jpg",
+    "sourceItemId": 2124,
+    "sourceName": {
+      "en": "Hot & Sour Soup",
+      "zh-cn": "酸辣汤"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2124",
+    "previousSrc": "/assets/menu-dishes/2124.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "soup-pork-bone-w-corn-and-carrots": {
+    "src": "/assets/menu-lit/2125.webp",
+    "alt": "Pork Bone w.Corn & Carrots",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132742521bIwI.jpg",
+    "sourceItemId": 2125,
+    "sourceName": {
+      "en": "Pork Bone w.Corn & Carrots",
+      "zh-cn": "龙骨玉米萝卜汤"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2125",
+    "previousSrc": "/assets/menu-dishes/2125.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dessert-milk-snow-ice": {
+    "src": "/assets/menu-lit/2128.webp",
+    "alt": "Milk Snow Ice",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132645815NPnr.jpg",
+    "sourceItemId": 2128,
+    "sourceName": {
+      "en": "Milk Snow Ice",
+      "zh-cn": "雪花冰"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2128",
+    "previousSrc": "/assets/menu-dishes/2128.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dessert-mango-pomelo-sago-with-taro-balls": {
+    "src": "/assets/menu-lit/2129.webp",
+    "alt": "Mango Pomelo Sago w.Taro Balls",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132618680WoDL.jpg",
+    "sourceItemId": 2129,
+    "sourceName": {
+      "en": "Mango Pomelo Sago w.Taro Balls",
+      "zh-cn": "杨枝甘露芋圆"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2129",
+    "previousSrc": "/assets/menu-dishes/2129.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dessert-silky-milk-tea-with-taro-balls": {
+    "src": "/assets/menu-lit/2130.webp",
+    "alt": "Silky Milk Tea w.Taro Balls",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132809997iXhr.jpg",
+    "sourceItemId": 2130,
+    "sourceName": {
+      "en": "Silky Milk Tea w.Taro Balls",
+      "zh-cn": "丝滑奶茶芋圆"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2130",
+    "previousSrc": "/assets/menu-dishes/2130.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dessert-summer-fruit-ice-bowl": {
+    "src": "/assets/menu-lit/2087.webp",
+    "alt": "Chinese Ice Rice Dessert Bowl",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132915974Oex7.jpg",
+    "sourceItemId": 2087,
+    "sourceName": {
+      "en": "Chinese Ice Rice Dessert Bowl",
+      "zh-cn": "长乐冰饭"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2087",
+    "previousSrc": "/assets/menu-dishes/2087.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "drinks-passionfruit-jasmine-tea": {
+    "src": "/assets/menu-lit/2139.webp",
+    "alt": "Passionfruit Jasmine Tea",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132735727Wo6J.jpg",
+    "sourceItemId": 2139,
+    "sourceName": {
+      "en": "Passionfruit Jasmine Tea",
+      "zh-cn": "百香果茉莉花茶"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2139",
+    "previousSrc": "/assets/menu-dishes/2139.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "drinks-lemon-green-tea": {
+    "src": "/assets/menu-lit/2141.webp",
+    "alt": "Lemon Green Tea",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132605276NPKB.jpg",
+    "sourceItemId": 2141,
+    "sourceName": {
+      "en": "Lemon Green Tea",
+      "zh-cn": "柠檬绿茶"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2141",
+    "previousSrc": "/assets/menu-dishes/2141.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "drinks-brown-sugar-tea-latte": {
+    "src": "/assets/menu-lit/2133.webp",
+    "alt": "Brown Sugar Tea Latte",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132400834ve34.jpg",
+    "sourceItemId": 2133,
+    "sourceName": {
+      "en": "Brown Sugar Tea Latte",
+      "zh-cn": "焦糖奶茶"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2133",
+    "previousSrc": "/assets/menu-dishes/2133.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "drinks-strawberry-tea-latte": {
+    "src": "/assets/menu-lit/2135.webp",
+    "alt": "Strawberry Tea Latte",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260923132519181uSNC.jpg",
+    "sourceItemId": 2135,
+    "sourceName": {
+      "en": "Strawberry Tea Latte",
+      "zh-cn": "草莓奶茶"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2135",
+    "previousSrc": "/assets/menu-dishes/2135.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "drinks-mango-tea-latte": {
+    "src": "/assets/menu-lit/2136.webp",
+    "alt": "Mango Tea Latte",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132624969A6aa.jpg",
+    "sourceItemId": 2136,
+    "sourceName": {
+      "en": "Mango Tea Latte",
+      "zh-cn": "芒果奶茶"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2136",
+    "previousSrc": "/assets/menu-dishes/2136.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "drinks-matcha-latte": {
+    "src": "/assets/menu-lit/2137.webp",
+    "alt": "Matcha Tea Latte",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132638555JMVM.jpg",
+    "sourceItemId": 2137,
+    "sourceName": {
+      "en": "Matcha Tea Latte",
+      "zh-cn": "抹茶奶茶"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2137",
+    "previousSrc": "/assets/menu-dishes/2137.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "drinks-thai-tea-latte": {
+    "src": "/assets/menu-lit/2138.webp",
+    "alt": "Thai Tea Latte",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132919987l7nq.jpg",
+    "sourceItemId": 2138,
+    "sourceName": {
+      "en": "Thai Tea Latte",
+      "zh-cn": "泰式奶茶"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2138",
+    "previousSrc": "/assets/menu-dishes/2138.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "drinks-bottle-water": {
+    "src": "/assets/menu-lit/2142.webp",
+    "alt": "Bottle Water",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/20260701132334784FXMW.jpg",
+    "sourceItemId": 2142,
+    "sourceName": {
+      "en": "Bottle Water",
+      "zh-cn": "水"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2142",
+    "previousSrc": "/assets/menu-dishes/2142.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "drinks-can-soda": {
+    "src": "/assets/menu-lit/2143.webp",
+    "alt": "Can Soda",
+    "sourceUrl": "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/202607011324145585giB.jpg",
+    "sourceItemId": 2143,
+    "sourceName": {
+      "en": "Can Soda",
+      "zh-cn": "汽水"
+    },
+    "observedDate": "2026-12-03",
+    "orangeKey": "2143",
+    "previousSrc": "/assets/menu-dishes/2143.webp",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "dumplings-buns-pan-fried-cheese-buns-pork-or-chicken": {
+    "src": "/assets/menu-lit/cheese.webp",
+    "alt": "Pan-Fried Cheese Buns (Pork or Chicken)",
+    "approvedSource": "C:\\Users\\WZ\\Desktop\\baonoodle\\assets-source\\menu-updates\\cheese-orange-draft.png",
+    "sourceNote": "User supplied/approved photograph, edited where requested.",
+    "orangeKey": "cheese",
+    "previousSrc": "/assets-source/menu-updates/cheese-orange-draft.png",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "signature-dishes-pan-fried-cheese-buns-pork": {
+    "src": "/assets/menu-lit/cheese.webp",
+    "alt": "Pan-Fried Cheese Buns (Pork)",
+    "approvedSource": "C:\\Users\\WZ\\Desktop\\baonoodle\\assets-source\\menu-updates\\cheese-orange-draft.png",
+    "sourceNote": "User supplied/approved photograph, edited where requested.",
+    "orangeKey": "cheese",
+    "previousSrc": "/assets-source/menu-updates/cheese-orange-draft.png",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "steamed-pan-fried-dumplings-pan-fried-shrimp-dumpling-6": {
+    "src": "/assets/menu-lit/shrimp-user.webp",
+    "alt": "Pan-Fried Shrimp Dumpling (6)",
+    "approvedSource": "C:\\Users\\WZ\\Desktop\\baonoodle\\public\\assets\\menu-dishes\\shrimp-user.jpg",
+    "sourceNote": "User supplied/approved photograph, edited where requested.",
+    "orangeKey": "shrimp-user",
+    "previousSrc": "/assets/menu-dishes/shrimp-user.jpg",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "side-order-waffle-fries": {
+    "src": "/assets/menu-lit/fries-user.webp",
+    "alt": "Waffle Fries",
+    "approvedSource": "C:\\Users\\WZ\\Desktop\\baonoodle\\public\\assets\\menu-dishes\\fries-user.jpg",
+    "sourceNote": "User supplied/approved photograph, edited where requested.",
+    "orangeKey": "fries-user",
+    "previousSrc": "/assets/menu-dishes/fries-user.jpg",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "skewers-street-bbq-pork-skewers-3": {
+    "src": "/assets/menu-lit/pork-user.webp",
+    "alt": "Street BBQ Pork Skewers (3)",
+    "approvedSource": "C:\\Users\\WZ\\Desktop\\baonoodle\\public\\assets\\menu-dishes\\pork-skewers-user.png",
+    "sourceNote": "User supplied/approved photograph, edited where requested.",
+    "orangeKey": "pork-user",
+    "previousSrc": "/assets/menu-dishes/pork-skewers-user.png",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  },
+  "noodle-combo-noodle-combo": {
+    "src": "/assets/menu-lit/noodle-combo.webp",
+    "alt": "Noodle Combo",
+    "approvedSource": "C:\\Users\\WZ\\Desktop\\baonoodle\\assets-source\\menu-updates\\noodle-combo-no-text-draft.png",
+    "sourceNote": "User supplied/approved photograph, edited where requested.",
+    "orangeKey": "noodle-combo",
+    "previousSrc": "/assets-source/menu-updates/noodle-combo-no-text-draft.png",
+    "background": "Orange #FF963D base with natural studio light variation",
+    "lighting": "Soft upper-left key, right fill, natural contact shadow; shared orange studio reference"
+  }
+}
