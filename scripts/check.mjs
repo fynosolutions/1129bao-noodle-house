@@ -51,7 +51,7 @@ for(const html of pages.values())assert(html.includes('href="/#gallery"')&&!html
 assert.equal((home.match(/class="feature-card card-/g)||[]).length,3);
 assert(!home.includes('Our kitchen'));
 for(const key of ['bao','dumplings','noodles']){
-  const assetKey=key==='dumplings'?'dumplings-20261202':key;
+  const assetKey=key==='dumplings'?'dumplings-20261202':key==='noodles'?'noodles-20261205':key;
   assert(home.includes(`data-src="/assets/features/${assetKey}.mp4"`));
   for(const extension of ['mp4','jpg'])assert((await fs.stat(`dist/assets/features/${assetKey}.${extension}`)).size>1000);
 }
@@ -118,5 +118,7 @@ console.log('PASS: unique page descriptions, canonical/share metadata, sitemap, 
 const contactPage=pages.get('/contact-us/');
 assert(!contactPage.includes('<iframe')&&!contactPage.includes('<dl class="hours">'),'Contact links to homepage location details');
 assert(contactPage.includes('href="/#visit"')&&home.includes('id="visit"')&&home.includes('<iframe'),'Homepage owns hours and map');
-assert(contactPage.includes('<fieldset disabled>')&&contactPage.includes('Nothing entered here will be sent.'),'Unconfigured form must not accept messages');
-if(process.env.VERCEL==='1'||process.env.NODE_ENV==='production')assert(!contactPage.includes('Category to be confirmed'),'Production must omit draft cards');
+assert(contactPage.includes('action="https://formsubmit.co/jaye.mao@fynosolutions.com" method="POST"'),'Contact form must submit to the configured recipient');
+assert(!contactPage.includes('<fieldset disabled>')&&!contactPage.includes('onsubmit="event.preventDefault()"'),'Contact form must accept submissions');
+for(const field of ['email','name','message','_honey','_subject'])assert(contactPage.includes(`name="${field}"`),`Contact form missing ${field}`);
+assert(!contactPage.includes('Category to be confirmed')&&!contactPage.includes('Local preview'),'Contact page must not include draft content');

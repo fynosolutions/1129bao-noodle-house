@@ -175,3 +175,7 @@ User approved all menu food photographs on exact solid #FF963D, without gradient
 
 ## 2026-12-03 — Restore menu studio lighting
 User requested depth after the exact flat orange pass. Relit all 54 unique menu photos with built-in imagegen, using one shared cheese-bun lighting reference: soft upper-left key, gentle right fill, vessel contact shadows, lower-right cast shadows and restrained orange tabletop illumination. This supersedes exact per-pixel flat #FF963D; orange remains the common base hue with natural light variation. Delivered 58 menu rows plus recommendations and top feature through independent public/assets/menu-lit assets, leaving homepage imagery untouched. Masters and exact prompts/results are in assets-source/menu-updates/lit and relight-prompts.json. Display media at 3:2 to preserve complete photos without flat-color letterbox bands. All 58 row photos and every main menu photo decoded successfully. Build/check passed, desktop/mobile renders inspected with no horizontal overflow.
+
+## Content requirement — 2026-12-04
+
+Do not advertise a no-tipping policy anywhere on the website. Do not use “No tipping”, “No tips”, “Tip-free”, or equivalent Chinese claims in page copy, metadata, image descriptions, or new media. The user has explicitly withdrawn this claim.
