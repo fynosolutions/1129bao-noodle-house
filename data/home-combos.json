@@ -1,0 +1,348 @@
+[
+  {
+    "slug": "noodle-combo",
+    "title": "Noodle Combo",
+    "notes": [
+      "Flour noodles + fried item"
+    ],
+    "items": [
+      {
+        "id": "mealkeyway-2342",
+        "sourceItemId": 2342,
+        "name": "Noodle Combo",
+        "nameZh": "随心配拉面套餐",
+        "description": "",
+        "soldOut": false,
+        "variants": [
+          {
+            "label": "",
+            "price": 19.95
+          }
+        ]
+      }
+    ],
+    "choiceGroups": [
+      {
+        "label": "Choose Noodles",
+        "sourceSectionId": 82,
+        "options": [
+          {
+            "id": "combo-2344",
+            "sourceItemId": 2344,
+            "name": "Braised Beef Noodle Soup",
+            "nameZh": "原味牛肉拉面",
+            "image": "/assets/combos/beef.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2345",
+            "sourceItemId": 2345,
+            "name": "Spicy Beef Noodle Soup",
+            "nameZh": "香辣牛肉拉面",
+            "image": "/assets/combos/spicy-beef.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2346",
+            "sourceItemId": 2346,
+            "name": "Pork Rib Noodle Soup",
+            "nameZh": "猪排高汤拉面",
+            "image": "/assets/combos/pork-chop.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2347",
+            "sourceItemId": 2347,
+            "name": "Jumbo Shrimp Noodle Soup",
+            "nameZh": "大虾高汤拉面",
+            "image": "/assets/combos/shrimp.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2975",
+            "sourceItemId": 2975,
+            "name": "Yuan Yang Combo Bowl",
+            "nameZh": "特色鸳鸯碗",
+            "image": "/assets/combos/yuan-yang.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2988",
+            "sourceItemId": 2988,
+            "name": "Dan Dan Noodles",
+            "nameZh": "担担面",
+            "image": "/assets/combos/dan-dan.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2992",
+            "sourceItemId": 2992,
+            "name": "Chicken Cutlet Noodles Soup",
+            "nameZh": "鸡排拉面",
+            "image": "/assets/combos/chicken-cutlet.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-3064",
+            "sourceItemId": 3064,
+            "name": "Vegetable Noodle Soup",
+            "nameZh": "素食拉面",
+            "image": "/assets/combos/vegetable.webp",
+            "displayLanguage": "en"
+          }
+        ]
+      },
+      {
+        "label": "Choose Fried Item",
+        "sourceSectionId": 84,
+        "options": [
+          {
+            "id": "combo-2348",
+            "sourceItemId": 2348,
+            "name": "Crispy Pork",
+            "nameZh": "小酥肉",
+            "image": "/assets/combos/crispy-pork.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2349",
+            "sourceItemId": 2349,
+            "name": "Fried Chicken",
+            "nameZh": "盐酥鸡",
+            "image": "/assets/combos/fried-chicken.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2350",
+            "sourceItemId": 2350,
+            "name": "Fried Wings",
+            "nameZh": "鸡翅",
+            "image": "/assets/combos/wings.webp",
+            "displayLanguage": "en"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "appetizer-combo",
+    "title": "Appetizer Combo",
+    "notes": [
+      "Appetizer + soup or drink"
+    ],
+    "items": [
+      {
+        "id": "mealkeyway-2343",
+        "sourceItemId": 2343,
+        "name": "Appetizer Combo",
+        "nameZh": "随心配小吃套餐",
+        "description": "",
+        "soldOut": false,
+        "variants": [
+          {
+            "label": "",
+            "price": 14.95
+          }
+        ]
+      }
+    ],
+    "choiceGroups": [
+      {
+        "label": "Choose Appetizer",
+        "sourceSectionId": 85,
+        "options": [
+          {
+            "id": "combo-2351",
+            "sourceItemId": 2351,
+            "name": "Pork Pan-Fried Buns",
+            "nameZh": "水煎包(猪肉)",
+            "image": "/assets/combos/pork-buns.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2352",
+            "sourceItemId": 2352,
+            "name": "Chicken Pan-Fried Buns",
+            "nameZh": "水煎包(鸡肉)",
+            "image": "/assets/combos/chicken-buns.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2353",
+            "sourceItemId": 2353,
+            "name": "Pan-Fried Cheese Buns",
+            "nameZh": "芝士水煎包",
+            "image": "/assets/combos/cheese-buns.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2354",
+            "sourceItemId": 2354,
+            "name": "Pork Xiao Long Bao",
+            "nameZh": "猪肉小笼包",
+            "image": "/assets/combos/xiao-long-bao.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2355",
+            "sourceItemId": 2355,
+            "name": "Chicken Xiao Long Bao",
+            "nameZh": "鸡肉小笼包",
+            "image": "/assets/combos/xiao-long-bao.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2356",
+            "sourceItemId": 2356,
+            "name": "Beef Potstickers",
+            "nameZh": "牛肉锅贴",
+            "image": "/assets/combos/beef-potstickers.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2357",
+            "sourceItemId": 2357,
+            "name": "Chicken Potstickers",
+            "nameZh": "鸡肉锅贴",
+            "image": "/assets/combos/chicken-potstickers.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2358",
+            "sourceItemId": 2358,
+            "name": "Shrimp Potstickers",
+            "nameZh": "鲜虾锅贴",
+            "image": "/assets/combos/shrimp-potstickers.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2376",
+            "sourceItemId": 2376,
+            "name": "Soup Dumpling",
+            "nameZh": "灌汤包",
+            "image": "/assets/combos/soup-dumplings.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2083",
+            "sourceItemId": 2083,
+            "name": "Braised Pork Noodles (Fried Sauce Noodles)",
+            "nameZh": "杂酱面",
+            "image": "/assets/combos/zha-jiang.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2375",
+            "sourceItemId": 2375,
+            "name": "Rainbow Dumpling",
+            "nameZh": "五彩水饺",
+            "image": "/assets/combos/rainbow.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-3073",
+            "sourceItemId": 3073,
+            "name": "Pan-Fried Pork Dumpling",
+            "nameZh": "猪肉锅贴",
+            "image": "/assets/combos/pork-potstickers.webp",
+            "displayLanguage": "en"
+          }
+        ]
+      },
+      {
+        "label": "Choose Soup or Drink",
+        "sourceSectionId": 86,
+        "options": [
+          {
+            "id": "combo-2359",
+            "sourceItemId": 2359,
+            "name": "Wonton Soup",
+            "nameZh": "肉燕",
+            "image": "/assets/combos/wonton.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2360",
+            "sourceItemId": 2360,
+            "name": "Hot & Sour Soup",
+            "nameZh": "酸辣汤",
+            "image": "/assets/combos/hot-and-sour.png",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2361",
+            "sourceItemId": 2361,
+            "name": "Pork Bone Soup",
+            "nameZh": "龙骨汤",
+            "image": "/assets/combos/bone-soup.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2362",
+            "sourceItemId": 2362,
+            "name": "Peanut Sauce Noodles",
+            "nameZh": "飘香拌面",
+            "image": "/assets/combos/peanut-noodles.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2366",
+            "sourceItemId": 2366,
+            "name": "Brown Sugar Tea Latte",
+            "nameZh": "焦糖奶茶",
+            "image": "/assets/combos/brown-sugar.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2367",
+            "sourceItemId": 2367,
+            "name": "Strawberry Tea Latte",
+            "nameZh": "草莓奶茶",
+            "image": "/assets/combos/strawberry.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2368",
+            "sourceItemId": 2368,
+            "name": "Mango Tea Latte",
+            "nameZh": "芒果奶茶",
+            "image": "/assets/combos/mango.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2369",
+            "sourceItemId": 2369,
+            "name": "Matcha Latte",
+            "nameZh": "抹茶奶茶",
+            "image": "/assets/combos/matcha.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2370",
+            "sourceItemId": 2370,
+            "name": "Thai Tea Latte",
+            "nameZh": "泰式奶茶",
+            "image": "/assets/combos/thai-tea.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2371",
+            "sourceItemId": 2371,
+            "name": "Passionfruit Jasmine Tea",
+            "nameZh": "百香果茉莉花茶",
+            "image": "/assets/combos/passionfruit.webp",
+            "displayLanguage": "en"
+          },
+          {
+            "id": "combo-2372",
+            "sourceItemId": 2372,
+            "name": "Lemon Green Tea",
+            "nameZh": "柠檬绿茶",
+            "image": "/assets/combos/lemon.webp",
+            "displayLanguage": "en"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -4,7 +4,7 @@ import path from 'node:path';
 const site=JSON.parse(await fs.readFile('data/site.json','utf8'));
 const menu=JSON.parse(await fs.readFile('data/menu.json','utf8'));
 const marquee=JSON.parse(await fs.readFile('data/marquee.json','utf8'));
-assert.equal(marquee.length,7);
+assert.equal(marquee.length,6);
 const menuIds=new Set(menu.categories.flatMap(c=>c.items.map(i=>i.id)));
 for(const item of marquee){assert(menuIds.has(item.menuItemId));assert((await fs.stat(path.join('public',item.src))).size>1000);}
 const routes=['/','/menu/','/contact-us/'];
@@ -31,16 +31,16 @@ for(const [route,html] of pages){
 const renderedMenu=pages.get('/menu/');
 const home=pages.get('/');
 // Combo membership, labels and assets follow the user's menu data.
-const comboCategories=['noodle-combo','appetizer-combo'].map(slug=>menu.categories.find(c=>c.slug===slug));
-assert.deepEqual(comboCategories.flatMap(c=>c.choiceGroups.map(g=>g.options.length)),[8,3,11,10]);
+const comboCategories=JSON.parse(await fs.readFile('data/home-combos.json','utf8'));
+assert.deepEqual(comboCategories.flatMap(c=>c.choiceGroups.map(g=>g.options.length)),[8,3,12,11]);
 assert.equal((home.match(/class="combo-wheel"/g)||[]).length,4);
 const comboOptions=comboCategories.flatMap(c=>c.choiceGroups.flatMap(g=>g.options));
-assert.equal(new Set(comboOptions.map(o=>o.id)).size,32);
+assert.equal(new Set(comboOptions.map(o=>o.id)).size,34);
 for(const option of comboOptions){
-  assert(home.includes(option.displayLanguage==='zh'?option.nameZh:option.name));
+  assert(decode(home).includes(option.displayLanguage==='zh'?option.nameZh:option.name));
   assert((await fs.stat(path.join('dist',option.image))).size>1000);
 }
-assert(comboOptions.filter(o=>o.menuItemId.startsWith('drinks-')).every(o=>o.displayLanguage==='en'));
+assert(comboOptions.filter(o=>o.sourceItemId>=2366 && o.sourceItemId<=2372).every(o=>o.displayLanguage==='en'));
 const redirect=await fs.readFile('dist/gallery/index.html','utf8');
 assert(redirect.includes('url=/#gallery')&&!redirect.includes('<video'),'Legacy Gallery must redirect, not render a separate gallery');
 assert(home.includes('id="gallery"'),'Gallery belongs on the homepage');
@@ -59,21 +59,21 @@ assert(home.includes('id="hero-video"')&&home.includes('playsinline')&&home.incl
 assert(home.includes('/assets/hero-food-mobile.mp4')&&home.includes('/assets/hero-poster-mobile.jpg'));
 for(const file of ['hero-food.mp4','hero-food-mobile.mp4','hero-poster.jpg','hero-poster-mobile.jpg'])assert((await fs.stat(`dist/assets/${file}`)).size>1000);
 assert(!/<video[^>]*\ssrc=/.test(home),'Video source is assigned only when motion is allowed or explicitly played');
-assert.equal(menu.categories.length,11);
-assert.equal((renderedMenu.match(/class="menu-item"/g)||[]).length,58);
+assert.equal(menu.categories.length,10);
+assert.equal((renderedMenu.match(/class="menu-item"/g)||[]).length,68);
 assert(!renderedMenu.includes('$24.90')&&!renderedMenu.includes('$18.20'),'Former prices must not be published');
 const variants=menu.categories.flatMap(c=>c.items.flatMap(i=>i.variants));
-assert.equal(variants.length,63);
+assert.equal(variants.length,78);
 for(const category of menu.categories)for(const item of category.items){
-  for(const variant of item.variants){assert(Number.isFinite(variant.price));assert(variant.price>0);assert(variant.sourceRows.length>0);}
+  for(const variant of item.variants){assert(Number.isFinite(variant.price));assert(variant.price>0);assert(Number.isInteger(item.sourceItemId));}
 }
-assert.equal(menu.categories.find(c=>c.slug==='noodle-combo').items[0].variants[0].price,19.95);
-assert.equal(menu.categories.find(c=>c.slug==='appetizer-combo').items[0].variants[0].price,14.95);
+assert.equal(comboCategories[0].items[0].variants[0].price,19.95);
+assert.equal(comboCategories[1].items[0].variants[0].price,14.95);
 const expectedHours=[
-  ['Monday','22:30','10:30 PM'],['Tuesday','22:30','10:30 PM'],
-  ['Wednesday','22:30','10:30 PM'],['Thursday','22:30','10:30 PM'],
-  ['Friday','23:30','11:30 PM'],['Saturday','23:30','11:30 PM'],
-  ['Sunday','22:00','10:00 PM']
+  ['Monday','22:00','10:00 PM'],['Tuesday','22:00','10:00 PM'],
+  ['Wednesday','22:00','10:00 PM'],['Thursday','22:00','10:00 PM'],
+  ['Friday','23:00','11:00 PM'],['Saturday','23:00','11:00 PM'],
+  ['Sunday','21:30','9:30 PM']
 ];
 assert.deepEqual(site.hours,expectedHours.map(([day,close])=>({day,open:'11:00',close})));
 for(const route of ['/']){
@@ -88,7 +88,7 @@ for(const html of pages.values()){
   assert.equal(schema.address.postalCode,'10013');
   assert.deepEqual(schema.openingHoursSpecification.map(({dayOfWeek,opens,closes})=>[dayOfWeek,opens,closes]),expectedHours.map(([day,close])=>[day,'11:00',close]));
 }
-console.log('PASS: 3 pages, Gallery redirect, 5 homepage videos + 4 photos, all internal anchors, consistent ordering/telephone links, 11 categories, 58 items, 63 current prices, and opening hours.');
+console.log('PASS: 3 pages, Gallery redirect, 5 homepage videos + 4 photos, all internal anchors, consistent ordering/telephone links, 10 categories, 68 items, 78 current prices, and opening hours.');
 
 // Search metadata and media budgets must survive future builds.
 const descriptions=new Set();
@@ -122,3 +122,25 @@ assert(contactPage.includes('action="https://formsubmit.co/jaye.mao@fynosolution
 assert(!contactPage.includes('<fieldset disabled>')&&!contactPage.includes('onsubmit="event.preventDefault()"'),'Contact form must accept submissions');
 for(const field of ['email','name','message','_honey','_subject'])assert(contactPage.includes(`name="${field}"`),`Contact form missing ${field}`);
 assert(!contactPage.includes('Category to be confirmed')&&!contactPage.includes('Local preview'),'Contact page must not include draft content');
+
+// Compare every displayed item and variant with the captured MealKeyway menu.
+const source=JSON.parse(await fs.readFile('data/mealkeyway-menu.json','utf8'));
+const liveCategories=source.menuCategories.filter(c=>c.saleItems.some(i=>!i.hiddenItem&&!i.disabled));
+assert.deepEqual(menu.categories.map(c=>c.sourceCategoryId),liveCategories.map(c=>c.id));
+for(const category of menu.categories){
+ const live=liveCategories.find(c=>c.id===category.sourceCategoryId).saleItems.filter(i=>!i.hiddenItem&&!i.disabled);
+ assert.deepEqual(category.items.map(i=>i.sourceItemId),live.map(i=>i.id));
+ for(const item of category.items){
+  const expected=live.find(i=>i.id===item.sourceItemId);
+  assert.equal(item.name,expected.name.en);
+  assert.deepEqual(item.variants.map(v=>[v.label,v.price]),expected.detailPrice?expected.detailPrice.prices.map(p=>[p.size.en,p.price]):[['',expected.price??expected.basePrice]]);
+ }
+}
+for(const combo of comboCategories){
+ const expected=source.menuCategories.flatMap(c=>c.saleItems).find(i=>i.id===combo.items[0].sourceItemId);
+ for(const group of combo.choiceGroups)assert.deepEqual(group.options.map(o=>o.sourceItemId),expected.comboSections.find(s=>s.id===group.sourceSectionId).comboSectionSaleItems.map(i=>i.saleItemId));
+}
+assert(!home.includes('/assets/picks/dessert.webp'));
+assert(!renderedMenu.includes('Mango Pomelo Sago'));
+assert(home.includes('Explore appetizers')&&home.includes('href="/menu/#side-order"'));
+console.log('PASS: MealKeyway category/item/price and combo membership parity; discontinued dessert removed.');

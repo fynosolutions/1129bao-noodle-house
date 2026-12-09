@@ -49,7 +49,7 @@ body.delivery-open{overflow:hidden}
 .dialog-close{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:50%;background:transparent;font-size:30px}
 .dialog-close:hover{background:#2c1a0e12}
 .delivery-platforms{display:grid;gap:12px;margin-top:30px}
-.delivery-platforms a{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--ink);border-radius:8px;padding:16px 20px;font-weight:700}
+.delivery-platforms a{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--ink);border-radius:8px;padding:16px 20px;font-weight:700}
 .delivery-platforms a:hover{background:var(--ink);color:var(--paper)}
 .page-transition{position:fixed;inset:0;z-index:1200;display:grid;place-items:center;background:var(--paper);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .24s ease,visibility 0s .24s}
 .page-transition .brand-logo{width:min(70vw,700px);max-width:none}
@@ -296,6 +296,7 @@ body.delivery-open{overflow:hidden}
 .menu-item-details>div{min-width:0}
 .menu-dish-photo{width:160px;height:120px;flex:0 0 160px;object-fit:contain;background:var(--paper);border-radius:4px}
 .menu-item{align-items:center}
+.menu-item:target{background:var(--apricot);box-shadow:inset 4px 0 var(--red);border-radius:12px;padding-inline:20px}
 @media(max-width:767px){.menu-dish-photo{width:104px;height:78px;flex-basis:104px}.menu-item-details{gap:14px}}
 /* Contact: concise contact strip, draft help topics, and an honest inactive form. */
 .contact-page-intro{padding-bottom:0}
@@ -340,7 +341,7 @@ body.delivery-open{overflow:hidden}
 .buns-menu .buns-main-photo img,.buns-menu .buns-cheese img{object-fit:contain}
 /* Show complete studio-lit photographs without flat-color letterbox bands. */
 .menu-spotlights .media{aspect-ratio:3/2}
-.menu-dish-photo{height:auto;aspect-ratio:3/2}
+.menu-dish-photo{height:auto;aspect-ratio:auto;background:transparent}
 .buns-menu .buns-main-photo{aspect-ratio:3/2;height:auto;max-height:none}
 .buns-menu .buns-cheese img{height:auto;aspect-ratio:3/2}
 @media(max-width:767px){.menu-dish-photo{height:auto}}
@@ -429,3 +430,20 @@ body.delivery-open{overflow:hidden}
 #gallery-skewers-sides .gallery-chapter-major{aspect-ratio:9/16}
 #gallery-skewers-sides .gallery-chapter-major video{object-fit:contain}
 @media(max-width:1000px){#gallery-skewers-sides .gallery-chapter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#gallery-skewers-sides .gallery-chapter-major{grid-column:1/-1;width:75%;max-width:360px;justify-self:center}}
+
+/* Feature badges share the hero calligraphy outlines. */
+.card-symbol svg{display:block;width:78%;height:78%;overflow:visible}
+
+/* Keep the interior film portrait and both room photographs uncropped. */
+#gallery-inside-bao .gallery-chapter-grid{grid-template-columns:minmax(0,3fr) minmax(0,4fr);align-items:stretch}
+#gallery-inside-bao .gallery-chapter-media{grid-column:2;grid-row:auto;aspect-ratio:3/2}
+#gallery-inside-bao .gallery-chapter-major{grid-column:1;grid-row:1/span 2;aspect-ratio:auto}
+#gallery-inside-bao .gallery-chapter-media img,#gallery-inside-bao .gallery-chapter-media video{object-fit:contain}
+@media(max-width:600px){#gallery-inside-bao .gallery-chapter-grid{grid-template-columns:1fr}#gallery-inside-bao .gallery-chapter-media{grid-column:1;grid-row:auto}#gallery-inside-bao .gallery-chapter-major{aspect-ratio:9/16;width:100%;max-width:360px;justify-self:center}}
+
+/* Menu cutouts sit on one solid background; shadows follow the subject alpha. */
+.menu-dish-frame{display:flex;align-items:center;justify-content:center;width:160px;aspect-ratio:3/2;flex:0 0 160px;padding:12px 14px 16px;box-sizing:border-box;border-radius:4px;overflow:hidden;background:#FF963D}
+.menu-dish-frame .menu-dish-photo{display:block;width:100%;height:100%;min-width:0;flex:initial;aspect-ratio:auto;object-fit:contain;background:transparent;border-radius:0;filter:drop-shadow(3px 5px 3px rgba(64,30,8,.38))}
+.menu-spotlights .menu-cutout-media{background:#FF963D;box-sizing:border-box;padding:22px 24px 30px}
+.menu-spotlights .menu-cutout-media img{object-fit:contain;background:transparent;filter:drop-shadow(5px 9px 6px rgba(64,30,8,.38))}
+@media(max-width:767px){.menu-dish-frame{width:104px;flex-basis:104px;padding:8px 9px 11px}.menu-dish-frame .menu-dish-photo{width:100%;height:100%;flex:initial}.menu-spotlights .menu-cutout-media{padding:12px 14px 20px}}

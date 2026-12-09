@@ -20,18 +20,18 @@
     "height": 900,
     "source": "Chicken Skewers(3).png"
   },
-  "dessert": {
-    "src": "/assets/picks/dessert.webp",
-    "alt": "Mango dessert with colorful toppings in a clear bowl",
-    "width": 1200,
-    "height": 900,
-    "source": "Mango Pomelo Sago w.Taro Balls.jpg"
-  },
   "drinks": {
     "src": "/assets/picks/drinks.webp",
     "alt": "Pink iced pearl drink with a black lid and red stopper",
     "width": 1200,
     "height": 900,
     "source": "_25A0274.JPG"
+  },
+  "appetizers": {
+    "src": "/assets/menu-lit/2111.webp",
+    "alt": "Vegetable spring rolls with dipping sauce",
+    "width": 1200,
+    "height": 800,
+    "sourceItemId": 2111
   }
 }
