@@ -48,11 +48,12 @@ assert.equal((galleryHtml.match(/id="gallery-video-/g)||[]).length,5);
 assert.equal((galleryHtml.match(/class="gallery-tile gallery-photo(?: gallery-featured)?"/g)||[]).length,4);
 for(const html of pages.values())assert(html.includes('href="/gallery/"')&&!html.includes('href="/#gallery"'));
 
-assert.equal((home.match(/class="feature-card card-/g)||[]).length,3);
+assert(!home.includes('class="feature-section"'),'Good things section moved to Gallery');
+assert.equal((galleryHtml.match(/class="feature-card card-/g)||[]).length,3);
 assert(!home.includes('Our kitchen'));
 for(const key of ['bao','dumplings','noodles']){
   const assetKey=key==='dumplings'?'dumplings-20261202':key==='noodles'?'noodles-20261205':key;
-  assert(home.includes(`data-src="/assets/features/${assetKey}.mp4"`));
+  assert(galleryHtml.includes(`data-src="/assets/features/${assetKey}.mp4"`));
   for(const extension of ['mp4','jpg'])assert((await fs.stat(`dist/assets/features/${assetKey}.${extension}`)).size>1000);
 }
 assert(home.includes('id="hero-video"')&&home.includes('playsinline')&&home.includes('muted loop'));
