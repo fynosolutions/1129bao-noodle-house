@@ -13,6 +13,31 @@
     const subject=document.getElementById('contact-subject');
     if(subject&&!subject.value)subject.value='Catering & events';
   }
+  // 2026-12-10: contact form → Fyno contact hub (emails jaye.mao). Same-site proxy first, hub direct second, email button last.
+  const contactForm=document.getElementById('contact-form');
+  if(contactForm&&window.fetch&&window.FormData){
+    const status=document.getElementById('contact-form-status');
+    const send=contactForm.querySelector('.contact-send');
+    const say=(html,state)=>{status.innerHTML=html;status.dataset.state=state||'';};
+    const post=async url=>{const r=await fetch(url,{method:'POST',body:new FormData(contactForm),headers:{Accept:'application/json'}});const d=await r.json();if(!r.ok||!d.success)throw new Error(d.error||r.status);};
+    contactForm.addEventListener('submit',async event=>{
+      if(!contactForm.checkValidity())return;
+      event.preventDefault();
+      const subject=contactForm.querySelector('[name="_subject"]');
+      let userSubject=subject.value;
+      subject.value='Bao Noodle House website'+(userSubject?' — '+userSubject:'');
+      send.disabled=true;say('Sending…','sending');
+      try{
+        try{await post('/api/contact/');}catch{await post('https://feast-contact.fynosolutions.xyz/submit/baonoodle');}
+        contactForm.reset();userSubject='';say('Thank you! Your message is on its way. We’ll reply by email.','sent');
+      }catch{
+        const f=new FormData(contactForm);
+        const body=[...f].filter(([k])=>!k.startsWith('_')).map(([k,v])=>`${k}: ${v}`).join('\n');
+        const mail=`mailto:jaye.mao@fynosolutions.com?subject=${encodeURIComponent(subject.value)}&body=${encodeURIComponent(body)}`;
+        say(`Sorry, we couldn’t send that. <a href="${mail}">Send it by email</a> or call <a href="tel:+16468562496">646-856-2496</a>.`,'error');
+      }finally{subject.value=userSubject;send.disabled=false;}
+    });
+  }
   const contactArt=document.querySelector('.contact-art');
   if(contactArt){
     const toggle=contactArt.querySelector('.contact-animation-toggle');
