@@ -18,7 +18,7 @@
   {
     "key": "taste-of-bao",
     "source": "全呈现.mov",
-    "title": "A Taste of Bao",
+    "title": "A Taste of Bao Noodle House",
     "caption": "From the steamer to our home on Bowery.",
     "trimEnd": 15.6,
     "posterTime": 2
@@ -31,13 +31,6 @@
     "posterTime": 3
   },
   {
-    "key": "at-our-table",
-    "source": "004-环境-0603.mp4",
-    "title": "At Our Table",
-    "caption": "Food, company, and a little time at Bao.",
-    "posterTime": 2
-  },
-  {
     "key": "dumplings",
     "source": "锅贴.mov",
     "title": "Dumplings in the Making",
@@ -46,11 +39,18 @@
     "posterTime": 4
   },
   {
+    "key": "at-our-table",
+    "source": "004-环境-0603.mp4",
+    "title": "At Our Table",
+    "caption": "Food, company, and a little time at Bao Noodle House.",
+    "posterTime": 2
+  },
+  {
     "key": "a-table-to-share",
     "source": "downloads/instagram/DW8C_W1scXD.mp4",
     "sourceUrl": "https://www.instagram.com/reel/DW8C_W1scXD/",
     "title": "A Table to Share",
-    "caption": "Noodle soup, rainbow dumplings, fried rice, and tea at Bao.",
+    "caption": "Noodle soup, rainbow dumplings, fried rice, and tea at Bao Noodle House.",
     "posterTime": 20,
     "silent": true
   },
@@ -66,7 +66,7 @@
   {
     "key": "bao-fresh-moments",
     "source": "instagram_Dd4Fp6RAm85.mp4",
-    "title": "Fresh Moments at Bao",
+    "title": "Fresh Moments at Bao Noodle House",
     "caption": "Bao buns and noodles at Bao Noodle House.",
     "posterTime": 4,
     "silent": true

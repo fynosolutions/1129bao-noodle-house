@@ -7,7 +7,7 @@ const marquee=JSON.parse(await fs.readFile('data/marquee.json','utf8'));
 assert.equal(marquee.length,6);
 const menuIds=new Set(menu.categories.flatMap(c=>c.items.map(i=>i.id)));
 for(const item of marquee){assert(menuIds.has(item.menuItemId));assert((await fs.stat(path.join('public',item.src))).size>1000);}
-const routes=['/','/menu/','/contact-us/'];
+const routes=['/','/menu/','/gallery/','/contact-us/'];
 const pages=new Map();
 for(const route of routes)pages.set(route,await fs.readFile(path.join('dist',route,'index.html'),'utf8'));
 const decode=s=>s.replaceAll('&amp;','&').replaceAll('&quot;','"');
@@ -41,12 +41,12 @@ for(const option of comboOptions){
   assert((await fs.stat(path.join('dist',option.image))).size>1000);
 }
 assert(comboOptions.filter(o=>o.sourceItemId>=2366 && o.sourceItemId<=2372).every(o=>o.displayLanguage==='en'));
-const redirect=await fs.readFile('dist/gallery/index.html','utf8');
-assert(redirect.includes('url=/#gallery')&&!redirect.includes('<video'),'Legacy Gallery must redirect, not render a separate gallery');
-assert(home.includes('id="gallery"'),'Gallery belongs on the homepage');
-assert.equal((home.match(/id="gallery-video-/g)||[]).length,5);
-assert.equal((home.match(/class="gallery-tile gallery-photo(?: gallery-featured)?"/g)||[]).length,4);
-for(const html of pages.values())assert(html.includes('href="/#gallery"')&&!html.includes('href="/gallery/"'));
+const galleryHtml=pages.get('/gallery/');
+assert(!home.includes('id="gallery"'),'Gallery has its own page');
+assert(galleryHtml.includes('id="gallery"'));
+assert.equal((galleryHtml.match(/id="gallery-video-/g)||[]).length,5);
+assert.equal((galleryHtml.match(/class="gallery-tile gallery-photo(?: gallery-featured)?"/g)||[]).length,4);
+for(const html of pages.values())assert(html.includes('href="/gallery/"')&&!html.includes('href="/#gallery"'));
 
 assert.equal((home.match(/class="feature-card card-/g)||[]).length,3);
 assert(!home.includes('Our kitchen'));
@@ -88,7 +88,7 @@ for(const html of pages.values()){
   assert.equal(schema.address.postalCode,'10013');
   assert.deepEqual(schema.openingHoursSpecification.map(({dayOfWeek,opens,closes})=>[dayOfWeek,opens,closes]),expectedHours.map(([day,close])=>[day,'11:00',close]));
 }
-console.log('PASS: 3 pages, Gallery redirect, 5 homepage videos + 4 photos, all internal anchors, consistent ordering/telephone links, 10 categories, 68 items, 78 current prices, and opening hours.');
+console.log('PASS: 4 pages, Gallery page with 5 videos + 4 photos, all internal anchors, consistent ordering/telephone links, 10 categories, 68 items, 78 current prices, and opening hours.');
 
 // Search metadata and media budgets must survive future builds.
 const descriptions=new Set();
@@ -100,7 +100,7 @@ for(const [route,html] of pages){
  assert(!/DoorDash|Uber Eats|Guest review excerpt/.test(footer));
  assert(!html.includes('Guest review excerpt from our original website'));
 }
-assert.equal(descriptions.size,3);
+assert.equal(descriptions.size,routes.length);
 assert((await fs.readFile('dist/robots.txt','utf8')).includes(`${site.url}/sitemap.xml`));
 const sitemap=await fs.readFile('dist/sitemap.xml','utf8');
 for(const route of routes)assert(sitemap.includes(`<loc>${site.url}${route}</loc>`));
