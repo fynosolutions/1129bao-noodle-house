@@ -141,7 +141,7 @@
       return;
     }
     // Gallery is a homepage anchor, never a branded page transition.
-    if(samePage||url.hash==='#gallery'||!['/','/menu/','/contact-us/'].includes(url.pathname)||reduce.matches)return;
+    if(samePage||url.hash==='#gallery'||!['/','/menu/','/gallery/','/contact-us/'].includes(url.pathname)||reduce.matches)return;
     e.preventDefault();if(routePending)return;routePending=true;
     try{sessionStorage.setItem('bao-route-transition','1');}catch{}
     root.classList.add('route-leaving');
@@ -361,19 +361,7 @@
       }
       return ()=>cleanups.forEach(cleanup=>cleanup());
     });
-    mm.add('(min-width:1000px) and (min-height:700px) and (prefers-reduced-motion: no-preference)',()=>{
-      const cleanups=[];
-      const viewport=document.querySelector('.picks-viewport'),track=document.querySelector('.picks-track');
-      if(track){
-        viewport.style.overflowX='clip';
-        const travel=()=>Math.max(0,track.scrollWidth-viewport.clientWidth+parseFloat(getComputedStyle(viewport).paddingLeft)+parseFloat(getComputedStyle(viewport).paddingRight));
-        const timeline=gsap.timeline({scrollTrigger:{trigger:'.picks-section',pin:'.picks-inner',start:'top top',end:()=>`+=${travel()+innerHeight*.65}`,scrub:.65,anticipatePin:1,invalidateOnRefresh:true}});
-        timeline.to({hold:0},{hold:1,duration:.15}).to(track,{x:()=>-travel(),duration:1,ease:'none'}).to({hold:0},{hold:1,duration:.15});
-        gsap.from('.pick-card',{y:65,opacity:0,filter:'blur(4px)',duration:1,stagger:.07,ease:'power3.out',clearProps:'opacity,filter',scrollTrigger:{trigger:'.picks-section',start:'top 85%',once:true}});
-        const onFocus=e=>{const card=e.target.closest('.pick-card');if(!card)return;const ratio=[...track.children].indexOf(card)/(track.children.length-1),progress=(.15+ratio)/1.3;goTo(timeline.scrollTrigger.start+(timeline.scrollTrigger.end-timeline.scrollTrigger.start)*progress,true);timeline.progress(progress);};
-      }
-      return ()=>cleanups.forEach(cleanup=>cleanup());
-    });
+    // 2026-12-10: picks row no longer pinned/scroll-jacked on desktop (felt stuck); cards sit in one row via CSS.
     const refresh=()=>{ScrollTrigger.refresh();smooth?.resize();};
     document.fonts.ready.then(()=>{refresh();followInitialHash();});addEventListener('load',()=>{refresh();followInitialHash();},{once:true});
   }else document.fonts.ready.then(followInitialHash);

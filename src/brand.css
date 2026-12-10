@@ -473,3 +473,65 @@ dd{font-variant-numeric:tabular-nums}
 .menu-dish-empty{color:#fff9;font-size:40px;font-weight:700;line-height:1}
 @media(max-width:767px){.menu-dish-empty{font-size:30px}}
 @media(min-width:1001px){#gallery-skewers-sides .gallery-chapter-grid{align-items:stretch}#gallery-skewers-sides .gallery-chapter-media:not(.gallery-chapter-major){aspect-ratio:auto}}
+/* 2026-12-10 round 2: picks row static on desktop */
+@media(min-width:1000px){
+ .picks-viewport{overflow:visible;padding-top:10px;padding-bottom:20px}
+ .picks-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,1.8vw,28px);width:auto}
+ .pick-card{width:auto}
+ .pick-card .media{height:auto;aspect-ratio:4/3}
+ .pick-card>div:not(.media){padding:20px}
+ .pick-card h3{font-size:clamp(1.2rem,1.6vw,1.55rem)}
+ .picks-inner{min-height:0}
+}
+/* combos: two choices side by side */
+.combo-grid{grid-template-columns:1fr}
+.combo-turntables{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:0 12px}
+.combo-turntables .combo-join{flex-direction:column;margin:0;font-size:1.6rem}
+.combo-turntables .combo-join:before,.combo-turntables .combo-join:after{width:1px;height:70px}
+.wheel-product:focus-visible{outline:none}
+.wheel-product:focus-visible img{filter:drop-shadow(0 9px 5px #3a251e25) drop-shadow(0 0 2px var(--red))}
+@media(max-width:767px){
+ .combo-turntables{gap:0 4px}
+ .combo-turntables .combo-join{font-size:1.1rem}
+ .combo-turntables .combo-join:before,.combo-turntables .combo-join:after{height:36px}
+ .combo-wheel h4{font-size:.625rem;letter-spacing:.08em}
+ .wheel-stage{height:150px}.wheel-product{height:120px;left:18%;width:64%}
+ .wheel-controls{grid-template-columns:30px minmax(0,1fr) 30px;margin:0;gap:4px}
+ .wheel-step{width:30px;height:30px;font-size:1.3rem}
+ .wheel-current-name{font-size:.75rem}
+}
+.combo-turntables{align-items:start}
+.combo-turntables .combo-join{align-self:center}
+@media(max-width:767px){
+ .combo-wheel h4{min-height:2.7em;display:flex;align-items:center;justify-content:center;line-height:1.35}
+ .wheel-controls{grid-template-columns:26px minmax(0,1fr) 26px}
+ .wheel-step{width:26px;height:26px;font-size:1.1rem}
+ .wheel-caption{min-height:74px;justify-content:flex-start}
+ .wheel-current-name{font-size:.6875rem;line-height:1.3}
+}
+/* 2026-12-10 gallery page: calm, even grid — no oversized tiles */
+.gallery-intro{padding-bottom:30px}
+.gallery-page{padding-top:10px}
+.gallery-page>*{max-width:1080px;margin-left:auto;margin-right:auto}
+.gallery-page .gallery-wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gallery-page .gallery-featured{grid-column:auto;grid-row:auto;aspect-ratio:4/5}
+.gallery-page .gallery-tile{border-radius:14px}
+.gallery-page .gallery-chapter-grid,
+.gallery-page #gallery-skewers-sides .gallery-chapter-grid,
+.gallery-page #gallery-inside-bao .gallery-chapter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.gallery-page .gallery-chapter-media,
+.gallery-page .gallery-chapter-major,
+.gallery-page #gallery-skewers-sides .gallery-chapter-media,
+.gallery-page #gallery-inside-bao .gallery-chapter-media{grid-column:auto!important;grid-row:auto!important;aspect-ratio:4/5!important;width:auto;max-width:none;justify-self:stretch;border-radius:14px}
+.gallery-page .gallery-chapter-media img,.gallery-page .gallery-chapter-media video,
+.gallery-page #gallery-skewers-sides .gallery-chapter-major video,
+.gallery-page #gallery-inside-bao .gallery-chapter-media img,.gallery-page #gallery-inside-bao .gallery-chapter-media video{object-fit:cover}
+@media(max-width:800px){.gallery-page .gallery-wall{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-page .gallery-wall>:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/10}}
+@media(max-width:600px){
+ .gallery-page .gallery-chapter-grid,.gallery-page #gallery-skewers-sides .gallery-chapter-grid,.gallery-page #gallery-inside-bao .gallery-chapter-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .gallery-page .gallery-chapter-media:first-child{grid-column:1/-1!important;aspect-ratio:16/11!important}
+}
+.menu-zh{display:block;margin-top:3px;font-size:.875em;font-weight:500;color:#8a6a55;letter-spacing:.02em}
+@media(max-width:767px){.wheel-controls{grid-template-columns:32px minmax(0,1fr) 32px;gap:2px}.wheel-step{width:32px;height:32px}.combo-wheel h4{font-size:.6875rem;letter-spacing:.06em}.wheel-current-name{font-size:.6875rem}}
+.gallery-intro>*{max-width:1080px;margin-left:auto;margin-right:auto}
+.gallery-page>h2+nav,.gallery-page .gallery-category-nav{max-width:1080px}
