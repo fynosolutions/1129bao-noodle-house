@@ -1,5 +1,51 @@
 [
   {
+    "key": "bowls-and-bites",
+    "source": "downloads/instagram/DVrKAl-DuhP.mp4",
+    "sourceUrl": "https://www.instagram.com/reel/DVrKAl-DuhP/",
+    "title": "Bowls & Bites",
+    "caption": "Noodle bowls, crisp dumplings, and steamed buns around the table.",
+    "posterTime": 6,
+    "silent": true
+  },
+  {
+    "key": "zha-jiang-noodles",
+    "source": "炸酱面.mp4",
+    "title": "Zha Jiang Noodles",
+    "caption": "Noodles, sauce, and the finishing touches.",
+    "posterTime": 6
+  },
+  {
+    "key": "taste-of-bao",
+    "source": "全呈现.mov",
+    "title": "A Taste of Bao",
+    "caption": "From the steamer to our home on Bowery.",
+    "trimEnd": 15.6,
+    "posterTime": 2
+  },
+  {
+    "key": "fresh-from-pan",
+    "source": "混剪5.16-2.mp4",
+    "title": "Fresh from the Pan",
+    "caption": "A few delicious moments at the stove.",
+    "posterTime": 3
+  },
+  {
+    "key": "at-our-table",
+    "source": "004-环境-0603.mp4",
+    "title": "At Our Table",
+    "caption": "Food, company, and a little time at Bao.",
+    "posterTime": 2
+  },
+  {
+    "key": "dumplings",
+    "source": "锅贴.mov",
+    "title": "Dumplings in the Making",
+    "caption": "A colorful look inside our kitchen.",
+    "trimEnd": 15,
+    "posterTime": 4
+  },
+  {
     "key": "a-table-to-share",
     "source": "downloads/instagram/DW8C_W1scXD.mp4",
     "sourceUrl": "https://www.instagram.com/reel/DW8C_W1scXD/",
@@ -26,15 +72,6 @@
     "silent": true
   },
   {
-    "key": "bowls-and-bites",
-    "source": "downloads/instagram/DVrKAl-DuhP.mp4",
-    "sourceUrl": "https://www.instagram.com/reel/DVrKAl-DuhP/",
-    "title": "Bowls & Bites",
-    "caption": "Noodle bowls, crisp dumplings, and steamed buns around the table.",
-    "posterTime": 6,
-    "silent": true
-  },
-  {
     "key": "handmade-bao",
     "source": "混剪5.16-1.mp4",
     "title": "Handmade Bao",
@@ -42,47 +79,10 @@
     "posterTime": 2
   },
   {
-    "key": "taste-of-bao",
-    "source": "全呈现.mov",
-    "title": "A Taste of Bao",
-    "caption": "From the steamer to our home on Bowery.",
-    "trimEnd": 15.6,
-    "posterTime": 2
-  },
-  {
     "key": "chicken-bao",
     "source": "鸡肉包.mp4",
     "title": "Chicken Bao",
     "caption": "From the kitchen to the first bite.",
-    "posterTime": 2
-  },
-  {
-    "key": "zha-jiang-noodles",
-    "source": "炸酱面.mp4",
-    "title": "Zha Jiang Noodles",
-    "caption": "Noodles, sauce, and the finishing touches.",
-    "posterTime": 6
-  },
-  {
-    "key": "dumplings",
-    "source": "锅贴.mov",
-    "title": "Dumplings in the Making",
-    "caption": "A colorful look inside our kitchen.",
-    "trimEnd": 15,
-    "posterTime": 4
-  },
-  {
-    "key": "fresh-from-pan",
-    "source": "混剪5.16-2.mp4",
-    "title": "Fresh from the Pan",
-    "caption": "A few delicious moments at the stove.",
-    "posterTime": 3
-  },
-  {
-    "key": "at-our-table",
-    "source": "004-环境-0603.mp4",
-    "title": "At Our Table",
-    "caption": "Food, company, and a little time at Bao.",
     "posterTime": 2
   }
 ]

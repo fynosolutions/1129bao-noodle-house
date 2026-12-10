@@ -9,6 +9,10 @@
       document.getElementById('contact-email')?.focus({preventScroll:true});
     });
   });
+  if(new URLSearchParams(location.search).get('subject')==='catering'){
+    const subject=document.getElementById('contact-subject');
+    if(subject&&!subject.value)subject.value='Catering & events';
+  }
   const contactArt=document.querySelector('.contact-art');
   if(contactArt){
     const toggle=contactArt.querySelector('.contact-animation-toggle');

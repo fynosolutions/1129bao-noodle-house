@@ -447,3 +447,29 @@ body.delivery-open{overflow:hidden}
 .menu-spotlights .menu-cutout-media{background:#FF963D;box-sizing:border-box;padding:22px 24px 30px}
 .menu-spotlights .menu-cutout-media img{object-fit:contain;background:transparent;filter:drop-shadow(5px 9px 6px rgba(64,30,8,.38))}
 @media(max-width:767px){.menu-dish-frame{width:104px;flex-basis:104px;padding:8px 9px 11px}.menu-dish-frame .menu-dish-photo{width:100%;height:100%;flex:initial}.menu-spotlights .menu-cutout-media{padding:12px 14px 20px}}
+/* 2026-12-10 polish: catering CTA, bigger menu photos, mobile hero characters */
+.catering-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.catering-call{font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.catering-call:hover{color:var(--red)}
+.menu-dish-frame{aspect-ratio:4/3;padding:6px 8px 8px}
+@media(max-width:767px){
+ .menu-dish-frame{width:112px;flex-basis:112px;padding:4px 5px 6px}
+ .hero-side{flex-direction:row;align-items:flex-start;gap:14px;top:calc(var(--header-height) + 22px);left:50%;right:auto;width:auto;transform:translateX(-50%)}
+ .hero-word svg{width:30px;height:30px}
+ .hero-dot{display:none}
+}
+.ico{display:inline-block;vertical-align:-.12em;flex:none}
+@media(max-width:767px){.hero-word small{font-size:10px;letter-spacing:.04em}}
+@media(max-width:767px){.hero-content{padding-top:56px}.hero-side{top:calc(var(--header-height) + 14px)}}
+@media(max-width:767px) and (max-height:720px){.hero-scroll{display:none}}
+/* 2026-12-10 review fixes */
+.menu-choice{font-weight:600;color:var(--ink)}
+.menu-note a[href^="tel:"],.catering-call{white-space:nowrap}
+.contact-hero-description,.catering-description,.intro-bottom p{text-wrap:pretty}
+dd{font-variant-numeric:tabular-nums}
+#gallery-inside-bao .gallery-chapter-media img,#gallery-inside-bao .gallery-chapter-media video{object-fit:cover}
+@media(min-width:1000px) and (pointer:fine) and (prefers-reduced-motion:reduce){.feature-video-wrap>.inline-video-toggle{left:auto;right:16px}}
+@media(max-width:767px){.hero-content .order-actions{display:none}}
+.menu-dish-empty{color:#fff9;font-size:40px;font-weight:700;line-height:1}
+@media(max-width:767px){.menu-dish-empty{font-size:30px}}
+@media(min-width:1001px){#gallery-skewers-sides .gallery-chapter-grid{align-items:stretch}#gallery-skewers-sides .gallery-chapter-media:not(.gallery-chapter-major){aspect-ratio:auto}}
