@@ -1,535 +1,176 @@
 {
   "currency": "USD",
   "source": {
-    "file": "D:\\Users\\WZ\\Downloads\\0616 包之面最新菜单 副本.xlsx",
-    "sheet": "包之面菜单",
-    "range": "A1:E86"
+    "url": "https://order.mealkeyway.com/customer/release/index?mid=5234425971433854753242394c724e7044364f416e673d3d#/main",
+    "observedDate": "2026-12-09",
+    "snapshot": "data/mealkeyway-menu.json"
   },
   "categories": [
     {
       "slug": "signature-dishes",
       "title": "Signature Dishes",
       "titleZh": "特色推荐",
+      "sourceCategoryId": 351,
       "notes": [],
-      "sourceRows": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
       "items": [
         {
-          "id": "signature-dishes-pan-fried-buns-pork-or-chicken",
-          "name": "Pan-Fried Buns (Pork or Chicken)",
-          "nameZh": "水煎包（猪肉/鸡肉）",
+          "id": "mealkeyway-2079",
+          "sourceItemId": 2079,
+          "name": "Pork Pan-Fried Buns",
+          "nameZh": "水煎包(猪肉)",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
-              "label": "3 pcs",
+              "label": "3pcs",
               "price": 6.45,
-              "sourceRows": [
-                4
-              ]
+              "sourcePriceId": 114
             },
             {
-              "label": "6 pcs",
+              "label": "6pcs",
               "price": 9.95,
-              "sourceRows": [
-                5
-              ]
+              "sourcePriceId": 115
             }
-          ],
-          "sourceRows": [
-            4,
-            5
           ]
         },
         {
-          "id": "signature-dishes-pan-fried-cheese-buns-pork",
-          "name": "Pan-Fried Cheese Buns (Pork)",
-          "nameZh": "芝士水煎包（猪肉）",
-          "description": "",
+          "id": "mealkeyway-2081",
+          "sourceItemId": 2081,
+          "name": "Pan-Fried Cheese Buns(Veg.)",
+          "nameZh": "芝士素煎包",
+          "description": "Corn, carrot, onion & cheese",
+          "soldOut": false,
           "variants": [
             {
-              "label": "3 pcs",
-              "price": 6.45,
-              "sourceRows": [
-                6
-              ]
+              "label": "3pcs",
+              "price": 6.95,
+              "sourcePriceId": 118
             },
             {
-              "label": "6 pcs",
-              "price": 9.95,
-              "sourceRows": [
-                7
-              ]
-            }
-          ],
-          "sourceRows": [
-            6,
-            7
-          ]
-        },
-        {
-          "id": "signature-dishes-rainbow-dumplings-6",
-          "name": "RainBow Dumplings (6)",
-          "nameZh": "五彩水饺 (6)",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 9.75,
-              "sourceRows": [
-                8
-              ]
-            }
-          ],
-          "sourceRows": [
-            8
-          ]
-        },
-        {
-          "id": "signature-dishes-braised-pork-noodles-zha-jiang-mian",
-          "name": "Braised Pork Noodles (Zha Jiang Mian)",
-          "nameZh": "炸酱面",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                9
-              ]
-            }
-          ],
-          "sourceRows": [
-            9
-          ]
-        },
-        {
-          "id": "signature-dishes-soup-dumplings-6",
-          "name": "Soup Dumplings (6)",
-          "nameZh": "灌汤包 (6)",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
+              "label": "6pcs",
               "price": 10.95,
-              "sourceRows": [
-                10
-              ]
+              "sourcePriceId": 119
             }
-          ],
-          "sourceRows": [
-            10
           ]
         },
         {
-          "id": "signature-dishes-noodles-with-peanut-sauce",
-          "name": "Noodles with Peanut Sauce",
-          "nameZh": "飘香拌面",
-          "description": "Vegan",
+          "id": "mealkeyway-2082",
+          "sourceItemId": 2082,
+          "name": "Rainbow Dumpling(6)",
+          "nameZh": "五彩水饺(6)",
+          "description": "Two Beef (Purple), Two Chicken (Yellow), and Two Shrimp Dumplings (Pink).",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.75,
-              "sourceRows": [
-                11
-              ]
+              "price": 9.95
             }
-          ],
-          "sourceRows": [
-            11
           ]
         },
         {
-          "id": "signature-dishes-spiced-lamb-skewers-3",
-          "name": "Spiced Lamb Skewers (3)",
-          "nameZh": "羊肉串3串",
+          "id": "mealkeyway-2083",
+          "sourceItemId": 2083,
+          "name": "Braised Pork Noodles (Fried Sauce Noodles)",
+          "nameZh": "杂酱面",
+          "description": "Minced Pork, Minced Garlic, Peanuts (Optional! Tell staff if allergic), Flour Noodles, Fried Soy Sauce",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.95
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2084",
+          "sourceItemId": 2084,
+          "name": "Soup Dumpling(6)",
+          "nameZh": "灌汤包(6)",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 8.25,
-              "sourceRows": [
-                12
-              ]
+              "price": 10.95
             }
-          ],
-          "sourceRows": [
-            12
           ]
         },
         {
-          "id": "signature-dishes-summer-fruit-ice-bowl",
-          "name": "Summer Fruit Ice Bowl",
-          "nameZh": "长乐冰饭",
+          "id": "mealkeyway-2968",
+          "sourceItemId": 2968,
+          "name": "Dandan Noodle",
+          "nameZh": "担担面",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                13
-              ]
+              "price": 10.95
             }
-          ],
-          "sourceRows": [
-            13
+          ]
+        },
+        {
+          "id": "mealkeyway-2969",
+          "sourceItemId": 2969,
+          "name": "Spiced Lamb Skewers(3)",
+          "nameZh": "羊肉串(3)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 8.25
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2515",
+          "sourceItemId": 2515,
+          "name": "Yuan Yang Combo Bow",
+          "nameZh": "特色鸳鸯碗",
+          "description": "Braised Pork Noodles,Pork Slice Soup",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 15.95
+            }
           ]
         }
       ]
     },
     {
-      "slug": "noodle-combo",
-      "title": "Noodle Combo",
-      "titleZh": "随心配拉面套餐",
-      "notes": [
-        "Noodle + Fried Item",
-        "Braised Beef Noodle Soup / Pan-Fried Pork Chop Noodle Soup / Jumbo Shrimp Noodle Soup / Dan Dan Noodles / Chicken Cutlet Noodle Soup / Vegetable Noodle Soup / Spicy Beef Bone Noodle Soup / Yuan Yang Bowl",
-        "Crispy Pork / Fried Chicken / Chicken Wings (4)"
-      ],
-      "sourceRows": [
-        14,
-        15,
-        16,
-        17,
-        18,
-        19
-      ],
+      "slug": "combos",
+      "title": "New-Combo",
+      "titleZh": "New-套餐",
+      "sourceCategoryId": 377,
+      "notes": [],
       "items": [
         {
-          "id": "noodle-combo-noodle-combo",
+          "id": "mealkeyway-2342",
+          "sourceItemId": 2342,
           "name": "Noodle Combo",
-          "nameZh": "拉面套餐",
-          "description": "",
+          "nameZh": "随心配拉面套餐",
+          "description": "Flour noodles + fried item. Choose Noodles: Braised Beef Noodle Soup / Spicy Beef Noodle Soup / Pork Rib Noodle Soup / Jumbo Shrimp Noodle Soup / Yuan Yang Combo Bowl / Dan Dan Noodles / Chicken Cutlet Noodles Soup / Vegetable Noodle Soup. Choose Fried Item: Crispy Pork / Fried Chicken / Fried Wings",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 19.95,
-              "sourceRows": [
-                18
-              ]
-            }
-          ],
-          "sourceRows": [
-            18
-          ]
-        }
-      ],
-      "additionalOptions": [
-        {
-          "id": "noodle-combo-dan-dan-noodles",
-          "name": "Dan Dan Noodles",
-          "nameZh": "担担面"
-        },
-        {
-          "id": "noodle-combo-chicken-cutlet-noodle-soup",
-          "name": "Chicken Cutlet Noodle Soup",
-          "nameZh": "鸡排拉面"
-        },
-        {
-          "id": "noodle-combo-yuan-yang-bowl",
-          "name": "Yuan Yang Bowl",
-          "nameZh": "鸳鸯碗"
-        }
-      ],
-      "choiceGroups": [
-        {
-          "label": "Noodle",
-          "options": [
-            {
-              "id": "beef",
-              "menuItemId": "noodle-soup-braised-beef-noodle-soup",
-              "name": "Braised Beef Noodle Soup",
-              "nameZh": "原味牛肉面",
-              "image": "/assets/combos/beef.webp"
-            },
-            {
-              "id": "pork-chop",
-              "menuItemId": "noodle-soup-pan-fried-pork-chop-noodle-soup",
-              "name": "Pan-Fried Pork Chop Noodle Soup",
-              "nameZh": "香煎猪扒面/土豆粉",
-              "image": "/assets/combos/pork-chop.webp"
-            },
-            {
-              "id": "shrimp",
-              "menuItemId": "noodle-soup-jumbo-shrimp-noodle-soup",
-              "name": "Jumbo Shrimp Noodle Soup",
-              "nameZh": "大虾高汤拉面/土豆粉",
-              "image": "/assets/combos/shrimp.webp"
-            },
-            {
-              "id": "dan-dan",
-              "menuItemId": "noodle-combo-dan-dan-noodles",
-              "name": "Dan Dan Noodles",
-              "nameZh": "担担面",
-              "image": "/assets/combos/dan-dan.webp"
-            },
-            {
-              "id": "chicken-cutlet",
-              "menuItemId": "noodle-combo-chicken-cutlet-noodle-soup",
-              "name": "Chicken Cutlet Noodle Soup",
-              "nameZh": "鸡排拉面",
-              "image": "/assets/combos/chicken-cutlet.webp"
-            },
-            {
-              "id": "vegetable",
-              "menuItemId": "noodle-soup-vegetable-noodle-soup",
-              "name": "Vegetable Noodle Soup",
-              "nameZh": "素食清汤拉面/土豆粉",
-              "image": "/assets/combos/vegetable.webp"
-            },
-            {
-              "id": "spicy-beef",
-              "menuItemId": "noodle-soup-spicy-beef-bone-noodle-soup",
-              "name": "Spicy Beef Bone Noodle Soup",
-              "nameZh": "香辣牛肉面",
-              "image": "/assets/combos/spicy-beef.webp"
-            },
-            {
-              "id": "yuan-yang",
-              "menuItemId": "noodle-combo-yuan-yang-bowl",
-              "name": "Yuan Yang Bowl",
-              "nameZh": "鸳鸯碗",
-              "image": "/assets/combos/yuan-yang.webp"
+              "price": 19.95
             }
           ]
         },
         {
-          "label": "Fried item",
-          "options": [
-            {
-              "id": "crispy-pork",
-              "menuItemId": "dumplings-buns-crispy-pork-or-chicken",
-              "name": "Crispy Pork",
-              "nameZh": "酥肉",
-              "image": "/assets/combos/crispy-pork.webp"
-            },
-            {
-              "id": "fried-chicken",
-              "menuItemId": "dumplings-buns-crispy-pork-or-chicken",
-              "name": "Fried Chicken",
-              "nameZh": "盐酥鸡",
-              "image": "/assets/combos/fried-chicken.webp"
-            },
-            {
-              "id": "wings",
-              "menuItemId": "dumplings-buns-chicken-wings-4",
-              "name": "Chicken Wings (4)",
-              "nameZh": "鸡翅（4）",
-              "image": "/assets/combos/wings.webp"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "appetizer-combo",
-      "title": "Appetizer Combo",
-      "titleZh": "随心配小吃套餐",
-      "notes": [
-        "Appetizer + Side / Drink",
-        "Pan-Fried Pork Buns / Soup Dumplings (6) / Pan-Fried Chicken Dumpling (6) / Pan-Fried Chicken Buns / Pan-Fried Beef Dumpling (6) / Rainbow Dumpling (6) / Pan-Fried Shrimp Dumpling (6) / Braised Pork Noodles (Zha Jiang Mian) / Pan-Fried Cheese Buns (Pork or Chicken) / Pan-Fried Pork Dumplings / Xiao Long Bao (5) (Pork or Chicken)",
-        "Passionfruit Jasmine Tea / Thai Tea Latte / Strawberry Tea Latte / Pork Bone w. Corn and Carrots / Noodles with Peanut Sauce / Special Wonton Soup / Brown Sugar Tea Latte / Lemon Green Tea / Mango Tea Latte / Matcha Latte"
-      ],
-      "sourceRows": [
-        20,
-        21,
-        22,
-        23,
-        24,
-        25
-      ],
-      "items": [
-        {
-          "id": "appetizer-combo-appetizer-combo",
+          "id": "mealkeyway-2343",
+          "sourceItemId": 2343,
           "name": "Appetizer Combo",
-          "nameZh": "小吃套餐",
-          "description": "",
+          "nameZh": "随心配小吃套餐",
+          "description": "Appetizer + soup or drink. Choose Appetizer: Pork Pan-Fried Buns / Chicken Pan-Fried Buns / Pan-Fried Cheese Buns / Pork Xiao Long Bao / Chicken Xiao Long Bao / Beef Potstickers / Chicken Potstickers / Shrimp Potstickers / Soup Dumpling / Braised Pork Noodles (Fried Sauce Noodles) / Rainbow Dumpling / Pan-Fried Pork Dumpling. Choose Soup or Drink: Wonton Soup / Hot & Sour Soup / Pork Bone Soup / Peanut Sauce Noodles / Brown Sugar Tea Latte / Strawberry Tea Latte / Mango Tea Latte / Matcha Latte / Thai Tea Latte / Passionfruit Jasmine Tea / Lemon Green Tea",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 14.95,
-              "sourceRows": [
-                24
-              ]
-            }
-          ],
-          "sourceRows": [
-            24
-          ]
-        }
-      ],
-      "choiceGroups": [
-        {
-          "label": "Appetizer",
-          "options": [
-            {
-              "id": "pork-buns",
-              "menuItemId": "dumplings-buns-pan-fried-buns-pork-or-chicken",
-              "name": "Pan-Fried Pork Buns",
-              "nameZh": "猪肉水煎包",
-              "image": "/assets/combos/pork-buns.webp"
-            },
-            {
-              "id": "soup-dumplings",
-              "menuItemId": "dumplings-buns-soup-dumplings-6",
-              "name": "Soup Dumplings (6)",
-              "nameZh": "灌汤包（6）",
-              "image": "/assets/combos/soup-dumplings.webp"
-            },
-            {
-              "id": "chicken-potstickers",
-              "menuItemId": "steamed-pan-fried-dumplings-pan-fried-chicken-dumpling-6",
-              "name": "Pan-Fried Chicken Dumpling (6)",
-              "nameZh": "鸡肉锅贴 (6)",
-              "image": "/assets/combos/chicken-potstickers.webp"
-            },
-            {
-              "id": "chicken-buns",
-              "menuItemId": "dumplings-buns-pan-fried-buns-pork-or-chicken",
-              "name": "Pan-Fried Chicken Buns",
-              "nameZh": "鸡肉水煎包",
-              "image": "/assets/combos/chicken-buns.webp"
-            },
-            {
-              "id": "beef-potstickers",
-              "menuItemId": "steamed-pan-fried-dumplings-pan-fried-beef-dumpling-6",
-              "name": "Pan-Fried Beef Dumpling (6)",
-              "nameZh": "牛肉锅贴 (6)",
-              "image": "/assets/combos/beef-potstickers.webp"
-            },
-            {
-              "id": "rainbow",
-              "menuItemId": "steamed-pan-fried-dumplings-rainbow-dumpling-6",
-              "name": "Rainbow Dumpling (6)",
-              "nameZh": "五彩水饺 (6)",
-              "image": "/assets/combos/rainbow.webp"
-            },
-            {
-              "id": "shrimp-potstickers",
-              "menuItemId": "steamed-pan-fried-dumplings-pan-fried-shrimp-dumpling-6",
-              "name": "Pan-Fried Shrimp Dumpling (6)",
-              "nameZh": "鲜虾锅贴 (6)",
-              "image": "/assets/combos/shrimp-potstickers.webp"
-            },
-            {
-              "id": "zha-jiang",
-              "menuItemId": "signature-dishes-braised-pork-noodles-zha-jiang-mian",
-              "name": "Braised Pork Noodles (Zha Jiang Mian)",
-              "nameZh": "炸酱面",
-              "image": "/assets/combos/zha-jiang.webp"
-            },
-            {
-              "id": "cheese-buns",
-              "menuItemId": "dumplings-buns-pan-fried-cheese-buns-pork-or-chicken",
-              "name": "Pan-Fried Cheese Buns (Pork or Chicken)",
-              "nameZh": "芝士水煎包（猪肉/鸡肉）",
-              "image": "/assets/combos/cheese-buns.webp"
-            },
-            {
-              "id": "pork-potstickers",
-              "menuItemId": "steamed-pan-fried-dumplings-steamed-pork-dumpling-6",
-              "name": "Pan-Fried Pork Dumplings",
-              "nameZh": "猪肉锅贴",
-              "image": "/assets/combos/pork-potstickers.webp"
-            },
-            {
-              "id": "xiao-long-bao",
-              "menuItemId": "dumplings-buns-xiao-long-bao-5-pork-or-chicken",
-              "name": "Xiao Long Bao (5) (Pork or Chicken)",
-              "nameZh": "小笼包（5）（猪肉/鸡肉）",
-              "image": "/assets/combos/xiao-long-bao.webp"
-            }
-          ]
-        },
-        {
-          "label": "Side or drink",
-          "options": [
-            {
-              "id": "passionfruit",
-              "menuItemId": "drinks-passionfruit-jasmine-tea",
-              "name": "Passionfruit Jasmine Tea",
-              "nameZh": "百香果茉莉花茶",
-              "image": "/assets/combos/passionfruit.webp",
-              "displayLanguage": "en"
-            },
-            {
-              "id": "thai-tea",
-              "menuItemId": "drinks-thai-tea-latte",
-              "name": "Thai Tea Latte",
-              "nameZh": "泰式奶茶",
-              "image": "/assets/combos/thai-tea.webp",
-              "displayLanguage": "en"
-            },
-            {
-              "id": "strawberry",
-              "menuItemId": "drinks-strawberry-tea-latte",
-              "name": "Strawberry Tea Latte",
-              "nameZh": "草莓奶茶",
-              "image": "/assets/combos/strawberry.webp",
-              "displayLanguage": "en"
-            },
-            {
-              "id": "bone-soup",
-              "menuItemId": "soup-pork-bone-w-corn-and-carrots",
-              "name": "Pork Bone w. Corn and Carrots",
-              "nameZh": "龙骨玉米萝卜汤",
-              "image": "/assets/combos/bone-soup.webp"
-            },
-            {
-              "id": "peanut-noodles",
-              "menuItemId": "signature-dishes-noodles-with-peanut-sauce",
-              "name": "Noodles with Peanut Sauce",
-              "nameZh": "飘香拌面",
-              "image": "/assets/combos/peanut-noodles.webp"
-            },
-            {
-              "id": "wonton",
-              "menuItemId": "soup-special-wonton-soup",
-              "name": "Special Wonton Soup",
-              "nameZh": "肉燕汤",
-              "image": "/assets/combos/wonton.webp"
-            },
-            {
-              "id": "brown-sugar",
-              "menuItemId": "drinks-brown-sugar-tea-latte",
-              "name": "Brown Sugar Tea Latte",
-              "nameZh": "焦糖奶茶",
-              "image": "/assets/combos/brown-sugar.webp",
-              "displayLanguage": "en"
-            },
-            {
-              "id": "lemon",
-              "menuItemId": "drinks-lemon-green-tea",
-              "name": "Lemon Green Tea",
-              "nameZh": "柠檬绿茶",
-              "image": "/assets/combos/lemon.webp",
-              "displayLanguage": "en"
-            },
-            {
-              "id": "mango",
-              "menuItemId": "drinks-mango-tea-latte",
-              "name": "Mango Tea Latte",
-              "nameZh": "芒果奶茶",
-              "image": "/assets/combos/mango.webp",
-              "displayLanguage": "en"
-            },
-            {
-              "id": "matcha",
-              "menuItemId": "drinks-matcha-latte",
-              "name": "Matcha Latte",
-              "nameZh": "抹茶奶茶",
-              "image": "/assets/combos/matcha.webp",
-              "displayLanguage": "en"
+              "price": 14.95
             }
           ]
         }
@@ -537,473 +178,195 @@
     },
     {
       "slug": "noodle-soup",
-      "title": "Noodle Soup",
+      "title": "Fresh Flour or Potato Noodle Soup",
       "titleZh": "新鲜拉面或土豆粉",
-      "notes": [
-        "Flour or Potato Noodles",
-        "Add-ons: Beef or Shrimp +$5.00 · Egg +$1.50 · Greens +$1.50"
-      ],
-      "sourceRows": [
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35
-      ],
+      "sourceCategoryId": 352,
+      "notes": [],
       "items": [
         {
-          "id": "noodle-soup-spicy-beef-bone-noodle-soup",
+          "id": "mealkeyway-2088",
+          "sourceItemId": 2088,
           "name": "Spicy Beef Bone Noodle Soup",
           "nameZh": "香辣牛肉面",
           "description": "Beef, beef balls, greens, egg, scallion, cilantro",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 15.95,
-              "sourceRows": [
-                27
-              ]
+              "price": 15.95
             }
-          ],
-          "sourceRows": [
-            27
           ]
         },
         {
-          "id": "noodle-soup-braised-beef-noodle-soup",
-          "name": "Braised Beef Noodle Soup",
+          "id": "mealkeyway-2089",
+          "sourceItemId": 2089,
+          "name": "Braised Beef Noodles Soup",
           "nameZh": "原味牛肉面",
-          "description": "Beef, beef balls, greens, egg, noodles, scallion",
+          "description": "Boiled Beef w. Scallion and Baby Kelp",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 15.95,
-              "sourceRows": [
-                28
-              ]
+              "price": 15.95
             }
-          ],
-          "sourceRows": [
-            28
           ]
         },
         {
-          "id": "noodle-soup-pan-fried-pork-chop-noodle-soup",
-          "name": "Pan-Fried Pork Chop Noodle Soup",
-          "nameZh": "香煎猪扒面/土豆粉",
-          "description": "Pork chop, greens, egg, scallion (Regular or Spicy)",
-          "variants": [
-            {
-              "label": "",
-              "price": 14.95,
-              "sourceRows": [
-                29
-              ]
-            }
-          ],
-          "sourceRows": [
-            29
-          ]
-        },
-        {
-          "id": "noodle-soup-jumbo-shrimp-noodle-soup",
-          "name": "Jumbo Shrimp Noodle Soup",
-          "nameZh": "大虾高汤拉面/土豆粉",
-          "description": "Jumbo shrimp, greens, egg, scallion (Regular or Spicy)",
-          "variants": [
-            {
-              "label": "",
-              "price": 14.95,
-              "sourceRows": [
-                30
-              ]
-            }
-          ],
-          "sourceRows": [
-            30
-          ]
-        },
-        {
-          "id": "noodle-soup-vegetable-noodle-soup",
-          "name": "Vegetable Noodle Soup",
-          "nameZh": "素食清汤拉面/土豆粉",
-          "description": "Greens, mushroom, carrots, wheat gluten, egg optional (Regular or Spicy)",
-          "variants": [
-            {
-              "label": "",
-              "price": 11.95,
-              "sourceRows": [
-                31
-              ]
-            }
-          ],
-          "sourceRows": [
-            31
-          ]
-        },
-        {
-          "id": "noodle-soup-hot-sour-potato-noodles",
-          "name": "Hot & Sour Potato Noodles",
-          "nameZh": "酸辣粉",
+          "id": "mealkeyway-2442",
+          "sourceItemId": 2442,
+          "name": "Chicken Cutlet Noodles Soup",
+          "nameZh": "鸡排拉面",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 10.95,
-              "sourceRows": [
-                32
-              ]
+              "price": 14.95
             }
-          ],
-          "sourceRows": [
-            32
           ]
         },
         {
-          "id": "noodle-soup-chongqing-spicy-noodles",
+          "id": "mealkeyway-2090",
+          "sourceItemId": 2090,
+          "name": "Pan-Fried Pork Chop Noodle Soup",
+          "nameZh": "香煎猪扒拉面",
+          "description": "Pork chop, greens, egg, scallion",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "Regular",
+              "price": 14.95,
+              "sourcePriceId": 122
+            },
+            {
+              "label": "Spicy",
+              "price": 14.95,
+              "sourcePriceId": 123
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2091",
+          "sourceItemId": 2091,
+          "name": "Jumbo Shrimp Noodles Soup",
+          "nameZh": "大虾拉面",
+          "description": "Jumbo shrimp, greens, egg, scallion",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "Regular",
+              "price": 14.95,
+              "sourcePriceId": 124
+            },
+            {
+              "label": "Spicy",
+              "price": 14.95,
+              "sourcePriceId": 125
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2092",
+          "sourceItemId": 2092,
+          "name": "Vegetable Noodles Soup",
+          "nameZh": "素食拉面",
+          "description": "Greens, mushroom, carrots, wheat gluten, egg optional",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "Regular",
+              "price": 11.95,
+              "sourcePriceId": 126
+            },
+            {
+              "label": "Spicy",
+              "price": 11.95,
+              "sourcePriceId": 127
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2444",
+          "sourceItemId": 2444,
+          "name": "Yuan Yang Combo Bowl",
+          "nameZh": "特色鸳鸯碗",
+          "description": "Braised Pork Noodles,Pork Slice Soup",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 15.95
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2171",
+          "sourceItemId": 2171,
+          "name": "Hot & Sour w.Potato Noodles",
+          "nameZh": "酸辣粉",
+          "description": "with Lean Pork Vegetable Peanut Fried Bean",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 10.95
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2265",
+          "sourceItemId": 2265,
           "name": "Chongqing Spicy Noodles",
           "nameZh": "重庆小面",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 12.95,
-              "sourceRows": [
-                33
-              ]
+              "price": 12.95
             }
-          ],
-          "sourceRows": [
-            33
           ]
         },
         {
-          "id": "noodle-soup-braised-pork-noodles-zha-jiang-mian",
-          "name": "Braised Pork Noodles (Zha Jiang Mian)",
-          "nameZh": "炸酱面",
+          "id": "mealkeyway-2271",
+          "sourceItemId": 2271,
+          "name": "Braised Pork Noodles",
+          "nameZh": "杂酱面",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                34
-              ]
+              "price": 9.95
             }
-          ],
-          "sourceRows": [
-            34
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "dumplings-buns",
-      "title": "Dumplings & Buns",
-      "titleZh": "点心/小吃",
-      "notes": [],
-      "sourceRows": [
-        36,
-        37,
-        38,
-        39,
-        40,
-        41,
-        42,
-        43,
-        44,
-        45,
-        46
-      ],
-      "items": [
-        {
-          "id": "dumplings-buns-pan-fried-buns-pork-or-chicken",
-          "name": "Pan-Fried Buns (Pork or Chicken)",
-          "nameZh": "水煎包（猪肉/鸡肉）",
-          "description": "",
-          "variants": [
-            {
-              "label": "3 pcs",
-              "price": 6.45,
-              "sourceRows": [
-                37
-              ]
-            },
-            {
-              "label": "6 pcs",
-              "price": 9.95,
-              "sourceRows": [
-                38
-              ]
-            }
-          ],
-          "sourceRows": [
-            37,
-            38
           ]
         },
         {
-          "id": "dumplings-buns-pan-fried-cheese-buns-pork-or-chicken",
-          "name": "Pan-Fried Cheese Buns (Pork or Chicken)",
-          "nameZh": "芝士水煎包（猪肉/鸡肉）",
+          "id": "mealkeyway-2978",
+          "sourceItemId": 2978,
+          "name": "Dandan Noodle",
+          "nameZh": "担担面",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
-              "label": "3 pcs",
-              "price": 6.45,
-              "sourceRows": [
-                39
-              ]
-            },
-            {
-              "label": "6 pcs",
-              "price": 9.95,
-              "sourceRows": [
-                40
-              ]
+              "label": "",
+              "price": 10.95
             }
-          ],
-          "sourceRows": [
-            39,
-            40
           ]
         },
         {
-          "id": "dumplings-buns-soup-dumplings-6",
-          "name": "Soup Dumplings (6)",
-          "nameZh": "灌汤包（6）",
+          "id": "mealkeyway-2085",
+          "sourceItemId": 2085,
+          "name": "Soft Noodles w.Peanut Butter Sauce",
+          "nameZh": "飘香拌面",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 10.95,
-              "sourceRows": [
-                41
-              ]
+              "price": 5.75
             }
-          ],
-          "sourceRows": [
-            41
-          ]
-        },
-        {
-          "id": "dumplings-buns-crispy-pork-or-chicken",
-          "name": "Crispy Pork or Chicken",
-          "nameZh": "小酥肉/盐酥鸡",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 9.75,
-              "sourceRows": [
-                42
-              ]
-            }
-          ],
-          "sourceRows": [
-            42
-          ]
-        },
-        {
-          "id": "dumplings-buns-chicken-wings-4",
-          "name": "Chicken Wings (4)",
-          "nameZh": "鸡翅（4）",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 7.95,
-              "sourceRows": [
-                43
-              ]
-            }
-          ],
-          "sourceRows": [
-            43
-          ]
-        },
-        {
-          "id": "dumplings-buns-crispy-flatbread-pork",
-          "name": "Crispy Flatbread (Pork)",
-          "nameZh": "烧饼（猪肉）",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 6.95,
-              "sourceRows": [
-                44
-              ]
-            }
-          ],
-          "sourceRows": [
-            44
-          ]
-        },
-        {
-          "id": "dumplings-buns-xiao-long-bao-5-pork-or-chicken",
-          "name": "Xiao Long Bao (5) (Pork or Chicken)",
-          "nameZh": "小笼包（5）（猪肉/鸡肉）",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 9.25,
-              "sourceRows": [
-                45
-              ]
-            }
-          ],
-          "sourceRows": [
-            45
-          ]
-        },
-        {
-          "id": "dumplings-buns-steamed-pork-bun",
-          "name": "Steamed Pork Bun",
-          "nameZh": "透油大肉包",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 2,
-              "sourceRows": [
-                46
-              ]
-            }
-          ],
-          "sourceRows": [
-            46
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "steamed-pan-fried-dumplings",
-      "title": "Steamed or Pan-Fried Dumpling",
-      "titleZh": "水饺锅贴",
-      "notes": [],
-      "sourceRows": [
-        47,
-        48,
-        49,
-        50,
-        51,
-        52,
-        53
-      ],
-      "items": [
-        {
-          "id": "steamed-pan-fried-dumplings-rainbow-dumpling-6",
-          "name": "Rainbow Dumpling (6)",
-          "nameZh": "五彩水饺 (6)",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 9.75,
-              "sourceRows": [
-                48
-              ]
-            }
-          ],
-          "sourceRows": [
-            48
-          ]
-        },
-        {
-          "id": "steamed-pan-fried-dumplings-steamed-pork-dumpling-6",
-          "name": "Steamed Pork Dumpling (6)",
-          "nameZh": "猪肉水饺/锅贴 (6)",
-          "description": "Fried / Steamed",
-          "variants": [
-            {
-              "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                49
-              ]
-            }
-          ],
-          "sourceRows": [
-            49
-          ]
-        },
-        {
-          "id": "steamed-pan-fried-dumplings-chive-dumpling-8",
-          "name": "Chive Dumpling (8)",
-          "nameZh": "韭菜水饺/锅贴 (8)",
-          "description": "Fried / Steamed",
-          "variants": [
-            {
-              "label": "",
-              "price": 9.75,
-              "sourceRows": [
-                50
-              ]
-            }
-          ],
-          "sourceRows": [
-            50
-          ]
-        },
-        {
-          "id": "steamed-pan-fried-dumplings-pan-fried-beef-dumpling-6",
-          "name": "Pan-Fried Beef Dumpling (6)",
-          "nameZh": "牛肉锅贴 (6)",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 9.75,
-              "sourceRows": [
-                51
-              ]
-            }
-          ],
-          "sourceRows": [
-            51
-          ]
-        },
-        {
-          "id": "steamed-pan-fried-dumplings-pan-fried-chicken-dumpling-6",
-          "name": "Pan-Fried Chicken Dumpling (6)",
-          "nameZh": "鸡肉锅贴 (6)",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 8.75,
-              "sourceRows": [
-                52
-              ]
-            }
-          ],
-          "sourceRows": [
-            52
-          ]
-        },
-        {
-          "id": "steamed-pan-fried-dumplings-pan-fried-shrimp-dumpling-6",
-          "name": "Pan-Fried Shrimp Dumpling (6)",
-          "nameZh": "鲜虾锅贴 (6)",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 9.25,
-              "sourceRows": [
-                53
-              ]
-            }
-          ],
-          "sourceRows": [
-            53
           ]
         }
       ]
@@ -1012,219 +375,83 @@
       "slug": "side-order",
       "title": "Side Order",
       "titleZh": "小食",
+      "sourceCategoryId": 435,
       "notes": [],
-      "sourceRows": [
-        54,
-        55,
-        56,
-        57,
-        58,
-        59
-      ],
       "items": [
         {
-          "id": "side-order-shanghai-spring-rolls",
-          "name": "Shanghai Spring Rolls",
-          "nameZh": "上海春卷",
-          "description": "",
+          "id": "mealkeyway-2111",
+          "sourceItemId": 2111,
+          "name": "Spring Roll",
+          "nameZh": "上海卷",
+          "description": "Vegetable Spring Rolls.",
+          "soldOut": false,
           "variants": [
             {
-              "label": "3 pcs",
+              "label": "3pcs",
               "price": 4.95,
-              "sourceRows": [
-                55
-              ]
+              "sourcePriceId": 140
             },
             {
-              "label": "5 pcs",
+              "label": "5pcs",
               "price": 6.95,
-              "sourceRows": [
-                56
-              ]
+              "sourcePriceId": 141
             }
-          ],
-          "sourceRows": [
-            55,
-            56
           ]
         },
         {
-          "id": "side-order-waffle-fries",
-          "name": "Waffle Fries",
-          "nameZh": "华夫薯条",
+          "id": "mealkeyway-2112",
+          "sourceItemId": 2112,
+          "name": "French Fries",
+          "nameZh": "薯条",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 4.25,
-              "sourceRows": [
-                57
-              ]
+              "price": 4.25
             }
-          ],
-          "sourceRows": [
-            57
           ]
         },
         {
-          "id": "side-order-stir-fried-seasonal-greens",
+          "id": "mealkeyway-2113",
+          "sourceItemId": 2113,
           "name": "Stir-Fried Seasonal Greens",
           "nameZh": "青菜小炒",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                58
-              ]
+              "price": 8.95
             }
-          ],
-          "sourceRows": [
-            58
           ]
         },
         {
-          "id": "side-order-soy-braised-rice",
-          "name": "Soy Braised Rice",
-          "nameZh": "焖饭",
-          "description": "Incl. Scallops, Shrimps, Pork Sausage",
-          "variants": [
-            {
-              "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                59
-              ]
-            }
-          ],
-          "sourceRows": [
-            59
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "skewers",
-      "title": "Skewers",
-      "titleZh": "烧烤",
-      "notes": [],
-      "sourceRows": [
-        60,
-        61,
-        62,
-        63,
-        64,
-        65,
-        66
-      ],
-      "items": [
-        {
-          "id": "skewers-spiced-beef-skewers-3",
-          "name": "Spiced Beef Skewers (3)",
-          "nameZh": "牛肉串3串",
+          "id": "mealkeyway-2283",
+          "sourceItemId": 2283,
+          "name": "Yangzhou Fried Rice",
+          "nameZh": "扬州炒饭",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 9.95,
-              "sourceRows": [
-                61
-              ]
+              "price": 11.95
             }
-          ],
-          "sourceRows": [
-            61
           ]
         },
         {
-          "id": "skewers-spiced-lamb-skewers-3",
-          "name": "Spiced Lamb Skewers (3)",
-          "nameZh": "羊肉串3串",
+          "id": "mealkeyway-2279",
+          "sourceItemId": 2279,
+          "name": "White Rice",
+          "nameZh": "白饭",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 8.25,
-              "sourceRows": [
-                62
-              ]
+              "price": 3
             }
-          ],
-          "sourceRows": [
-            62
-          ]
-        },
-        {
-          "id": "skewers-street-bbq-pork-skewers-3",
-          "name": "Street BBQ Pork Skewers (3)",
-          "nameZh": "猪肉串3串",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 6.85,
-              "sourceRows": [
-                63
-              ]
-            }
-          ],
-          "sourceRows": [
-            63
-          ]
-        },
-        {
-          "id": "skewers-prawn-skewers-3",
-          "name": "Prawn Skewers (3)",
-          "nameZh": "大虾串3串",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 6.85,
-              "sourceRows": [
-                64
-              ]
-            }
-          ],
-          "sourceRows": [
-            64
-          ]
-        },
-        {
-          "id": "skewers-chicken-wings-skewers-3",
-          "name": "Chicken Wings Skewers (3)",
-          "nameZh": "鸡翅串3串",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 6.85,
-              "sourceRows": [
-                65
-              ]
-            }
-          ],
-          "sourceRows": [
-            65
-          ]
-        },
-        {
-          "id": "skewers-chicken-skewers-3",
-          "name": "Chicken Skewers (3)",
-          "nameZh": "鸡肉串3串",
-          "description": "",
-          "variants": [
-            {
-              "label": "",
-              "price": 6.85,
-              "sourceRows": [
-                66
-              ]
-            }
-          ],
-          "sourceRows": [
-            66
           ]
         }
       ]
@@ -1233,153 +460,408 @@
       "slug": "soup",
       "title": "Soup",
       "titleZh": "汤",
+      "sourceCategoryId": 357,
       "notes": [],
-      "sourceRows": [
-        67,
-        68,
-        69,
-        70
-      ],
       "items": [
         {
-          "id": "soup-special-wonton-soup",
+          "id": "mealkeyway-2123",
+          "sourceItemId": 2123,
           "name": "Special Wonton Soup",
           "nameZh": "肉燕汤",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.95,
-              "sourceRows": [
-                68
-              ]
+              "price": 5.95
             }
-          ],
-          "sourceRows": [
-            68
           ]
         },
         {
-          "id": "soup-hot-and-sour-soup",
-          "name": "Hot and Sour Soup",
-          "nameZh": "酸辣汤",
+          "id": "mealkeyway-2516",
+          "sourceItemId": 2516,
+          "name": "Pork Slice Soup",
+          "nameZh": "福鼎肉片",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.95,
-              "sourceRows": [
-                69
-              ]
+              "price": 8.95
             }
-          ],
-          "sourceRows": [
-            69
           ]
         },
         {
-          "id": "soup-pork-bone-w-corn-and-carrots",
-          "name": "Pork Bone w. Corn and Carrots",
+          "id": "mealkeyway-2125",
+          "sourceItemId": 2125,
+          "name": "Pork Bone w.Corn & Carrots",
           "nameZh": "龙骨玉米萝卜汤",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 7.25,
-              "sourceRows": [
-                70
-              ]
+              "price": 7.25
             }
-          ],
-          "sourceRows": [
-            70
           ]
         }
       ]
     },
     {
-      "slug": "dessert",
-      "title": "Dessert",
-      "titleZh": "甜品",
+      "slug": "dumplings-buns",
+      "title": "Buns & Bites",
+      "titleZh": "点心/小吃",
+      "sourceCategoryId": 353,
       "notes": [],
-      "sourceRows": [
-        71,
-        72,
-        73,
-        74,
-        75
-      ],
       "items": [
         {
-          "id": "dessert-milk-snow-ice",
-          "name": "Milk Snow Ice",
-          "nameZh": "雪花冰",
+          "id": "mealkeyway-2965",
+          "sourceItemId": 2965,
+          "name": "Pork Pan-Fried Buns",
+          "nameZh": "水煎包(猪肉)",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
-              "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                72
-              ]
+              "label": "3pcs",
+              "price": 6.45,
+              "sourcePriceId": 245
+            },
+            {
+              "label": "6pcs",
+              "price": 9.95,
+              "sourcePriceId": 246
             }
-          ],
-          "sourceRows": [
-            72
           ]
         },
         {
-          "id": "dessert-mango-pomelo-sago-with-taro-balls",
-          "name": "Mango Pomelo Sago with Taro Balls",
-          "nameZh": "杨枝甘露芋圆",
+          "id": "mealkeyway-2966",
+          "sourceItemId": 2966,
+          "name": "Chicken Pan-Fried Buns",
+          "nameZh": "鸡肉水煎包",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
-              "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                73
-              ]
+              "label": "3pcs",
+              "price": 6.95,
+              "sourcePriceId": 247
+            },
+            {
+              "label": "6pcs",
+              "price": 10.95,
+              "sourcePriceId": 248
             }
-          ],
-          "sourceRows": [
-            73
           ]
         },
         {
-          "id": "dessert-silky-milk-tea-with-taro-balls",
-          "name": "Silky Milk Tea with Taro Balls",
-          "nameZh": "丝滑奶茶芋圆",
-          "description": "",
+          "id": "mealkeyway-2967",
+          "sourceItemId": 2967,
+          "name": "Pan-Fried Cheese Buns(Veg.)",
+          "nameZh": "芝士素煎包",
+          "description": "Corn, carrot, onion & cheese",
+          "soldOut": false,
           "variants": [
             {
-              "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                74
-              ]
+              "label": "3pcs",
+              "price": 6.95,
+              "sourcePriceId": 249
+            },
+            {
+              "label": "6pcs",
+              "price": 10.95,
+              "sourcePriceId": 250
             }
-          ],
-          "sourceRows": [
-            74
           ]
         },
         {
-          "id": "dessert-summer-fruit-ice-bowl",
-          "name": "Summer Fruit Ice Bowl",
-          "nameZh": "长乐冰饭",
+          "id": "mealkeyway-2981",
+          "sourceItemId": 2981,
+          "name": "Soup Dumpling(6)",
+          "nameZh": "灌汤包(6)",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 8.95,
-              "sourceRows": [
-                75
-              ]
+              "price": 10.95
             }
-          ],
-          "sourceRows": [
-            75
+          ]
+        },
+        {
+          "id": "mealkeyway-2099",
+          "sourceItemId": 2099,
+          "name": "Fried Crispy Pork",
+          "nameZh": "炸酥肉",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.75
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2100",
+          "sourceItemId": 2100,
+          "name": "Crispy Chicken",
+          "nameZh": "单点/盐酥鸡",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.75
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2101",
+          "sourceItemId": 2101,
+          "name": "Fried Wings(4)",
+          "nameZh": "鸡翅(4)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 7.95
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2102",
+          "sourceItemId": 2102,
+          "name": "Crispy Flatbread",
+          "nameZh": "烧饼",
+          "description": "Pork",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 6.95
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2103",
+          "sourceItemId": 2103,
+          "name": "Xiao Long Bao(5)",
+          "nameZh": "小笼包(5)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "Pork",
+              "price": 9.25,
+              "sourcePriceId": 134
+            },
+            {
+              "label": "Chicken",
+              "price": 9.25,
+              "sourcePriceId": 135
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2104",
+          "sourceItemId": 2104,
+          "name": "Steamed Pork Bun",
+          "nameZh": "透油大肉包",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 2.45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "steamed-pan-fried-dumplings",
+      "title": "Steamed or Fried Dumpling",
+      "titleZh": "水饺锅贴",
+      "sourceCategoryId": 354,
+      "notes": [],
+      "items": [
+        {
+          "id": "mealkeyway-2984",
+          "sourceItemId": 2984,
+          "name": "Rainbow Dumpling(6)",
+          "nameZh": "五彩水饺(6)",
+          "description": "Two Beef (Purple), Two Chicken (Yellow), and Two Shrimp Dumplings (Pink).",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.95
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2105",
+          "sourceItemId": 2105,
+          "name": "Pan-Fried Pork Dumpling(8)",
+          "nameZh": "猪肉锅贴(8)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.75
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-3068",
+          "sourceItemId": 3068,
+          "name": "Steamed Pork Dumpling(8)",
+          "nameZh": "猪肉蒸饺(8)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.75
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2106",
+          "sourceItemId": 2106,
+          "name": "Steamed Pork Chive Dumpling(8)",
+          "nameZh": "韭菜水饺(8)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.75
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2274",
+          "sourceItemId": 2274,
+          "name": "Pan-Fried Vegetable Dumplings(8)",
+          "nameZh": "素菜锅贴(8)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.25
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2107",
+          "sourceItemId": 2107,
+          "name": "Pan-Fried Beef Dumpling(6Purple)",
+          "nameZh": "牛肉锅贴(6紫)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.75
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2108",
+          "sourceItemId": 2108,
+          "name": "Pan-Fried Chicken Dumpling(6Yellow)",
+          "nameZh": "鸡肉锅贴(6黄)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.25
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2109",
+          "sourceItemId": 2109,
+          "name": "Steamed Shrimp Dumpling(8)",
+          "nameZh": "虾饺(8)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 11.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "skewers",
+      "title": "Skewers",
+      "titleZh": "烧烤",
+      "sourceCategoryId": 356,
+      "notes": [],
+      "items": [
+        {
+          "id": "mealkeyway-2117",
+          "sourceItemId": 2117,
+          "name": "Spiced Beef Skewers(3)",
+          "nameZh": "牛肉串(3)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 9.95
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2118",
+          "sourceItemId": 2118,
+          "name": "Spiced Lamb Skewers(3)",
+          "nameZh": "羊肉串(3)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 8.25
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2122",
+          "sourceItemId": 2122,
+          "name": "Chicken Skewers(3)",
+          "nameZh": "鸡肉串(3)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 7.95
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2120",
+          "sourceItemId": 2120,
+          "name": "Prawn Skewers(3)",
+          "nameZh": "大虾串(3)",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 7.95
+            }
           ]
         }
       ]
@@ -1388,585 +870,243 @@
       "slug": "drinks",
       "title": "Drinks",
       "titleZh": "饮料",
-      "notes": [
-        "Fruit Tea & Lemonade / Tea Latte — $5.95 each"
-      ],
-      "sourceRows": [
-        76,
-        77,
-        78,
-        79,
-        80,
-        81,
-        82,
-        83,
-        84,
-        85,
-        86
-      ],
+      "sourceCategoryId": 359,
+      "notes": [],
       "items": [
         {
-          "id": "drinks-passionfruit-jasmine-tea",
+          "id": "mealkeyway-2139",
+          "sourceItemId": 2139,
           "name": "Passionfruit Jasmine Tea",
           "nameZh": "百香果茉莉花茶",
-          "description": "Fruit Tea & Lemonade",
+          "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.95,
-              "sourceRows": [
-                78
-              ]
+              "price": 5.95
             }
-          ],
-          "sourceRows": [
-            78
           ]
         },
         {
-          "id": "drinks-lemon-green-tea",
+          "id": "mealkeyway-2141",
+          "sourceItemId": 2141,
           "name": "Lemon Green Tea",
           "nameZh": "柠檬绿茶",
-          "description": "Fruit Tea & Lemonade",
+          "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.95,
-              "sourceRows": [
-                79
-              ]
+              "price": 5.95
             }
-          ],
-          "sourceRows": [
-            79
           ]
         },
         {
-          "id": "drinks-brown-sugar-tea-latte",
+          "id": "mealkeyway-2133",
+          "sourceItemId": 2133,
           "name": "Brown Sugar Tea Latte",
           "nameZh": "焦糖奶茶",
-          "description": "Tea Latte",
+          "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.95,
-              "sourceRows": [
-                80
-              ]
+              "price": 5.95
             }
-          ],
-          "sourceRows": [
-            80
           ]
         },
         {
-          "id": "drinks-strawberry-tea-latte",
+          "id": "mealkeyway-2135",
+          "sourceItemId": 2135,
           "name": "Strawberry Tea Latte",
           "nameZh": "草莓奶茶",
-          "description": "Tea Latte",
+          "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.95,
-              "sourceRows": [
-                81
-              ]
+              "price": 5.95
             }
-          ],
-          "sourceRows": [
-            81
           ]
         },
         {
-          "id": "drinks-mango-tea-latte",
+          "id": "mealkeyway-2136",
+          "sourceItemId": 2136,
           "name": "Mango Tea Latte",
           "nameZh": "芒果奶茶",
-          "description": "Tea Latte",
+          "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.95,
-              "sourceRows": [
-                82
-              ]
+              "price": 5.95
             }
-          ],
-          "sourceRows": [
-            82
           ]
         },
         {
-          "id": "drinks-matcha-latte",
-          "name": "Matcha Latte",
+          "id": "mealkeyway-2137",
+          "sourceItemId": 2137,
+          "name": "Matcha Tea Latte",
           "nameZh": "抹茶奶茶",
-          "description": "Tea Latte",
+          "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.95,
-              "sourceRows": [
-                83
-              ]
+              "price": 5.95
             }
-          ],
-          "sourceRows": [
-            83
           ]
         },
         {
-          "id": "drinks-thai-tea-latte",
+          "id": "mealkeyway-2138",
+          "sourceItemId": 2138,
           "name": "Thai Tea Latte",
           "nameZh": "泰式奶茶",
-          "description": "Tea Latte",
+          "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 5.95,
-              "sourceRows": [
-                84
-              ]
+              "price": 5.95
             }
-          ],
-          "sourceRows": [
-            84
           ]
         },
         {
-          "id": "drinks-bottle-water",
+          "id": "mealkeyway-2142",
+          "sourceItemId": 2142,
           "name": "Bottle Water",
           "nameZh": "水",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 2,
-              "sourceRows": [
-                85
-              ]
+              "price": 2
             }
-          ],
-          "sourceRows": [
-            85
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "soda",
+      "title": "Soda",
+      "titleZh": "",
+      "sourceCategoryId": 364,
+      "notes": [],
+      "items": [
+        {
+          "id": "mealkeyway-2173",
+          "sourceItemId": 2173,
+          "name": "Diet Coke",
+          "nameZh": "",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 2
+            }
           ]
         },
         {
-          "id": "drinks-can-soda",
-          "name": "Can Soda",
-          "nameZh": "汽水",
+          "id": "mealkeyway-2174",
+          "sourceItemId": 2174,
+          "name": "Cola",
+          "nameZh": "",
           "description": "",
+          "soldOut": false,
           "variants": [
             {
               "label": "",
-              "price": 2,
-              "sourceRows": [
-                86
-              ]
+              "price": 2
             }
-          ],
-          "sourceRows": [
-            86
+          ]
+        },
+        {
+          "id": "mealkeyway-2175",
+          "sourceItemId": 2175,
+          "name": "Sprite",
+          "nameZh": "",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 2
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2176",
+          "sourceItemId": 2176,
+          "name": "Ginger Ale",
+          "nameZh": "",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 2
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2177",
+          "sourceItemId": 2177,
+          "name": "Aloe",
+          "nameZh": "",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 3
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2178",
+          "sourceItemId": 2178,
+          "name": "Coconut Juice",
+          "nameZh": "",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 3
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2179",
+          "sourceItemId": 2179,
+          "name": "Walovi",
+          "nameZh": "",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 4.5
+            }
+          ]
+        },
+        {
+          "id": "mealkeyway-2180",
+          "sourceItemId": 2180,
+          "name": "Red Bull",
+          "nameZh": "",
+          "description": "",
+          "soldOut": false,
+          "variants": [
+            {
+              "label": "",
+              "price": 4.5
+            }
           ]
         }
       ]
     }
-  ],
-  "provenance": {
-    "sourceCells": {
-      "A1": "BAO NOODLE HOUSE 包之面 — Menu",
-      "A2": "English Name",
-      "B2": "中文名",
-      "C2": "Notes / Size",
-      "D2": "Price",
-      "E2": "Price 2",
-      "A3": "▶  SIGNATURE DISHES",
-      "D3": "特色推荐",
-      "A4": "Pan-Fried Buns (Pork or Chicken)",
-      "B4": "水煎包（猪肉/鸡肉）",
-      "C4": "3 pcs",
-      "D4": "$6.45",
-      "E4": "",
-      "A5": "Pan-Fried Buns (Pork or Chicken)",
-      "B5": "水煎包（猪肉/鸡肉）",
-      "C5": "6 pcs",
-      "D5": "$9.95",
-      "E5": "",
-      "A6": "Pan-Fried Cheese Buns (Pork)",
-      "B6": "芝士水煎包（猪肉）",
-      "C6": "3 pcs",
-      "D6": "$6.45",
-      "E6": "",
-      "A7": "Pan-Fried Cheese Buns (Pork)",
-      "B7": "芝士水煎包（猪肉）",
-      "C7": "6 pcs",
-      "D7": "$9.95",
-      "E7": "",
-      "A8": "RainBow Dumplings (6)",
-      "B8": "五彩水饺 (6)",
-      "C8": "",
-      "D8": "$9.75",
-      "E8": "",
-      "A9": "Braised Pork Noodles (Zha Jiang Mian)",
-      "B9": "炸酱面",
-      "C9": "",
-      "D9": "$8.95",
-      "E9": "",
-      "A10": "Soup Dumplings (6)",
-      "B10": "灌汤包 (6)",
-      "C10": "",
-      "D10": "$10.95",
-      "E10": "",
-      "A11": "Noodles with Peanut Sauce",
-      "B11": "飘香拌面",
-      "C11": "Vegan",
-      "D11": "$5.75",
-      "E11": "",
-      "A12": "Spiced Lamb Skewers (3)",
-      "B12": "羊肉串3串",
-      "C12": "",
-      "D12": "$8.25",
-      "E12": "",
-      "A13": "Summer Fruit Ice Bowl",
-      "B13": "长乐冰饭",
-      "C13": "",
-      "D13": "$8.95",
-      "E13": "",
-      "A14": "▶  NOODLE COMBO",
-      "D14": "随心配拉面套餐",
-      "A15": "Choose One Noodle + Choose One Fried Item",
-      "A16": "Choose 1: Beef / Spicy Beef / Pork Chop / Shrimp Noodles (Regular or Spicy)",
-      "B16": "一碗原味牛肉/香辣牛肉/煎猪扒/鲜虾拉面（辣/不辣）",
-      "C16": "Pick 1 noodle dish",
-      "D16": "",
-      "E16": "",
-      "A17": "Choose 1: Crispy Pork / Fried Chicken / Wings",
-      "B17": "小酥肉/盐酥鸡/炸翅中",
-      "C17": "Pick 1 fried item",
-      "D17": "",
-      "E17": "",
-      "A18": "Noodle Combo",
-      "B18": "拉面套餐",
-      "C18": "现价",
-      "D18": "$19.95",
-      "E18": "",
-      "A19": "Noodle Combo",
-      "B19": "拉面套餐",
-      "C19": "曾用价",
-      "D19": "$24.90",
-      "E19": "",
-      "A20": "▶  APPETIZER COMBO",
-      "D20": "随心配小吃套餐",
-      "A21": "Choose One Appetizer + Choose One Side / Drink",
-      "A22": "Choose 1: Pan-Fried Buns · Xiao Long Bao · Soup Dumplings · Potstickers · Braised Pork Noodles(Flavors vary by item)",
-      "B22": "水煎包·小笼包·灌汤包·锅贴·杂酱面",
-      "C22": "Pick 1 (flavors vary)",
-      "D22": "",
-      "E22": "",
-      "A23": "Choose 1: Wonton Soup · Hot & Sour Soup · Pork Bone Soup · Peanut Sauce Noodles · Drink",
-      "B23": "馄饨汤·酸辣汤·龙骨汤·飘香拌面·饮料",
-      "C23": "Pick 1",
-      "D23": "",
-      "E23": "",
-      "A24": "Appetizer Combo",
-      "B24": "小吃套餐",
-      "C24": "现价",
-      "D24": "$14.95",
-      "E24": "",
-      "A25": "Appetizer Combo",
-      "B25": "小吃套餐",
-      "C25": "曾用价",
-      "D25": "$18.20",
-      "E25": "",
-      "A26": "▶  NOODLE SOUP (Flour or Potato Noodles)",
-      "D26": "新鲜拉面或土豆粉",
-      "A27": "Spicy Beef Bone Noodle Soup",
-      "B27": "香辣牛肉面",
-      "C27": "Beef, beef balls, greens, egg, scallion, cilantro配牛肉丸 · 葱花 · 香菜 · 青菜 · 蛋\n$15.95",
-      "D27": "$15.95",
-      "E27": "",
-      "A28": "Braised Beef Noodle Soup",
-      "B28": "原味牛肉面",
-      "C28": "Beef, beef balls, greens, egg, noodles, scallion配牛肉丸 · 葱花 · 青菜 · 蛋",
-      "D28": "$15.95",
-      "E28": "",
-      "A29": "Pan-Fried Pork Chop Noodle Soup",
-      "B29": "香煎猪扒面/土豆粉",
-      "C29": "Pork chop, greens, egg, scallion (Regular or Spicy)配葱花 · 青菜 · 蛋（辣/不辣)",
-      "D29": "$14.95",
-      "E29": "",
-      "A30": "Jumbo Shrimp Noodle Soup",
-      "B30": "大虾高汤拉面/土豆粉",
-      "C30": "Jumbo shrimp, greens, egg, scallion (Regular or Spicy)配葱花 · 青菜 · 蛋（辣/不辣)",
-      "D30": "$14.95",
-      "E30": "",
-      "A31": "Vegetable Noodle Soup",
-      "B31": "素食清汤拉面/土豆粉",
-      "C31": "Greens, mushroom, carrots, wheat gluten, egg optional (Regular or Spicy)配葱花 · 青菜 · 蛋（辣/不辣)",
-      "D31": "$11.95",
-      "E31": "",
-      "A32": "Hot & Sour Potato Noodles",
-      "B32": "酸辣粉",
-      "C32": "",
-      "D32": "$10.95",
-      "E32": "",
-      "A33": "Chongqing Spicy Noodles",
-      "B33": "重庆小面",
-      "C33": "",
-      "D33": "$12.95",
-      "E33": "",
-      "A34": "Braised Pork Noodles (Zha Jiang Mian)",
-      "B34": "炸酱面",
-      "C34": "",
-      "D34": "$8.95",
-      "E34": "",
-      "A35": "Add-ons: Beef or Shrimp +$5.00 · Egg +$1.50 · Greens +$1.50",
-      "A36": "▶  DUMPLINGS & BUNS",
-      "D36": "点心/小吃",
-      "A37": "Pan-Fried Buns (Pork or Chicken)",
-      "B37": "水煎包（猪肉/鸡肉）",
-      "C37": "3 pcs",
-      "D37": "$6.45",
-      "E37": "",
-      "A38": "Pan-Fried Buns (Pork or Chicken)",
-      "B38": "水煎包（猪肉/鸡肉）",
-      "C38": "6 pcs",
-      "D38": "$9.95",
-      "E38": "",
-      "A39": "Pan-Fried Cheese Buns (Pork or Chicken)",
-      "B39": "芝士水煎包（猪肉/鸡肉）",
-      "C39": "3 pcs",
-      "D39": "$6.45",
-      "E39": "",
-      "A40": "Pan-Fried Cheese Buns (Pork or Chicken)",
-      "B40": "芝士水煎包（猪肉/鸡肉）",
-      "C40": "6 pcs",
-      "D40": "$9.95",
-      "E40": "",
-      "A41": "Soup Dumplings (6)",
-      "B41": "灌汤包（6）",
-      "C41": "",
-      "D41": "$10.95",
-      "E41": "",
-      "A42": "Crispy Pork or Chicken",
-      "B42": "小酥肉/盐酥鸡",
-      "C42": "",
-      "D42": "$9.75",
-      "E42": "",
-      "A43": "Chicken Wings (4)",
-      "B43": "鸡翅（4）",
-      "C43": "",
-      "D43": "$7.95",
-      "E43": "",
-      "A44": "Crispy Flatbread (Pork)",
-      "B44": "烧饼（猪肉）",
-      "C44": "",
-      "D44": "$6.95",
-      "E44": "",
-      "A45": "Xiao Long Bao (5) (Pork or Chicken)",
-      "B45": "小笼包（5）（猪肉/鸡肉）",
-      "C45": "",
-      "D45": "$9.25",
-      "E45": "",
-      "A46": "Steamed Pork Bun",
-      "B46": "透油大肉包",
-      "C46": "",
-      "D46": "$2.00",
-      "E46": "",
-      "A47": "▶  STEAMED OR PAN-FRIED DUMPLING",
-      "D47": "水饺锅贴",
-      "A48": "Rainbow Dumpling (6)",
-      "B48": "五彩水饺 (6)",
-      "C48": "",
-      "D48": "$9.75",
-      "E48": "",
-      "A49": "Steamed Pork Dumpling (6)",
-      "B49": "猪肉水饺/锅贴 (6)",
-      "C49": "Fried / Steamed",
-      "D49": "$8.95",
-      "E49": "",
-      "A50": "Chive Dumpling (8)",
-      "B50": "韭菜水饺/锅贴 (8)",
-      "C50": "Fried / Steamed",
-      "D50": "$9.75",
-      "E50": "",
-      "A51": "Pan-Fried Beef Dumpling (6)",
-      "B51": "牛肉锅贴 (6)",
-      "C51": "",
-      "D51": "$9.75",
-      "E51": "",
-      "A52": "Pan-Fried Chicken Dumpling (6)",
-      "B52": "鸡肉锅贴 (6)",
-      "C52": "",
-      "D52": "$8.75",
-      "E52": "",
-      "A53": "Pan-Fried Shrimp Dumpling (6)",
-      "B53": "鲜虾锅贴 (6)",
-      "C53": "",
-      "D53": "$9.25",
-      "E53": "",
-      "A54": "▶  SIDE ORDER",
-      "D54": "小食",
-      "A55": "Shanghai Spring Rolls",
-      "B55": "上海春卷",
-      "C55": "3 pcs",
-      "D55": "$4.95",
-      "E55": "",
-      "A56": "Shanghai Spring Rolls",
-      "B56": "上海春卷",
-      "C56": "5 pcs",
-      "D56": "$6.95",
-      "E56": "",
-      "A57": "Waffle Fries",
-      "B57": "华夫薯条",
-      "C57": "",
-      "D57": "$4.25",
-      "E57": "",
-      "A58": "Stir-Fried Seasonal Greens",
-      "B58": "青菜小炒",
-      "C58": "",
-      "D58": "$8.95",
-      "E58": "",
-      "A59": "Soy Braised Rice",
-      "B59": "焖饭",
-      "C59": "Incl. Scallops, Shrimps, Pork Sausage扇贝、虾、猪肉香肠",
-      "D59": "$8.95",
-      "E59": "",
-      "A60": "▶  SKEWERS",
-      "D60": "烧烤",
-      "A61": "Spiced Beef Skewers (3)",
-      "B61": "牛肉串3串",
-      "C61": "",
-      "D61": "$9.95",
-      "E61": "",
-      "A62": "Spiced Lamb Skewers (3)",
-      "B62": "羊肉串3串",
-      "C62": "",
-      "D62": "$8.25",
-      "E62": "",
-      "A63": "Street BBQ Pork Skewers (3)",
-      "B63": "猪肉串3串",
-      "C63": "",
-      "D63": "$6.85",
-      "E63": "",
-      "A64": "Prawn Skewers (3)",
-      "B64": "大虾串3串",
-      "C64": "",
-      "D64": "$6.85",
-      "E64": "",
-      "A65": "Chicken Wings Skewers (3)",
-      "B65": "鸡翅串3串",
-      "C65": "",
-      "D65": "$6.85",
-      "E65": "",
-      "A66": "Chicken Skewers (3)",
-      "B66": "鸡肉串3串",
-      "C66": "",
-      "D66": "$6.85",
-      "E66": "",
-      "A67": "▶  SOUP",
-      "D67": "汤",
-      "A68": "Special Wonton Soup",
-      "B68": "肉燕汤",
-      "C68": "",
-      "D68": "$5.95",
-      "E68": "",
-      "A69": "Hot and Sour Soup",
-      "B69": "酸辣汤",
-      "C69": "",
-      "D69": "$5.95",
-      "E69": "",
-      "A70": "Pork Bone w. Corn and Carrots",
-      "B70": "龙骨玉米萝卜汤",
-      "C70": "",
-      "D70": "$7.25",
-      "E70": "",
-      "A71": "▶  DESSERT",
-      "D71": "甜品",
-      "A72": "Milk Snow Ice",
-      "B72": "雪花冰",
-      "C72": "",
-      "D72": "$8.95",
-      "E72": "",
-      "A73": "Mango Pomelo Sago with Taro Balls",
-      "B73": "杨枝甘露芋圆",
-      "C73": "",
-      "D73": "$8.95",
-      "E73": "",
-      "A74": "Silky Milk Tea with Taro Balls",
-      "B74": "丝滑奶茶芋圆",
-      "C74": "",
-      "D74": "$8.95",
-      "E74": "",
-      "A75": "Summer Fruit Ice Bowl",
-      "B75": "长乐冰饭",
-      "C75": "",
-      "D75": "$8.95",
-      "E75": "",
-      "A76": "▶  DRINKS",
-      "D76": "饮料",
-      "A77": "Fruit Tea & Lemonade / Tea Latte — $5.95 each",
-      "A78": "Passionfruit Jasmine Tea",
-      "B78": "百香果茉莉花茶",
-      "C78": "Fruit Tea & Lemonade",
-      "D78": "$5.95",
-      "E78": "",
-      "A79": "Lemon Green Tea",
-      "B79": "柠檬绿茶",
-      "C79": "Fruit Tea & Lemonade",
-      "D79": "$5.95",
-      "E79": "",
-      "A80": "Brown Sugar Tea Latte",
-      "B80": "焦糖奶茶",
-      "C80": "Tea Latte",
-      "D80": "$5.95",
-      "E80": "",
-      "A81": "Strawberry Tea Latte",
-      "B81": "草莓奶茶",
-      "C81": "Tea Latte",
-      "D81": "$5.95",
-      "E81": "",
-      "A82": "Mango Tea Latte",
-      "B82": "芒果奶茶",
-      "C82": "Tea Latte",
-      "D82": "$5.95",
-      "E82": "",
-      "A83": "Matcha Latte",
-      "B83": "抹茶奶茶",
-      "C83": "Tea Latte",
-      "D83": "$5.95",
-      "E83": "",
-      "A84": "Thai Tea Latte",
-      "B84": "泰式奶茶",
-      "C84": "Tea Latte",
-      "D84": "$5.95",
-      "E84": "",
-      "A85": "Bottle Water",
-      "B85": "水",
-      "C85": "",
-      "D85": "$2.00",
-      "E85": "",
-      "A86": "Can Soda",
-      "B86": "汽水",
-      "C86": "",
-      "D86": "$2.00",
-      "E86": ""
-    },
-    "excludedRows": [
-      {
-        "sourceRow": 19,
-        "reason": "Historical price excluded from public menu by user decision."
-      },
-      {
-        "sourceRow": 25,
-        "reason": "Historical price excluded from public menu by user decision."
-      }
-    ],
-    "normalizationNotes": [
-      "Same-name size variants merged only within each category.",
-      "Signature pork cheese buns and category pork-or-chicken cheese buns retained independently as confirmed by user.",
-      "Only current combo prices are displayed.",
-      "English descriptions preserved; concatenated Chinese translations and repeated price in C27 removed from display.",
-      "Quantity embedded in names remains in names; separate size cells become variant labels.",
-      "Chinese names retained exactly for traceability."
-    ]
-  }
+  ]
 }

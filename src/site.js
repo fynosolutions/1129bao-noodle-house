@@ -1,6 +1,29 @@
 (() => {
   'use strict';
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('[data-contact-subject]').forEach(link=>{
+    link.addEventListener('click',()=>{
+      const subject=document.getElementById('contact-subject');
+      if(!subject)return;
+      subject.value=link.dataset.contactSubject;
+      document.getElementById('contact-email')?.focus({preventScroll:true});
+    });
+  });
+  const contactArt=document.querySelector('.contact-art');
+  if(contactArt){
+    const toggle=contactArt.querySelector('.contact-animation-toggle');
+    let paused=false,visible=true;
+    const update=()=>contactArt.classList.toggle('is-paused',paused||!visible||document.hidden);
+    toggle.addEventListener('click',()=>{
+      paused=!paused;
+      toggle.setAttribute('aria-pressed',String(paused));
+      toggle.setAttribute('aria-label',paused?'Resume logo animation':'Pause logo animation');
+      toggle.textContent=paused?'Resume animation':'Pause animation';
+      update();
+    });
+    new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;update();}).observe(contactArt);
+    document.addEventListener('visibilitychange',update);
+  }
   const heroWords=[...document.querySelectorAll('.hero-word')];
   let glyphRun=0, glyphTimer;
   async function animateGlyphs(){

@@ -90,5 +90,35 @@
         "position": "58% 50%"
       }
     ]
+  },
+  {
+    "id": "gallery-inside-bao",
+    "title": "Inside Bao",
+    "description": "Warm lights, a welcoming dining room, and a glimpse into our open kitchen.",
+    "media": [
+      {
+        "type": "video",
+        "src": "/assets/gallery/inside-bao.mp4",
+        "poster": "/assets/gallery/inside-bao.jpg",
+        "alt": "A look inside Bao Noodle House, from the dining room to the open kitchen",
+        "width": 540,
+        "height": 960,
+        "source": "D:/Users/WZ/Downloads/004-环境-0603 (1).mp4"
+      },
+      {
+        "src": "/assets/gallery/dining-room.webp",
+        "alt": "Guests dining beneath warm lanterns at Bao Noodle House",
+        "width": 1800,
+        "height": 1200,
+        "source": "D:/Users/WZ/Downloads/DSC09935  4 3.jpg"
+      },
+      {
+        "src": "/assets/gallery/open-kitchen.webp",
+        "alt": "The open kitchen and service counter at Bao Noodle House",
+        "width": 1800,
+        "height": 1200,
+        "source": "D:/Users/WZ/Downloads/室内环境_开放厨房2 (1).jpg"
+      }
+    ]
   }
 ]
