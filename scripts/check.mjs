@@ -120,6 +120,7 @@ const contactPage=pages.get('/contact-us/');
 assert(!contactPage.includes('<iframe')&&!contactPage.includes('<dl class="hours">'),'Contact links to homepage location details');
 assert(contactPage.includes('href="/#visit"')&&home.includes('id="visit"')&&home.includes('<iframe'),'Homepage owns hours and map');
 assert(contactPage.includes('action="https://formsubmit.co/jaye.mao@fynosolutions.com" method="POST"'),'Contact form must submit to the configured recipient');
+{const js=await fs.readFile('src/site.js','utf8');const vj=JSON.parse(await fs.readFile('vercel.json','utf8'));assert(js.includes("post('/api/contact/')")&&js.includes('feast-contact.fynosolutions.xyz/submit/baonoodle'),'Contact form JS posts to the Fyno contact hub');assert(vj.rewrites?.some(r=>r.source==='/api/contact/'&&r.destination.endsWith('/submit/baonoodle')),'Same-site contact proxy');}
 assert(!contactPage.includes('<fieldset disabled>')&&!contactPage.includes('onsubmit="event.preventDefault()"'),'Contact form must accept submissions');
 for(const field of ['email','name','message','_honey','_subject'])assert(contactPage.includes(`name="${field}"`),`Contact form missing ${field}`);
 assert(!contactPage.includes('Category to be confirmed')&&!contactPage.includes('Local preview'),'Contact page must not include draft content');
