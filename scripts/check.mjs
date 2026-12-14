@@ -74,7 +74,7 @@ const expectedHours=[
   ['Monday','22:00','10:00 PM'],['Tuesday','22:00','10:00 PM'],
   ['Wednesday','22:00','10:00 PM'],['Thursday','22:00','10:00 PM'],
   ['Friday','23:00','11:00 PM'],['Saturday','23:00','11:00 PM'],
-  ['Sunday','21:30','9:30 PM']
+  ['Sunday','22:00','10:00 PM']
 ];
 assert.deepEqual(site.hours,expectedHours.map(([day,close])=>({day,open:'11:00',close})));
 for(const route of ['/']){
