@@ -10,5 +10,39 @@
       "source": "/api/contact/",
       "destination": "https://feast-contact.fynosolutions.xyz/submit/baonoodle"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "baonoodlehouse.com"
+        }
+      ],
+      "destination": "https://www.baonoodlehouse.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "bao-noodle-house-wheat.vercel.app"
+        }
+      ],
+      "destination": "https://www.baonoodlehouse.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contact-us/",
+      "permanent": true
+    }
   ]
 }
