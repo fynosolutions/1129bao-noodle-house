@@ -3749,6 +3749,32 @@
             "https://pixel.menusifu.com/5234425971433854753242394c724e7044364f416e673d3d/s_20260701132857565uQwF.jpg"
           ],
           "soldOut": false
+        },
+        {
+          "hiddenItem": false,
+          "properties": [],
+          "id": 3141,
+          "name": {
+            "en": "Pork & Cheese Pan-Fried Buns (6)",
+            "zh-cn": "猪肉芝士水煎包(6)"
+          },
+          "shortName": {
+            "en": "Pork & Cheese Pan-Fried Buns (6)",
+            "zh-cn": "猪肉芝士水煎包(6)"
+          },
+          "outOfStock": false,
+          "disabled": false,
+          "description": "",
+          "otherDescription": "",
+          "itemType": "SALE_ITEM",
+          "price": 9.95,
+          "takeoutTaxFree": false,
+          "taxes": null,
+          "maxNumOfItemOptionAllowed": 0,
+          "options": [],
+          "minOrderQuantity": 1,
+          "pics": [],
+          "soldOut": false
         }
       ],
       "options": [],

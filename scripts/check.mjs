@@ -61,10 +61,10 @@ assert(home.includes('/assets/hero-food-mobile.mp4')&&home.includes('/assets/her
 for(const file of ['hero-food.mp4','hero-food-mobile.mp4','hero-poster.jpg','hero-poster-mobile.jpg'])assert((await fs.stat(`dist/assets/${file}`)).size>1000);
 assert(!/<video[^>]*\ssrc=/.test(home),'Video source is assigned only when motion is allowed or explicitly played');
 assert.equal(menu.categories.length,10);
-assert.equal((renderedMenu.match(/class="menu-item"/g)||[]).length,68);
+assert.equal((renderedMenu.match(/class="menu-item"/g)||[]).length,69);
 assert(!renderedMenu.includes('$24.90')&&!renderedMenu.includes('$18.20'),'Former prices must not be published');
 const variants=menu.categories.flatMap(c=>c.items.flatMap(i=>i.variants));
-assert.equal(variants.length,78);
+assert.equal(variants.length,79);
 for(const category of menu.categories)for(const item of category.items){
   for(const variant of item.variants){assert(Number.isFinite(variant.price));assert(variant.price>0);assert(Number.isInteger(item.sourceItemId));}
 }
@@ -89,7 +89,7 @@ for(const html of pages.values()){
   assert.equal(schema.address.postalCode,'10013');
   assert.deepEqual(schema.openingHoursSpecification.map(({dayOfWeek,opens,closes})=>[dayOfWeek,opens,closes]),expectedHours.map(([day,close])=>[day,'11:00',close]));
 }
-console.log('PASS: 4 pages, Gallery page with 5 videos + 4 photos, all internal anchors, consistent ordering/telephone links, 10 categories, 68 items, 78 current prices, and opening hours.');
+console.log('PASS: 4 pages, Gallery page with 5 videos + 4 photos, all internal anchors, consistent ordering/telephone links, 10 categories, 69 items, 79 current prices, and opening hours.');
 
 // Search metadata and media budgets must survive future builds.
 const descriptions=new Set();

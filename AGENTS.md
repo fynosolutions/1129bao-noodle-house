@@ -53,7 +53,7 @@ npm run preview   # 只起预览，不重新构建
 
 ## 交付前检查
 
-1. `npm run build` 和 `npm run check` 通过。
+1. 跑 `npm run -s verify`（步骤和退出码见 `.claude/skills/verify/SKILL.md`）。它包含 `npm run build` 和 `npm run check`。
 2. 手机尺寸看每个改过的页：iPhone 390 宽、安卓 360 宽。没有横向滚动，图不破，按钮字不变蓝。这是模拟，汇报里写明，请人用真手机再看。
 3. 标题不许一个词单独占一行。
 4. 自取、外卖、电话、地图按钮逐个点，文字和去向一致。

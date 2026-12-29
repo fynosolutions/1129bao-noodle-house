@@ -30,6 +30,9 @@
       try{
         try{await post('/api/contact/');}catch{await post('https://feast-contact.fynosolutions.xyz/submit/baonoodle');}
         contactForm.reset();userSubject='';say('Thank you! Your message is on its way. We’ll reply by email.','sent');
+        // Phones: the button sits a full screen below the status line, so bring the confirmation into view.
+        const {top,bottom}=status.getBoundingClientRect();
+        if(top<header.getBoundingClientRect().bottom||bottom>innerHeight)goTo(contactForm);
       }catch{
         const f=new FormData(contactForm);
         const body=[...f].filter(([k])=>!k.startsWith('_')).map(([k,v])=>`${k}: ${v}`).join('\n');
