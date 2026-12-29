@@ -1,6 +1,6 @@
 // 像客人一样走一遍。① 4 页 × 4 种屏幕：破图、缺文件、横向溢出、脚本报错 ② 手机和电脑各走一趟并截图录屏：首页 → 菜单 → 自取点单 → 外卖 → 团餐询单 → 地址电话营业时间。
 // 本店不收订位，订餐入口 = 团餐询单（联系页表单）。表单在本机截住，绝不真发信。
-import fs from 'node:fs'; import path from 'node:path'; import {serve, context, chromium, webkit, devices, DESKTOP, IPHONE, PAGES, finish} from './lib.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import {serve, context, chromium, webkit, devices, DESKTOP, IPHONE, PAGES, truth, finish} from './lib.mjs';
 // 第二份事实：故意不从 data/site.json 读。店里真改了，两边一起改（营业时间毛 2026-12-14 定）
 const FACT = {address:/110 Bowery, New York, NY 10013/, phone:'646-856-2496', tel:'tel:+16468562496', hours:Object.fromEntries(['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'].map(d=>[d,`11:00 AM – ${/Fri|Sat/.test(d)?'11':'10'}:00 PM`])), offer:/Online catering orders over\s*\$200\s*get 2 free baskets of Xiao Long Bao/};
 const INFO_API = 'https://order.mealkeyway.com/merchant/5234425971433854753242394c724e7044364f416e673d3d/info?getPosConfig=true';
@@ -53,7 +53,9 @@ const live = async () => { let m; for (let i=0;i<2&&!m;i++) m = await fetch(INFO
   Object.keys(FACT.hours).forEach((d,i) => { const r = m.pickUpOpenTimeRange[i+1]||[], got = r.map(x=>`${f(x.fromMidNightDis)} – ${f(x.toMidNightDis)}`).join(', ')||'不营业'; ok(got===FACT.hours[d],`营业时间 | ${d}：官网记录 ${FACT.hours[d]}，收银系统现在是 ${got}`); });
   ok(/^110 Bowery/.test(m.address1)&&m.zipCode==='10013','地址 | 收银系统里的地址变了：'+m.address1+' '+m.zipCode); ok([m.telephone1,m.telephone2].includes(FACT.phone),`电话 | 收银系统里没有 ${FACT.phone}：${m.telephone1} / ${m.telephone2}`); };
 
-try { await Promise.all([...SCREENS.map(sweep),walk(['手机',wk,IPHONE]),walk(['电脑',cr,DESKTOP]),live()]); } catch(e) { fail.push('走查 | 脚本中断：'+e.message.split('\n')[0]); }
+// 营业时间再和 Google 商家页对，一周七天逐天比（2026-12-29 起；以前只对收银系统）
+const seen = []; const week = async () => { const t = await truth({google:[{name:'包之面',q:'Bao Noodle House',ll:'40.7178,-73.9950',addr:'110 Bowery',hours:Object.values(FACT.hours)}]}); fail.push(...t.fail); seen.push(...t.ok,...t.note,...t.unread.map(x=>'⚠️ 没核实：'+x)); };
+try { await Promise.all([...SCREENS.map(sweep),walk(['手机',wk,IPHONE]),walk(['电脑',cr,DESKTOP]),live(),week()]); } catch(e) { fail.push('走查 | 脚本中断：'+e.message.split('\n')[0]); }
 finally { await cr.close(); await wk.close(); s.stop(); if (EV) fs.rmSync(path.join(EV,'_v'),{recursive:true,force:true}); }
 ok(visited===16,`页面 | 只看了 ${visited} 次，应该是 16 次`);
-finish('WALK',`看了 4 页 × 4 种屏幕，图 ${imgs} 张次，视频和封面 ${media} 个；手机和电脑各走一趟；营业时间和收银系统现对`,fail);
+finish('WALK',`看了 4 页 × 4 种屏幕，图 ${imgs} 张次，视频和封面 ${media} 个；手机和电脑各走一趟；营业时间和收银系统现对${seen.map(x=>'\n  '+x).join('')}`,fail);

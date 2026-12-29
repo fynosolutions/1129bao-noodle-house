@@ -1,5 +1,5 @@
 // 每个链接和按钮：文字和去向一致、站内链接落在对的地方、外部链接真的是本店、每个按钮点了真的有反应。电脑和手机各清点一遍。
-import {serve, context, chromium, DESKTOP, IPHONE, PAGES, finish} from './lib.mjs';
+import {serve, context, chromium, DESKTOP, IPHONE, PAGES, truth, finish} from './lib.mjs';
 const fail = [], ok = (c,m) => { if (!c) fail.push(m); return c; };
 // 第二份事实：故意不从 data/site.json 读，那边改错这里会红。店里真换了链接，两边一起改
 const URLS = {
@@ -20,7 +20,7 @@ const RULES = [
 const bad = new Map(), link = (u,l,h,why) => { const k = `链接 |「${l.slice(0,40)}」→ ${h}：${why}`; bad.set(k,(bad.get(k)||new Set()).add(u)); };
 const same = s => s.toLowerCase().replace(/\(.*?\)/g,' ').replace(/[^a-z]+/g,' ').trim().split(' ').map(w=>w.replace(/s$/,''));
 
-const s = await serve(), b = await chromium.launch(); let nLinks = 0, nLand = 0, nBtn = 0, nExt = 0; const warn = [];
+const s = await serve(), b = await chromium.launch(); let nLinks = 0, nLand = 0, nBtn = 0, nExt = 0; const warn = [], seen = [];
 const list = async p => p.evaluate(() => [...document.querySelectorAll('a[href]')].map(e => { const c = e.cloneNode(true); c.querySelectorAll('.sr-only,svg').forEach(x=>x.remove()); const t = x => (x||'').replace(/\s+/g,' ').trim();
   return {text:t(c.textContent),aria:t(e.getAttribute('aria-label')),alt:t(e.querySelector('img')?.alt),h3:t(e.querySelector('h3')?.textContent),cls:e.className,href:e.getAttribute('href'),target:e.target,rel:e.rel,side:!!e.closest('.category-sidebar,.gallery-category-nav')}; }));
 const internal = new Map();
@@ -61,13 +61,14 @@ try {
     for (const [t,v] of [['Plan a catering order','Catering & events'],['collaborate','Partnerships & creators']]) await step(t,async()=>{ await p.locator('.contact-help-card a',{hasText:t}).click(); return await p.locator('#contact-subject').inputValue()===v; });
     await c.close(); };
   // 点餐页不在这里开：走查已经用手机和电脑各开一次，再多开它会把这台电脑挡掉（403）
-  // 403、验证码 = 对方挡机器人，记成「没核实」，不算过也不算坏
-  const EXT = [['Google 地图','map',/Bao Noodle House/],['Instagram','instagram',/baonoodlehouse/i],['Facebook','facebook',/Bao Noodle House/],['DoorDash','doordash',/Bao noodle house.*110 Bowery/i],['Grubhub','grubhub',/Bao Noodle House.*110 Bowery/i],['Uber Eats','uber',/Bao Noodle House/i],['饭团','fantuan',/Bao Noodle House/i]];
+  // Uber Eats、饭团每次都挡机器人，直接交给 truth 去看（Uber 连营业时间里停没停单一起看）；别的临时被挡也换它再看一次。两条路都不通才记「没核实」
+  const EXT = [['Google 地图','map',/Bao Noodle House/],['Instagram','instagram',/baonoodlehouse/i],['Facebook','facebook',/Bao Noodle House/],['DoorDash','doordash',/Bao noodle house.*110 Bowery/i],['Grubhub','grubhub',/Bao Noodle House.*110 Bowery/i]], again = [], row = (n,k) => [n,URLS[k],'bao noodle house',k==='fantuan'?'New York':'110 Bowery'];
+  const told = async rows => { if (!rows.length) return; const t = await truth({pages:rows}); nExt += t.ok.length; seen.push(...t.ok); fail.push(...t.fail); warn.push(...t.unread); };
   const ext = async ([n,k,re]) => { const {c} = await context(b,DESKTOP), p = await c.newPage(); try { const r = await p.goto(URLS[k],{waitUntil:'domcontentloaded',timeout:25000}); await p.waitForFunction(([x,f])=>new RegExp(x,f).test(document.title),[re.source,re.flags],{timeout:9000}).catch(()=>{}); const t = await p.title(), at = p.url();
-      if (re.test(t)&&r.status()<400) nExt++; else if ([401,403,429].includes(r.status())||/challenge|captcha|verif|moment|login/i.test(t+at)) warn.push(n); else fail.push(`外链 | ${n} 打开不是本店（${r.status()}「${t.slice(0,60)}」）：${URLS[k]}`); } catch(e) { fail.push(`外链 | ${n} 打不开：${e.message.split('\n')[0]}`); } await c.close(); };
+      if (re.test(t)&&r.status()<400) nExt++; else if ([401,403,429].includes(r.status())||/challenge|captcha|verif|moment|login/i.test(t+at)) again.push([n,k]); else fail.push(`外链 | ${n} 打开不是本店（${r.status()}「${t.slice(0,60)}」）：${URLS[k]}`); } catch(e) { fail.push(`外链 | ${n} 打不开：${e.message.split('\n')[0]}`); } await c.close(); };
   // 表单的收信服务活着、认这个域名（只问，不发信）
   const hub = async () => { const r = await fetch('https://feast-contact.fynosolutions.xyz/submit/baonoodle',{method:'OPTIONS',headers:{Origin:'https://www.baonoodlehouse.com','Access-Control-Request-Method':'POST'},signal:AbortSignal.timeout(15000)}).catch(()=>null); ok(r?.ok&&r.headers.get('access-control-allow-origin')==='https://www.baonoodlehouse.com','表单 | 收信服务没应答，或不认 www.baonoodlehouse.com'); };
-  await Promise.all([land(),buttons(),hub(),...EXT.map(ext)]);
+  await Promise.all([land(),buttons(),hub(),told([row('Uber Eats','uber'),row('饭团','fantuan')]),...EXT.map(ext)]); await told(again.filter(([,k])=>['doordash','grubhub'].includes(k)).map(x=>row(...x))); warn.push(...again.filter(([,k])=>!['doordash','grubhub'].includes(k)).map(x=>x[0]));
 } catch(e) { fail.push('链接 | 脚本中断：'+e.message.split('\n')[0]); } finally { await b.close(); s.stop(); }
 for (const [k,us] of bad) fail.push(`${k}（在 ${[...us].sort().join(' ')}）`);
-finish('LINKS',`清点链接 ${nLinks} 个次，站内落点 ${nLand} 个，按钮动作 ${nBtn} 个，外部网址核实 ${nExt} 个${warn.length?`；⚠️ 挡机器人没核实：${warn.join('、')}`:''}`,fail);
+finish('LINKS',`清点链接 ${nLinks} 个次，站内落点 ${nLand} 个，按钮动作 ${nBtn} 个，外部网址核实 ${nExt} 个${warn.length?`；⚠️ 没核实：${warn.join('、')}`:''}${seen.map(x=>'\n  '+x).join('')}`,fail);
