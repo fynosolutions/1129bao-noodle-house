@@ -677,20 +677,6 @@
               "price": 2.45
             }
           ]
-        },
-        {
-          "id": "mealkeyway-3141",
-          "sourceItemId": 3141,
-          "name": "Pork & Cheese Pan-Fried Buns (6)",
-          "nameZh": "猪肉芝士水煎包(6)",
-          "description": "",
-          "soldOut": false,
-          "variants": [
-            {
-              "label": "",
-              "price": 9.95
-            }
-          ]
         }
       ]
     },
