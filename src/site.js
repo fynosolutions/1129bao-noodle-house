@@ -20,6 +20,8 @@
     const send=contactForm.querySelector('.contact-send');
     const say=(html,state)=>{status.innerHTML=html;status.dataset.state=state||'';};
     const post=async url=>{const r=await fetch(url,{method:'POST',body:new FormData(contactForm),headers:{Accept:'application/json'}});const d=await r.json();if(!r.ok||!d.success)throw new Error(d.error||r.status);};
+    // Phones: the button sits a full screen below the status line, so bring the result into view.
+    const showStatus=()=>{const {top,bottom}=status.getBoundingClientRect();if(top<header.getBoundingClientRect().bottom||bottom>innerHeight)goTo(contactForm);};
     contactForm.addEventListener('submit',async event=>{
       if(!contactForm.checkValidity())return;
       event.preventDefault();
@@ -30,14 +32,13 @@
       try{
         try{await post('/api/contact/');}catch{await post('https://feast-contact.fynosolutions.xyz/submit/baonoodle');}
         contactForm.reset();userSubject='';say('Thank you! Your message is on its way. We’ll reply by email.','sent');
-        // Phones: the button sits a full screen below the status line, so bring the confirmation into view.
-        const {top,bottom}=status.getBoundingClientRect();
-        if(top<header.getBoundingClientRect().bottom||bottom>innerHeight)goTo(contactForm);
+        showStatus();
       }catch{
         const f=new FormData(contactForm);
         const body=[...f].filter(([k])=>!k.startsWith('_')).map(([k,v])=>`${k}: ${v}`).join('\n');
         const mail=`mailto:jaye.mao@fynosolutions.com?subject=${encodeURIComponent(subject.value)}&body=${encodeURIComponent(body)}`;
         say(`Sorry, we couldn’t send that. <a href="${mail}">Send it by email</a> or call <a href="tel:+16468562496">646-856-2496</a>.`,'error');
+        showStatus();
       }finally{subject.value=userSubject;send.disabled=false;}
     });
   }

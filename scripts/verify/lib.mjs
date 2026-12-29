@@ -14,12 +14,12 @@ export async function serve() {
   for (let i=0;i<40;i++) { try { if ((await fetch(base+'/')).ok) return {base,stop:()=>child.kill()}; } catch {} await new Promise(r=>setTimeout(r,150)); }
   child.kill(); throw new Error('本地服务器没起来（先跑 npm run build）');
 }
-/** 新开一个干净的浏览器环境：统计代码一律挡掉（不把检查记成真客人）；联系表单一律在本机截住，绝不真发信。posts 里是被截住的表单。 */
+/** 新开一个干净的浏览器环境：统计代码一律挡掉（不把检查记成真客人）；联系表单一律在本机截住，绝不真发信。posts 里是被截住的表单；posts.down = true 时装作收信服务坏了。 */
 export async function context(browser, opt) {
   const c = await browser.newContext({locale:'en-US',timezoneId:'America/New_York',...opt}), posts = []; c.setDefaultTimeout(8000);   // 弄坏时也要快：一步等 8 秒就算失败
   c.setDefaultNavigationTimeout(25000);
   await c.route(/googletagmanager|google-analytics|doubleclick|googleadservices/, r => r.abort());
-  await c.route(/\/api\/contact\/|feast-contact\.fynosolutions\.xyz|formsubmit\.co/, r => { posts.push({url:r.request().url(),method:r.request().method(),body:r.request().postData()||''}); return r.fulfill({status:200,contentType:'application/json',body:'{"success":true}'}); });
+  await c.route(/\/api\/contact\/|feast-contact\.fynosolutions\.xyz|formsubmit\.co/, r => { posts.push({url:r.request().url(),method:r.request().method(),body:r.request().postData()||''}); return r.fulfill(posts.down ? {status:500,contentType:'application/json',body:'{"success":false}'} : {status:200,contentType:'application/json',body:'{"success":true}'}); });
   return {c, posts};
 }
 /** 统一的结尾：每个问题一行「 - 」，退出码 1 = 有问题。 */
