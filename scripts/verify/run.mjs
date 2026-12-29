@@ -20,7 +20,7 @@ const issues = []; for (const r of res) if (r.code) { const l = r.o.split('\n').
 const file = path.join(DIR,'known.json'), known = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file,'utf8')).items : [];
 const key = i => i.replace(/（\d{4}-\d\d-\d\d 到 .*?）/,'');   // 店内成交价那类带日期和次数，比较前去掉
 const K = new Map(known.map(k=>[key(k.issue),k])), I = new Set(issues.map(key)), fresh = issues.filter(i=>!K.has(key(i))), old = issues.filter(i=>K.has(key(i))), gone = known.filter(k=>!I.has(key(k.issue)));
-for (const r of res) console.log(`${r.code?'✗':'✓'} ${r.name}（${r.s} 秒）${(r.o.match(/^  \S.*$/gm)||[]).slice(0,1).filter(()=>/verify|价格|走|按钮/.test(r.name)).map(x=>'\n   '+x.trim()).join('')}`);
+for (const r of res) console.log(`${r.code?'✗':'✓'} ${r.name}（${r.s} 秒）${(r.o.match(/^  \S.*$/gm)||[]).filter(()=>/verify|价格|走|按钮/.test(r.name)).map(x=>'\n   '+x.trim()).join('')}`);
 if (fresh.length) console.log(`\n新问题 ${fresh.length} 个：\n - ${fresh.join('\n - ')}`);
 if (old.length) console.log(`\n登记过、等人定的 ${old.length} 个：\n - ${old.map(i=>`${i}  〔${K.get(key(i)).wait}〕`).join('\n - ')}`);
 if (gone.length) console.log(`\n已经不再出现、可以从 known.json 删掉的 ${gone.length} 个：\n - ${gone.map(k=>k.issue).join('\n - ')}`);
